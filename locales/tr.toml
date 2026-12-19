@@ -359,7 +359,7 @@ body = "Durdurma kodu her seferinde farklıysa neden genellikle tek bir sürüc�
 [f.gpu]
 title_vendor = "Ekran kartı sürücüsü sorunu ({vendor})"
 title = "Ekran kartı sürücüsü sorunu"
-body = "{resets} ekran sürücüsü sıfırlaması, grafikle ilgili {bsods} mavi ekran ve ekran kartı sürücüsü içinde {apps} program çökmesi bulundu."
+body = "Ekran sürücüsü sıfırlaması: {resets} · Grafik kaynaklı mavi ekran: {bsods} · Ekran kartı sürücüsünde çökme: {apps}"
 
 [f.hw]
 title = "Donanım hataları ({component}): {n}"

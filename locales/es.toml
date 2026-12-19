@@ -359,7 +359,7 @@ body = "Cuando el código de detención cambia cada vez, la causa no suele ser u
 [f.gpu]
 title_vendor = "Problema del controlador gráfico ({vendor})"
 title = "Problema del controlador gráfico"
-body = "Se encontraron {resets} reinicios del controlador gráfico, {bsods} pantallas azules relacionadas con gráficos y {apps} cierres de programas dentro del controlador gráfico."
+body = "Reinicios del controlador gráfico: {resets} · Pantallas azules gráficas: {bsods} · Cierres dentro del controlador gráfico: {apps}"
 
 [f.hw]
 title = "Errores de hardware ({component}): {n}"

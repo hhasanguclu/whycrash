@@ -212,16 +212,16 @@
 <text x="289.19998" y="319" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">çöktü</text>
 <line x1="402.6" y1="306" x2="402.6" y2="323" stroke="#39c5cf" stroke-width="1.2"/>
 <line x1="411" y1="306" x2="411" y2="323" stroke="#6e7681" stroke-width="1.2"/>
-<text x="431.99997" y="319" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">5</text>
-<text x="448.8" y="319" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">ekran</text>
-<text x="499.19998" y="319" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">sürücüsü</text>
-<text x="574.8" y="319" fill="#c9d1d9" textLength="100.799995" lengthAdjust="spacingAndGlyphs">sıfırlaması,</text>
-<text x="684" y="319" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">grafikle</text>
-<text x="759.6" y="319" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">ilgili</text>
-<text x="818.39996" y="319" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="431.99997" y="319" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">Ekran</text>
+<text x="482.39996" y="319" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">sürücüsü</text>
+<text x="558" y="319" fill="#c9d1d9" textLength="100.799995" lengthAdjust="spacingAndGlyphs">sıfırlaması:</text>
+<text x="667.19995" y="319" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">5</text>
+<text x="684" y="319" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="700.8" y="319" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Grafik</text>
+<text x="759.6" y="319" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">kaynaklı</text>
 <text x="835.19995" y="319" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">mavi</text>
-<text x="877.19995" y="319" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">ekran</text>
-<text x="927.6" y="319" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">ve</text>
+<text x="877.19995" y="319" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">ekran:</text>
+<text x="935.99994" y="319" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
 <line x1="948.6" y1="306" x2="948.6" y2="323" stroke="#6e7681" stroke-width="1.2"/>
 <line x1="16.2" y1="323" x2="16.2" y2="340" stroke="#39c5cf" stroke-width="1.2"/>
 <rect x="37.199997" y="323" width="67.2" height="17" fill="#e3b341"/><text x="45.6" y="336" fill="#0b0f14" font-weight="700" textLength="42" lengthAdjust="spacingAndGlyphs">UYARI</text>
@@ -230,14 +230,12 @@
 <text x="238.79999" y="336" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">2</text>
 <line x1="402.6" y1="323" x2="402.6" y2="340" stroke="#39c5cf" stroke-width="1.2"/>
 <line x1="411" y1="323" x2="411" y2="340" stroke="#6e7681" stroke-width="1.2"/>
-<text x="431.99997" y="336" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">ekran</text>
-<text x="482.39996" y="336" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">kartı</text>
-<text x="532.8" y="336" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">sürücüsü</text>
-<text x="608.39996" y="336" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">içinde</text>
-<text x="667.19995" y="336" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">4</text>
-<text x="684" y="336" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">program</text>
-<text x="751.19995" y="336" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">çökmesi</text>
-<text x="818.39996" y="336" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">bulundu.</text>
+<text x="431.99997" y="336" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="448.8" y="336" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">Ekran</text>
+<text x="499.19998" y="336" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">kartı</text>
+<text x="549.6" y="336" fill="#c9d1d9" textLength="92.399994" lengthAdjust="spacingAndGlyphs">sürücüsünde</text>
+<text x="650.39996" y="336" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">çökme:</text>
+<text x="709.19995" y="336" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">4</text>
 <line x1="948.6" y1="323" x2="948.6" y2="340" stroke="#6e7681" stroke-width="1.2"/>
 <line x1="16.2" y1="340" x2="16.2" y2="357" stroke="#39c5cf" stroke-width="1.2"/>
 <rect x="37.199997" y="340" width="67.2" height="17" fill="#e3b341"/><text x="45.6" y="353" fill="#0b0f14" font-weight="700" textLength="42" lengthAdjust="spacingAndGlyphs">UYARI</text>

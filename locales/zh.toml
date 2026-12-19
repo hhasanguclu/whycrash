@@ -359,7 +359,7 @@ body = "如果每次的停止代码都不同，原因通常不是某一个驱动
 [f.gpu]
 title_vendor = "显卡驱动问题（{vendor}）"
 title = "显卡驱动问题"
-body = "发现 {resets} 次显卡驱动重置、{bsods} 次与图形相关的蓝屏，以及 {apps} 次发生在显卡驱动内部的程序崩溃。"
+body = "显卡驱动重置：{resets} 次 · 图形相关蓝屏：{bsods} 次 · 显卡驱动内的程序崩溃：{apps} 次"
 
 [f.hw]
 title = "硬件错误（{component}）：{n}"

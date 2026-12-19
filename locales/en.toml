@@ -359,7 +359,7 @@ body = "When the stop code is different each time, the cause is usually not one 
 [f.gpu]
 title_vendor = "Graphics driver problem ({vendor})"
 title = "Graphics driver problem"
-body = "Found {resets} display driver resets, {bsods} graphics-related blue screens and {apps} program crashes inside the graphics driver."
+body = "Display driver resets: {resets} · Graphics blue screens: {bsods} · Crashes inside the graphics driver: {apps}"
 
 [f.hw]
 title = "Hardware errors ({component}): {n}"

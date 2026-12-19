@@ -359,7 +359,7 @@ body = "Quando o código de parada muda a cada vez, a causa geralmente não é u
 [f.gpu]
 title_vendor = "Problema no driver de vídeo ({vendor})"
 title = "Problema no driver de vídeo"
-body = "Foram encontrados {resets} reinícios do driver de vídeo, {bsods} telas azuis ligadas a gráficos e {apps} falhas de programas dentro do driver de vídeo."
+body = "Reinícios do driver de vídeo: {resets} · Telas azuis gráficas: {bsods} · Falhas dentro do driver de vídeo: {apps}"
 
 [f.hw]
 title = "Erros de hardware ({component}): {n}"

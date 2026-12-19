@@ -359,7 +359,7 @@ body = "Wenn der Stoppcode jedes Mal anders ist, liegt die Ursache meist nicht a
 [f.gpu]
 title_vendor = "Grafiktreiber-Problem ({vendor})"
 title = "Grafiktreiber-Problem"
-body = "Gefunden: {resets} Grafiktreiber-Resets, {bsods} grafikbezogene Bluescreens und {apps} Programmabstürze im Grafiktreiber."
+body = "Grafiktreiber-Resets: {resets} · Grafik-Bluescreens: {bsods} · Abstürze im Grafiktreiber: {apps}"
 
 [f.hw]
 title = "Hardwarefehler ({component}): {n}"

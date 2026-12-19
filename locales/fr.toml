@@ -359,7 +359,7 @@ body = "Quand le code d'arrêt change à chaque fois, la cause n'est généralem
 [f.gpu]
 title_vendor = "Problème de pilote graphique ({vendor})"
 title = "Problème de pilote graphique"
-body = "Trouvé : {resets} réinitialisations du pilote graphique, {bsods} écrans bleus liés aux graphismes et {apps} plantages de programmes dans le pilote graphique."
+body = "Réinitialisations du pilote graphique : {resets} · Écrans bleus graphiques : {bsods} · Plantages dans le pilote graphique : {apps}"
 
 [f.hw]
 title = "Erreurs matérielles ({component}) : {n}"

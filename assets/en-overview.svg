@@ -210,14 +210,17 @@
 <text x="339.59998" y="319" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">times</text>
 <line x1="402.6" y1="306" x2="402.6" y2="323" stroke="#39c5cf" stroke-width="1.2"/>
 <line x1="411" y1="306" x2="411" y2="323" stroke="#6e7681" stroke-width="1.2"/>
-<text x="431.99997" y="319" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">Found</text>
-<text x="482.39996" y="319" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">5</text>
-<text x="499.19998" y="319" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">display</text>
-<text x="566.39996" y="319" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">driver</text>
-<text x="625.19995" y="319" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">resets,</text>
-<text x="692.39996" y="319" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
-<text x="709.19995" y="319" fill="#c9d1d9" textLength="134.4" lengthAdjust="spacingAndGlyphs">graphics-related</text>
-<text x="851.99994" y="319" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">blue</text>
+<text x="431.99997" y="319" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">Display</text>
+<text x="499.19998" y="319" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">driver</text>
+<text x="558" y="319" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">resets:</text>
+<text x="625.19995" y="319" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">5</text>
+<text x="642" y="319" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="658.8" y="319" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">Graphics</text>
+<text x="734.39996" y="319" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">blue</text>
+<text x="776.39996" y="319" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">screens:</text>
+<text x="851.99994" y="319" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="868.8" y="319" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="885.6" y="319" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">Crashes</text>
 <line x1="948.6" y1="306" x2="948.6" y2="323" stroke="#6e7681" stroke-width="1.2"/>
 <line x1="16.2" y1="323" x2="16.2" y2="340" stroke="#39c5cf" stroke-width="1.2"/>
 <rect x="37.199997" y="323" width="84" height="17" fill="#e3b341"/><text x="45.6" y="336" fill="#0b0f14" font-weight="700" textLength="58.799995" lengthAdjust="spacingAndGlyphs">WARNING</text>
@@ -226,15 +229,11 @@
 <text x="238.79999" y="336" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">2</text>
 <line x1="402.6" y1="323" x2="402.6" y2="340" stroke="#39c5cf" stroke-width="1.2"/>
 <line x1="411" y1="323" x2="411" y2="340" stroke="#6e7681" stroke-width="1.2"/>
-<text x="431.99997" y="336" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">screens</text>
-<text x="499.19998" y="336" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">and</text>
-<text x="532.8" y="336" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">4</text>
-<text x="549.6" y="336" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">program</text>
-<text x="616.8" y="336" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">crashes</text>
-<text x="684" y="336" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">inside</text>
-<text x="742.8" y="336" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
-<text x="776.39996" y="336" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">graphics</text>
-<text x="851.99994" y="336" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">driver.</text>
+<text x="431.99997" y="336" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">inside</text>
+<text x="490.8" y="336" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="524.39996" y="336" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">graphics</text>
+<text x="600" y="336" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">driver:</text>
+<text x="667.19995" y="336" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">4</text>
 <line x1="948.6" y1="323" x2="948.6" y2="340" stroke="#6e7681" stroke-width="1.2"/>
 <line x1="16.2" y1="340" x2="16.2" y2="357" stroke="#39c5cf" stroke-width="1.2"/>
 <rect x="37.199997" y="340" width="84" height="17" fill="#e3b341"/><text x="45.6" y="353" fill="#0b0f14" font-weight="700" textLength="58.799995" lengthAdjust="spacingAndGlyphs">WARNING</text>
