@@ -51,6 +51,32 @@ jobs:
           if ($r.system.demo) { throw "expected real data, got demo data" }
           if (-not $r.system.computer) { throw "computer name missing" }
           "OS: $($r.system.os)  score: $($r.stability.score)  incidents: $($r.incidents.Count)  findings: $($r.findings.Count)"
+      - name: Finds crashes written to the real event logs
+        shell: pwsh
+        run: |
+          # A clean runner has no crashes, so log one app crash and one blue
+          # screen the way Windows does (classic sources, positional data).
+          $app = New-Object System.Diagnostics.EventInstance(1000, 100, [System.Diagnostics.EventLogEntryType]::Error)
+          [System.Diagnostics.EventLog]::WriteEvent("Application Error", $app, [object[]]@(
+            "whycrash-ci.exe", "1.0.0.0", "00000000", "nvwgf2umx.dll", "31.0.15.0", "00000000",
+            "c0000005", "0000000000001234", "1a2b", "01db0000", "C:\ci\whycrash-ci.exe",
+            "C:\Windows\System32\nvwgf2umx.dll", "00000000-0000-0000-0000-000000000000", "", ""))
+          $bsod = New-Object System.Diagnostics.EventInstance(1001, 0, [System.Diagnostics.EventLogEntryType]::Error)
+          [System.Diagnostics.EventLog]::WriteEvent("BugCheck", $bsod, [object[]]@(
+            "0x00000116 (0xffffa001deadbeef, 0xfffff80212345678, 0x0000000000000000, 0x000000000000000d)",
+            "C:\Windows\Minidump\ci.dmp", "ci"))
+          Start-Sleep -Seconds 2
+          .\target\release\whycrash.exe report --json --days 7 --out found.json
+          if ($LASTEXITCODE -ne 0) { throw "json report failed" }
+          $r = Get-Content found.json -Raw -Encoding utf8 | ConvertFrom-Json
+          $crash = $r.incidents | Where-Object { $_.kind.type -eq "app_crash" -and $_.kind.app -eq "whycrash-ci.exe" }
+          $blue = $r.incidents | Where-Object { $_.kind.type -eq "bsod" -and $_.kind.code -eq 0x116 }
+          "app crash: $($crash | ConvertTo-Json -Compress -Depth 4)"
+          "blue screen: $($blue | ConvertTo-Json -Compress -Depth 4)"
+          if (-not $crash) { throw "the logged app crash was not found" }
+          if ($crash.kind.module -ne "nvwgf2umx.dll" -or $crash.kind.exception -ne 3221225477) { throw "app crash fields are wrong" }
+          if (-not $blue) { throw "the logged blue screen was not found" }
+          .\target\release\whycrash.exe report --days 7 --lang tr
       - name: Demo report works in every language
         shell: pwsh
         run: |
@@ -64,5 +90,6 @@ jobs:
           path: |
             report*.txt
             report.json
+            found.json
             demo-*.txt
             target/release/whycrash.exe
