@@ -3,6 +3,11 @@ name: Release
 on:
   push:
     tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version tag to create, for example v0.1.0"
+        required: true
 
 permissions:
   contents: write
@@ -10,6 +15,8 @@ permissions:
 jobs:
   build:
     runs-on: windows-latest
+    env:
+      TAG: ${{ inputs.version || github.ref_name }}
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
@@ -20,11 +27,11 @@ jobs:
         run: |
           New-Item -ItemType Directory dist | Out-Null
           Copy-Item target\release\whycrash.exe dist\whycrash.exe
-          Compress-Archive -Path dist\whycrash.exe, README.md, LICENSE -DestinationPath "dist\whycrash-${{ github.ref_name }}-windows-x64.zip"
+          Compress-Archive -Path dist\whycrash.exe, README.md, LICENSE -DestinationPath "dist\whycrash-$($env:TAG)-windows-x64.zip"
           Get-FileHash dist\* -Algorithm SHA256 | ForEach-Object { "$($_.Hash.ToLower())  $(Split-Path $_.Path -Leaf)" } | Set-Content dist\SHA256SUMS.txt
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
         shell: pwsh
         run: |
-          gh release create "${{ github.ref_name }}" dist\whycrash.exe "dist\whycrash-${{ github.ref_name }}-windows-x64.zip" dist\SHA256SUMS.txt --title "WhyCrash ${{ github.ref_name }}" --generate-notes
+          gh release create "$env:TAG" --target "$env:GITHUB_SHA" dist\whycrash.exe "dist\whycrash-$($env:TAG)-windows-x64.zip" dist\SHA256SUMS.txt --title "WhyCrash $($env:TAG)" --generate-notes
