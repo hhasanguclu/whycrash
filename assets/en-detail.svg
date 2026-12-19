@@ -1,0 +1,384 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="964.7999" height="626" viewBox="0 0 964.7999 626">
+<rect width="100%" height="100%" rx="10" fill="#0d1117"/>
+<circle cx="20" cy="16" r="5" fill="#ff5f56"/><circle cx="38" cy="16" r="5" fill="#ffbd2e"/><circle cx="56" cy="16" r="5" fill="#27c93f"/>
+<g font-family="Cascadia Mono, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="14" xml:space="preserve" style="white-space:pre">
+<rect x="12" y="34" width="84" height="17" fill="#39c5cf"/><text x="20.4" y="47" fill="#0b0f14" font-weight="700" textLength="67.2" lengthAdjust="spacingAndGlyphs">WhyCrash</text>
+<rect x="96" y="34" width="8.4" height="17" fill="#141e2d"/><rect x="104.399994" y="34" width="100.799995" height="17" fill="#141e2d"/><text x="112.799995" y="47" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="129.59999" y="47" fill="#6e7681" textLength="67.2" lengthAdjust="spacingAndGlyphs">Overview</text>
+<rect x="205.2" y="34" width="84" height="17" fill="#141e2d"/><text x="213.59999" y="47" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">2</text>
+<text x="230.4" y="47" fill="#39c5cf" font-weight="700" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Events</text>
+<rect x="289.19998" y="34" width="67.2" height="17" fill="#141e2d"/><text x="297.59998" y="47" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="314.4" y="47" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">Help</text>
+<rect x="356.4" y="34" width="209.99998" height="17" fill="#141e2d"/><rect x="566.39996" y="34" width="377.99997" height="17" fill="#141e2d"/><text x="566.39996" y="47" fill="#e3b341" textLength="33.6" lengthAdjust="spacingAndGlyphs">DEMO</text>
+<text x="608.39996" y="47" fill="#e3b341" textLength="33.6" lengthAdjust="spacingAndGlyphs">DATA</text>
+<text x="650.39996" y="47" fill="#e3b341" textLength="8.4" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="667.19995" y="47" fill="#e3b341" textLength="58.799995" lengthAdjust="spacingAndGlyphs">DEMO-PC</text>
+<text x="734.39996" y="47" fill="#e3b341" textLength="8.4" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="751.19995" y="47" fill="#e3b341" textLength="33.6" lengthAdjust="spacingAndGlyphs">Last</text>
+<text x="793.19995" y="47" fill="#e3b341" textLength="16.8" lengthAdjust="spacingAndGlyphs">30</text>
+<text x="818.39996" y="47" fill="#e3b341" textLength="33.6" lengthAdjust="spacingAndGlyphs">days</text>
+<text x="860.39996" y="47" fill="#e3b341" textLength="8.4" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="877.19995" y="47" fill="#e3b341" textLength="58.799995" lengthAdjust="spacingAndGlyphs">English</text>
+<rect x="944.39996" y="34" width="8.4" height="17" fill="#141e2d"/><line x1="16.2" y1="59.5" x2="20.4" y2="59.5" stroke="#6e7681" stroke-width="1.2"/><line x1="16.2" y1="59.5" x2="16.2" y2="68" stroke="#6e7681" stroke-width="1.2"/>
+<text x="28.8" y="64" fill="#6e7681" font-weight="700" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Filter</text>
+<line x1="87.6" y1="59.5" x2="944.401" y2="59.5" stroke="#6e7681" stroke-width="1.2"/><line x1="944.401" y1="59.5" x2="948.601" y2="59.5" stroke="#6e7681" stroke-width="1.2"/><line x1="948.601" y1="59.5" x2="948.601" y2="68" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="68" x2="16.2" y2="85" stroke="#6e7681" stroke-width="1.2"/>
+<rect x="20.4" y="68" width="67.2" height="17" fill="#39c5cf"/><text x="28.8" y="81" fill="#0b0f14" font-weight="700" textLength="25.199999" lengthAdjust="spacingAndGlyphs">All</text>
+<text x="62.399998" y="81" fill="#0b0f14" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">26</text>
+<text x="104.399994" y="81" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">BSOD</text>
+<text x="146.4" y="81" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">4</text>
+<text x="180" y="81" fill="#6e7681" textLength="42" lengthAdjust="spacingAndGlyphs">POWER</text>
+<text x="230.4" y="81" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="264" y="81" fill="#6e7681" textLength="25.199999" lengthAdjust="spacingAndGlyphs">GPU</text>
+<text x="297.59998" y="81" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">5</text>
+<text x="331.19998" y="81" fill="#6e7681" textLength="16.8" lengthAdjust="spacingAndGlyphs">HW</text>
+<text x="356.4" y="81" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">2</text>
+<text x="389.99997" y="81" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">DISK</text>
+<text x="431.99997" y="81" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">2</text>
+<text x="465.59998" y="81" fill="#6e7681" textLength="42" lengthAdjust="spacingAndGlyphs">CRASH</text>
+<text x="516" y="81" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">7</text>
+<text x="549.6" y="81" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">HANG</text>
+<text x="591.6" y="81" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="633.6" y="81" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">/</text>
+<text x="650.39996" y="81" fill="#6e7681" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Search</text>
+<line x1="948.6" y1="68" x2="948.6" y2="85" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="85" x2="16.2" y2="93.5" stroke="#6e7681" stroke-width="1.2"/><line x1="16.2" y1="93.5" x2="20.4" y2="93.5" stroke="#6e7681" stroke-width="1.2"/><line x1="20.4" y1="93.5" x2="45.6" y2="93.5" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="49.8" y1="93.5" x2="54" y2="93.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="49.8" y1="93.5" x2="49.8" y2="102" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="62.399998" y="98" fill="#39c5cf" font-weight="700" textLength="58.799995" lengthAdjust="spacingAndGlyphs">Details</text>
+<text x="129.59999" y="98" fill="#39c5cf" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">2/26</text>
+<line x1="171.59999" y1="93.5" x2="910.8009" y2="93.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="910.8009" y1="93.5" x2="915.0009" y2="93.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="915.0009" y1="93.5" x2="915.0009" y2="102" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="919.19995" y1="93.5" x2="944.4" y2="93.5" stroke="#6e7681" stroke-width="1.2"/><line x1="948.60004" y1="85" x2="948.60004" y2="93.5" stroke="#6e7681" stroke-width="1.2"/><line x1="944.4" y1="93.5" x2="948.60004" y2="93.5" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="110.5" x2="20.4" y2="110.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="16.2" y1="110.5" x2="16.2" y2="119" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="28.8" y="115" fill="#39c5cf" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">Ev</text>
+<line x1="49.8" y1="102" x2="49.8" y2="119" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="102" width="84" height="17" fill="#d64545"/><text x="62.399998" y="115" fill="#f0f6fc" font-weight="700" textLength="67.2" lengthAdjust="spacingAndGlyphs">CRITICAL</text>
+<text x="154.79999" y="115" fill="#6e7681" textLength="84" lengthAdjust="spacingAndGlyphs">2026-12-18</text>
+<text x="247.19998" y="115" fill="#6e7681" textLength="67.2" lengthAdjust="spacingAndGlyphs">20:29:16</text>
+<line x1="915" y1="102" x2="915" y2="119" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="919.19995" y1="110.5" x2="944.4" y2="110.5" stroke="#6e7681" stroke-width="1.2"/><line x1="944.4" y1="110.5" x2="948.60004" y2="110.5" stroke="#6e7681" stroke-width="1.2"/><line x1="948.60004" y1="110.5" x2="948.60004" y2="119" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="119" x2="16.2" y2="136" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="132" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="119" x2="49.8" y2="136" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="62.399998" y="132" fill="#ff6b6b" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">Blue</text>
+<text x="104.399994" y="132" fill="#ff6b6b" font-weight="700" textLength="58.799995" lengthAdjust="spacingAndGlyphs">screen:</text>
+<text x="171.59999" y="132" fill="#ff6b6b" font-weight="700" textLength="142.79999" lengthAdjust="spacingAndGlyphs">VIDEO_TDR_FAILURE</text>
+<line x1="915" y1="119" x2="915" y2="136" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="119" x2="948.6" y2="136" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="136" x2="16.2" y2="153" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="20.4" y="136" width="16.8" height="17" fill="#283c50"/><text x="20.4" y="149" fill="#c9d1d9" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">►</text>
+<rect x="37.199997" y="136" width="8.4" height="17" fill="#283c50"/><text x="37.199997" y="149" fill="#6e7681" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="136" x2="49.8" y2="153" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="915" y1="136" x2="915" y2="153" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="136" x2="948.6" y2="153" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="153" x2="16.2" y2="170" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="166" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="153" x2="49.8" y2="170" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="54" y="166" fill="#39c5cf" textLength="8.4" lengthAdjust="spacingAndGlyphs">▌</text>
+<text x="70.799995" y="166" fill="#39c5cf" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">WHAT</text>
+<text x="112.799995" y="166" fill="#39c5cf" font-weight="700" textLength="67.2" lengthAdjust="spacingAndGlyphs">HAPPENED</text>
+<line x1="915" y1="153" x2="915" y2="170" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="153" x2="948.6" y2="170" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="170" x2="16.2" y2="187" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="183" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="170" x2="49.8" y2="187" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="183" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">The</text>
+<text x="104.399994" y="183" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">graphics</text>
+<text x="180" y="183" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">driver</text>
+<text x="238.79999" y="183" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">stopped</text>
+<text x="306" y="183" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">responding</text>
+<text x="398.4" y="183" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">and</text>
+<text x="431.99997" y="183" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">Windows</text>
+<text x="499.19998" y="183" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">could</text>
+<text x="549.6" y="183" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">not</text>
+<text x="583.19995" y="183" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">restart</text>
+<text x="650.39996" y="183" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">it.</text>
+<line x1="915" y1="170" x2="915" y2="187" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="170" x2="948.6" y2="187" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="187" x2="16.2" y2="204" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="200" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="187" x2="49.8" y2="204" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="915" y1="187" x2="915" y2="204" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="187" x2="948.6" y2="204" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="204" x2="16.2" y2="221" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="217" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="204" x2="49.8" y2="221" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="54" y="217" fill="#39c5cf" textLength="8.4" lengthAdjust="spacingAndGlyphs">▌</text>
+<text x="70.799995" y="217" fill="#39c5cf" font-weight="700" textLength="50.399998" lengthAdjust="spacingAndGlyphs">LIKELY</text>
+<text x="129.59999" y="217" fill="#39c5cf" font-weight="700" textLength="42" lengthAdjust="spacingAndGlyphs">CAUSE</text>
+<line x1="915" y1="204" x2="915" y2="221" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="204" x2="948.6" y2="221" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="221" x2="16.2" y2="238" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="234" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="221" x2="49.8" y2="238" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="234" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">Graphics</text>
+<text x="146.4" y="234" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">problems</text>
+<text x="221.99998" y="234" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">are</text>
+<text x="255.59999" y="234" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">usually</text>
+<text x="322.8" y="234" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">caused</text>
+<text x="381.59998" y="234" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">by</text>
+<text x="406.8" y="234" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="440.4" y="234" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">graphics</text>
+<text x="516" y="234" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">driver,</text>
+<text x="583.19995" y="234" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">an</text>
+<text x="608.39996" y="234" fill="#c9d1d9" textLength="92.399994" lengthAdjust="spacingAndGlyphs">overheating</text>
+<text x="709.19995" y="234" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">or</text>
+<text x="734.39996" y="234" fill="#c9d1d9" textLength="92.399994" lengthAdjust="spacingAndGlyphs">overclocked</text>
+<text x="835.19995" y="234" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">card,</text>
+<text x="885.6" y="234" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">or</text>
+<line x1="915" y1="221" x2="915" y2="238" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="221" x2="948.6" y2="238" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="238" x2="16.2" y2="255" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="251" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="238" x2="49.8" y2="255" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="251" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">not</text>
+<text x="104.399994" y="251" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">enough</text>
+<text x="163.2" y="251" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">power</text>
+<text x="213.59999" y="251" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">for</text>
+<text x="247.19998" y="251" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="280.8" y="251" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">card.</text>
+<line x1="915" y1="238" x2="915" y2="255" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="238" x2="948.6" y2="255" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="255" x2="16.2" y2="272" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="268" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="255" x2="49.8" y2="272" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="915" y1="255" x2="915" y2="272" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="255" x2="948.6" y2="272" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="272" x2="16.2" y2="289" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="285" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="272" x2="49.8" y2="289" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="54" y="285" fill="#56d364" textLength="8.4" lengthAdjust="spacingAndGlyphs">▌</text>
+<text x="70.799995" y="285" fill="#56d364" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">WHAT</text>
+<text x="112.799995" y="285" fill="#56d364" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">TO</text>
+<text x="138" y="285" fill="#56d364" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">DO</text>
+<line x1="915" y1="272" x2="915" y2="289" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="919.19995" y="285" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">ked</text>
+<line x1="948.6" y1="272" x2="948.6" y2="289" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="289" x2="16.2" y2="306" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="302" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="289" x2="49.8" y2="306" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="79.2" y="302" fill="#56d364" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="104.399994" y="302" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">Install</text>
+<text x="171.59999" y="302" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="205.2" y="302" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">latest</text>
+<text x="264" y="302" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">graphics</text>
+<text x="339.59998" y="302" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">driver</text>
+<text x="398.4" y="302" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">from</text>
+<text x="440.4" y="302" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="473.99997" y="302" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">NVIDIA,</text>
+<text x="541.19995" y="302" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">AMD</text>
+<text x="574.8" y="302" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">or</text>
+<text x="600" y="302" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">Intel</text>
+<text x="650.39996" y="302" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">website.</text>
+<text x="725.99994" y="302" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">If</text>
+<text x="751.19995" y="302" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">it</text>
+<text x="776.39996" y="302" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">already</text>
+<text x="843.6" y="302" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">is</text>
+<text x="868.8" y="302" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<line x1="915" y1="289" x2="915" y2="306" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="289" x2="948.6" y2="306" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="306" x2="16.2" y2="323" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="319" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="306" x2="49.8" y2="323" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="104.399994" y="319" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">latest,</text>
+<text x="171.59999" y="319" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">do</text>
+<text x="196.79999" y="319" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">a</text>
+<text x="213.59999" y="319" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">clean</text>
+<text x="264" y="319" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">install</text>
+<text x="331.19998" y="319" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">(the</text>
+<text x="373.19998" y="319" fill="#c9d1d9" textLength="75.6" lengthAdjust="spacingAndGlyphs">installer</text>
+<text x="457.19998" y="319" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">has</text>
+<text x="490.8" y="319" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">a</text>
+<text x="507.59998" y="319" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">'clean</text>
+<text x="566.39996" y="319" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">install'</text>
+<text x="642" y="319" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">or</text>
+<text x="667.19995" y="319" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">'factory</text>
+<text x="742.8" y="319" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">reset'</text>
+<text x="801.6" y="319" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">option).</text>
+<line x1="915" y1="306" x2="915" y2="323" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="306" x2="948.6" y2="323" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="323" x2="16.2" y2="340" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="336" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="323" x2="49.8" y2="340" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="79.2" y="336" fill="#56d364" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">2</text>
+<text x="104.399994" y="336" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">If</text>
+<text x="129.59999" y="336" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="163.2" y="336" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">problems</text>
+<text x="238.79999" y="336" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">started</text>
+<text x="306" y="336" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">after</text>
+<text x="356.4" y="336" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">a</text>
+<text x="373.19998" y="336" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">driver</text>
+<text x="431.99997" y="336" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">update,</text>
+<text x="499.19998" y="336" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">go</text>
+<text x="524.39996" y="336" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">back</text>
+<text x="566.39996" y="336" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">to</text>
+<text x="591.6" y="336" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="625.19995" y="336" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">previous</text>
+<text x="700.8" y="336" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">version.</text>
+<line x1="915" y1="323" x2="915" y2="340" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="323" x2="948.6" y2="340" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="340" x2="16.2" y2="357" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="353" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="340" x2="49.8" y2="357" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="79.2" y="353" fill="#56d364" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="104.399994" y="353" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">Check</text>
+<text x="154.79999" y="353" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="188.4" y="353" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">graphics</text>
+<text x="264" y="353" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">card</text>
+<text x="306" y="353" fill="#c9d1d9" textLength="92.399994" lengthAdjust="spacingAndGlyphs">temperature</text>
+<text x="406.8" y="353" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">under</text>
+<text x="457.19998" y="353" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">load</text>
+<text x="499.19998" y="353" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">(for</text>
+<text x="541.19995" y="353" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">example</text>
+<text x="608.39996" y="353" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">in</text>
+<text x="633.6" y="353" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">Task</text>
+<text x="675.6" y="353" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">Manager</text>
+<text x="742.8" y="353" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">&gt;</text>
+<text x="759.6" y="353" fill="#c9d1d9" textLength="109.2" lengthAdjust="spacingAndGlyphs">Performance).</text>
+<line x1="915" y1="340" x2="915" y2="357" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="340" x2="948.6" y2="357" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="357" x2="16.2" y2="374" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="370" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="357" x2="49.8" y2="374" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="104.399994" y="370" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">Clean</text>
+<text x="154.79999" y="370" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">dust</text>
+<text x="196.79999" y="370" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">from</text>
+<text x="238.79999" y="370" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="272.4" y="370" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">fans.</text>
+<line x1="915" y1="357" x2="915" y2="374" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="357" x2="948.6" y2="374" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="374" x2="16.2" y2="391" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="387" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="374" x2="49.8" y2="391" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="79.2" y="387" fill="#56d364" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">4</text>
+<text x="104.399994" y="387" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">Turn</text>
+<text x="146.4" y="387" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">off</text>
+<text x="180" y="387" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">any</text>
+<text x="213.59999" y="387" fill="#c9d1d9" textLength="75.6" lengthAdjust="spacingAndGlyphs">overclock</text>
+<text x="297.59998" y="387" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">or</text>
+<text x="322.8" y="387" fill="#c9d1d9" textLength="75.6" lengthAdjust="spacingAndGlyphs">undervolt</text>
+<text x="406.8" y="387" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">(MSI</text>
+<text x="448.8" y="387" fill="#c9d1d9" textLength="100.799995" lengthAdjust="spacingAndGlyphs">Afterburner,</text>
+<text x="558" y="387" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">Adrenalin,</text>
+<text x="650.39996" y="387" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">etc.).</text>
+<line x1="915" y1="374" x2="915" y2="391" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="919.19995" y="387" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">ll</text>
+<line x1="948.6" y1="374" x2="948.6" y2="391" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="391" x2="16.2" y2="408" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="404" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="391" x2="49.8" y2="408" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="79.2" y="404" fill="#56d364" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">5</text>
+<text x="104.399994" y="404" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">Make</text>
+<text x="146.4" y="404" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">sure</text>
+<text x="188.4" y="404" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="221.99998" y="404" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">card's</text>
+<text x="280.8" y="404" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">power</text>
+<text x="331.19998" y="404" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">cables</text>
+<text x="389.99997" y="404" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">are</text>
+<text x="423.59998" y="404" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">firmly</text>
+<text x="482.39996" y="404" fill="#c9d1d9" textLength="75.6" lengthAdjust="spacingAndGlyphs">connected</text>
+<text x="566.39996" y="404" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">and</text>
+<text x="600" y="404" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="633.6" y="404" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">power</text>
+<text x="684" y="404" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">supply</text>
+<text x="742.8" y="404" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">is</text>
+<text x="767.99994" y="404" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">strong</text>
+<text x="826.8" y="404" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">enough.</text>
+<line x1="915" y1="391" x2="915" y2="408" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="391" x2="948.6" y2="408" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="408" x2="16.2" y2="425" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="421" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="408" x2="49.8" y2="425" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="915" y1="408" x2="915" y2="425" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="408" x2="948.6" y2="425" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="425" x2="16.2" y2="442" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="438" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="425" x2="49.8" y2="442" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="54" y="438" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">▌</text>
+<text x="70.799995" y="438" fill="#6e7681" font-weight="700" textLength="75.6" lengthAdjust="spacingAndGlyphs">TECHNICAL</text>
+<text x="154.79999" y="438" fill="#6e7681" font-weight="700" textLength="58.799995" lengthAdjust="spacingAndGlyphs">DETAILS</text>
+<line x1="915" y1="425" x2="915" y2="442" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="425" x2="948.6" y2="442" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="442" x2="16.2" y2="459" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="455" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="442" x2="49.8" y2="459" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="455" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">Time</text>
+<line x1="167.4" y1="442" x2="167.4" y2="459" stroke="#6e7681" stroke-width="1.2"/>
+<text x="180" y="455" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">2026-12-18</text>
+<text x="272.4" y="455" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">20:29:16</text>
+<line x1="915" y1="442" x2="915" y2="459" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="919.19995" y="455" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">.</text>
+<line x1="948.6" y1="442" x2="948.6" y2="459" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="459" x2="16.2" y2="476" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="472" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="459" x2="49.8" y2="476" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="472" fill="#6e7681" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Source</text>
+<line x1="167.4" y1="459" x2="167.4" y2="476" stroke="#6e7681" stroke-width="1.2"/>
+<text x="180" y="472" fill="#c9d1d9" textLength="277.19998" lengthAdjust="spacingAndGlyphs">Microsoft-Windows-Kernel-Power/41</text>
+<line x1="915" y1="459" x2="915" y2="476" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="919.19995" y="472" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">er</text>
+<line x1="948.6" y1="459" x2="948.6" y2="476" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="476" x2="16.2" y2="493" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="489" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="476" x2="49.8" y2="493" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="489" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">Stop</text>
+<text x="112.799995" y="489" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">code</text>
+<line x1="167.4" y1="476" x2="167.4" y2="493" stroke="#6e7681" stroke-width="1.2"/>
+<text x="180" y="489" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">0x00000116</text>
+<line x1="915" y1="476" x2="915" y2="493" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="476" x2="948.6" y2="493" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="493" x2="16.2" y2="510" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="506" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="493" x2="49.8" y2="510" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="506" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">Name</text>
+<line x1="167.4" y1="493" x2="167.4" y2="510" stroke="#6e7681" stroke-width="1.2"/>
+<text x="180" y="506" fill="#c9d1d9" textLength="142.79999" lengthAdjust="spacingAndGlyphs">VIDEO_TDR_FAILURE</text>
+<line x1="915" y1="493" x2="915" y2="510" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="493" x2="948.6" y2="510" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="510" x2="16.2" y2="527" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="523" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="510" x2="49.8" y2="527" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="523" fill="#6e7681" textLength="84" lengthAdjust="spacingAndGlyphs">Parameters</text>
+<line x1="167.4" y1="510" x2="167.4" y2="527" stroke="#6e7681" stroke-width="1.2"/>
+<text x="180" y="523" fill="#c9d1d9" textLength="151.2" lengthAdjust="spacingAndGlyphs">0xFFFFA50B2C2E4010</text>
+<text x="348" y="523" fill="#c9d1d9" textLength="151.2" lengthAdjust="spacingAndGlyphs">0xFFFFF8047A3A1234</text>
+<text x="516" y="523" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">0x0</text>
+<text x="558" y="523" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">0xD</text>
+<line x1="915" y1="510" x2="915" y2="527" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="919.19995" y="523" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">I</text>
+<line x1="948.6" y1="510" x2="948.6" y2="527" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="527" x2="16.2" y2="544" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="540" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="527" x2="49.8" y2="544" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="540" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">Dump</text>
+<text x="112.799995" y="540" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">file</text>
+<line x1="167.4" y1="527" x2="167.4" y2="544" stroke="#6e7681" stroke-width="1.2"/>
+<text x="180" y="540" fill="#c9d1d9" textLength="319.19998" lengthAdjust="spacingAndGlyphs">C:\Windows\Minidump\121824-9000-01.dmp</text>
+<line x1="915" y1="527" x2="915" y2="544" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="527" x2="948.6" y2="544" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="544" x2="16.2" y2="561" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="557" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="544" x2="49.8" y2="552.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="49.8" y1="552.5" x2="54" y2="552.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="54" y1="552.5" x2="910.8009" y2="552.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="915.0009" y1="544" x2="915.0009" y2="552.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="910.8009" y1="552.5" x2="915.0009" y2="552.5" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="544" x2="948.6" y2="561" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="561" x2="16.2" y2="578" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="528.6" y1="561" x2="528.6" y2="578" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="537" y1="561" x2="537" y2="578" stroke="#6e7681" stroke-width="1.2"/>
+<text x="591.6" y="574" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">firmly</text>
+<text x="650.39996" y="574" fill="#c9d1d9" textLength="75.6" lengthAdjust="spacingAndGlyphs">connected</text>
+<text x="734.39996" y="574" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">and</text>
+<text x="767.99994" y="574" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="801.6" y="574" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">power</text>
+<text x="851.99994" y="574" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">supply</text>
+<text x="910.8" y="574" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">is</text>
+<line x1="948.6" y1="561" x2="948.6" y2="578" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="578" x2="16.2" y2="586.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="16.2" y1="586.5" x2="20.4" y2="586.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="20.4" y1="586.5" x2="524.3998" y2="586.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="528.5998" y1="578" x2="528.5998" y2="586.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="524.3998" y1="586.5" x2="528.5998" y2="586.5" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="537" y1="578" x2="537" y2="586.5" stroke="#6e7681" stroke-width="1.2"/><line x1="537" y1="586.5" x2="541.2" y2="586.5" stroke="#6e7681" stroke-width="1.2"/><line x1="541.2" y1="586.5" x2="944.4012" y2="586.5" stroke="#6e7681" stroke-width="1.2"/><line x1="948.6012" y1="578" x2="948.6012" y2="586.5" stroke="#6e7681" stroke-width="1.2"/><line x1="944.4012" y1="586.5" x2="948.6012" y2="586.5" stroke="#6e7681" stroke-width="1.2"/>
+<rect x="12" y="595" width="33.6" height="17" fill="#39c5cf"/><text x="20.4" y="608" fill="#0b0f14" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">↑↓</text>
+<text x="54" y="608" fill="#6e7681" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Scroll</text>
+<rect x="112.799995" y="595" width="33.6" height="17" fill="#39c5cf"/><text x="121.2" y="608" fill="#0b0f14" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">←→</text>
+<text x="154.79999" y="608" fill="#6e7681" textLength="75.6" lengthAdjust="spacingAndGlyphs">Prev/Next</text>
+<rect x="238.79999" y="595" width="25.199999" height="17" fill="#39c5cf"/><text x="247.19998" y="608" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">C</text>
+<text x="272.4" y="608" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">Copy</text>
+<rect x="314.4" y="595" width="42" height="17" fill="#39c5cf"/><text x="322.8" y="608" fill="#0b0f14" font-weight="700" textLength="25.199999" lengthAdjust="spacingAndGlyphs">Esc</text>
+<text x="364.8" y="608" fill="#6e7681" textLength="42" lengthAdjust="spacingAndGlyphs">Close</text>
+</g>
+</svg>

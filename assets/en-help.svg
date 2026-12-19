@@ -1,0 +1,305 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="964.7999" height="626" viewBox="0 0 964.7999 626">
+<rect width="100%" height="100%" rx="10" fill="#0d1117"/>
+<circle cx="20" cy="16" r="5" fill="#ff5f56"/><circle cx="38" cy="16" r="5" fill="#ffbd2e"/><circle cx="56" cy="16" r="5" fill="#27c93f"/>
+<g font-family="Cascadia Mono, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="14" xml:space="preserve" style="white-space:pre">
+<rect x="12" y="34" width="84" height="17" fill="#39c5cf"/><text x="20.4" y="47" fill="#0b0f14" font-weight="700" textLength="67.2" lengthAdjust="spacingAndGlyphs">WhyCrash</text>
+<rect x="96" y="34" width="8.4" height="17" fill="#141e2d"/><rect x="104.399994" y="34" width="184.79999" height="17" fill="#141e2d"/><text x="112.799995" y="47" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="129.59999" y="47" fill="#6e7681" textLength="67.2" lengthAdjust="spacingAndGlyphs">Overview</text>
+<text x="213.59999" y="47" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">2</text>
+<text x="230.4" y="47" fill="#6e7681" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Events</text>
+<rect x="289.19998" y="34" width="67.2" height="17" fill="#141e2d"/><text x="297.59998" y="47" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="314.4" y="47" fill="#39c5cf" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">Help</text>
+<rect x="356.4" y="34" width="209.99998" height="17" fill="#141e2d"/><rect x="566.39996" y="34" width="377.99997" height="17" fill="#141e2d"/><text x="566.39996" y="47" fill="#e3b341" textLength="33.6" lengthAdjust="spacingAndGlyphs">DEMO</text>
+<text x="608.39996" y="47" fill="#e3b341" textLength="33.6" lengthAdjust="spacingAndGlyphs">DATA</text>
+<text x="650.39996" y="47" fill="#e3b341" textLength="8.4" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="667.19995" y="47" fill="#e3b341" textLength="58.799995" lengthAdjust="spacingAndGlyphs">DEMO-PC</text>
+<text x="734.39996" y="47" fill="#e3b341" textLength="8.4" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="751.19995" y="47" fill="#e3b341" textLength="33.6" lengthAdjust="spacingAndGlyphs">Last</text>
+<text x="793.19995" y="47" fill="#e3b341" textLength="16.8" lengthAdjust="spacingAndGlyphs">30</text>
+<text x="818.39996" y="47" fill="#e3b341" textLength="33.6" lengthAdjust="spacingAndGlyphs">days</text>
+<text x="860.39996" y="47" fill="#e3b341" textLength="8.4" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="877.19995" y="47" fill="#e3b341" textLength="58.799995" lengthAdjust="spacingAndGlyphs">English</text>
+<rect x="944.39996" y="34" width="8.4" height="17" fill="#141e2d"/><line x1="16.2" y1="59.5" x2="20.4" y2="59.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="16.2" y1="59.5" x2="16.2" y2="68" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="28.8" y="64" fill="#39c5cf" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">Help</text>
+<line x1="70.799995" y1="59.5" x2="944.401" y2="59.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="944.401" y1="59.5" x2="948.601" y2="59.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="948.601" y1="59.5" x2="948.601" y2="68" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="68" x2="16.2" y2="85" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="81" fill="#39c5cf" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">__</text>
+<text x="104.399994" y="81" fill="#39c5cf" font-weight="700" textLength="25.199999" lengthAdjust="spacingAndGlyphs">___</text>
+<text x="205.2" y="81" fill="#39c5cf" font-weight="700" textLength="25.199999" lengthAdjust="spacingAndGlyphs">___</text>
+<text x="339.59998" y="81" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">_</text>
+<line x1="948.6" y1="68" x2="948.6" y2="85" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="85" x2="16.2" y2="102" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="98" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">\</text>
+<text x="54" y="98" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">\</text>
+<text x="96" y="98" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">/</text>
+<text x="112.799995" y="98" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">/</text>
+<text x="129.59999" y="98" fill="#39c5cf" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">|_</text>
+<text x="154.79999" y="98" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">_</text>
+<text x="180" y="98" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">_</text>
+<text x="196.79999" y="98" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">/</text>
+<text x="213.59999" y="98" fill="#39c5cf" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">__|_</text>
+<text x="255.59999" y="98" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">_</text>
+<text x="272.4" y="98" fill="#39c5cf" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">__</text>
+<text x="297.59998" y="98" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">_</text>
+<text x="314.4" y="98" fill="#39c5cf" font-weight="700" textLength="25.199999" lengthAdjust="spacingAndGlyphs">__|</text>
+<text x="348" y="98" fill="#39c5cf" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">|_</text>
+<line x1="948.6" y1="85" x2="948.6" y2="102" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="102" x2="16.2" y2="119" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="45.6" y="115" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">\</text>
+<text x="62.399998" y="115" fill="#39c5cf" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">\/\/</text>
+<text x="104.399994" y="115" fill="#39c5cf" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">/|</text>
+<text x="129.59999" y="115" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">'</text>
+<text x="146.4" y="115" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">\</text>
+<text x="163.2" y="115" fill="#39c5cf" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">||</text>
+<text x="188.4" y="115" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">|</text>
+<text x="205.2" y="115" fill="#39c5cf" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">(__|</text>
+<text x="247.19998" y="115" fill="#39c5cf" font-weight="700" textLength="25.199999" lengthAdjust="spacingAndGlyphs">'_/</text>
+<text x="280.8" y="115" fill="#39c5cf" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">_`</text>
+<text x="306" y="115" fill="#39c5cf" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">(_-&lt;</text>
+<text x="348" y="115" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">'</text>
+<text x="364.8" y="115" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">\</text>
+<line x1="948.6" y1="102" x2="948.6" y2="119" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="119" x2="16.2" y2="136" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="54" y="132" fill="#39c5cf" font-weight="700" textLength="50.399998" lengthAdjust="spacingAndGlyphs">\_/\_/</text>
+<text x="112.799995" y="132" fill="#39c5cf" font-weight="700" textLength="67.2" lengthAdjust="spacingAndGlyphs">|_||_\_,</text>
+<text x="188.4" y="132" fill="#39c5cf" font-weight="700" textLength="67.2" lengthAdjust="spacingAndGlyphs">|\___|_|</text>
+<text x="264" y="132" fill="#39c5cf" font-weight="700" textLength="117.59999" lengthAdjust="spacingAndGlyphs">\__,_/__/_||_|</text>
+<line x1="948.6" y1="119" x2="948.6" y2="136" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="136" x2="16.2" y2="153" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="154.79999" y="149" fill="#39c5cf" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">|__/</text>
+<line x1="948.6" y1="136" x2="948.6" y2="153" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="153" x2="16.2" y2="170" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="166" fill="#6e7681" textLength="50.399998" lengthAdjust="spacingAndGlyphs">v0.1.0</text>
+<text x="104.399994" y="166" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="129.59999" y="166" fill="#6e7681" textLength="25.199999" lengthAdjust="spacingAndGlyphs">Why</text>
+<text x="163.2" y="166" fill="#6e7681" textLength="25.199999" lengthAdjust="spacingAndGlyphs">did</text>
+<text x="196.79999" y="166" fill="#6e7681" textLength="16.8" lengthAdjust="spacingAndGlyphs">my</text>
+<text x="221.99998" y="166" fill="#6e7681" textLength="16.8" lengthAdjust="spacingAndGlyphs">PC</text>
+<text x="247.19998" y="166" fill="#6e7681" textLength="50.399998" lengthAdjust="spacingAndGlyphs">crash?</text>
+<text x="306" y="166" fill="#6e7681" textLength="42" lengthAdjust="spacingAndGlyphs">Plain</text>
+<text x="356.4" y="166" fill="#6e7681" textLength="58.799995" lengthAdjust="spacingAndGlyphs">answers</text>
+<text x="423.59998" y="166" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">from</text>
+<text x="465.59998" y="166" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">your</text>
+<text x="507.59998" y="166" fill="#6e7681" textLength="58.799995" lengthAdjust="spacingAndGlyphs">Windows</text>
+<text x="574.8" y="166" fill="#6e7681" textLength="42" lengthAdjust="spacingAndGlyphs">logs.</text>
+<line x1="948.6" y1="153" x2="948.6" y2="170" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="170" x2="16.2" y2="187" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="170" x2="948.6" y2="187" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="187" x2="16.2" y2="204" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="200" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">WhyCrash</text>
+<text x="112.799995" y="200" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">reads</text>
+<text x="163.2" y="200" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="196.79999" y="200" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">Windows</text>
+<text x="264" y="200" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">event</text>
+<text x="314.4" y="200" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">logs</text>
+<text x="356.4" y="200" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">and</text>
+<text x="389.99997" y="200" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">crash</text>
+<text x="440.4" y="200" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">dump</text>
+<text x="482.39996" y="200" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">files</text>
+<text x="532.8" y="200" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">on</text>
+<text x="558" y="200" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">this</text>
+<text x="600" y="200" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">PC,</text>
+<text x="633.6" y="200" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">finds</text>
+<text x="684" y="200" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">blue</text>
+<text x="725.99994" y="200" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">screens,</text>
+<text x="801.6" y="200" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">sudden</text>
+<line x1="948.6" y1="187" x2="948.6" y2="204" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="204" x2="16.2" y2="221" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="217" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">shutdowns,</text>
+<text x="129.59999" y="217" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">freezes</text>
+<text x="196.79999" y="217" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">and</text>
+<text x="230.4" y="217" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">app</text>
+<text x="264" y="217" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">crashes,</text>
+<text x="339.59998" y="217" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">and</text>
+<text x="373.19998" y="217" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">explains</text>
+<text x="448.8" y="217" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">in</text>
+<text x="473.99997" y="217" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">plain</text>
+<text x="524.39996" y="217" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">language</text>
+<text x="600" y="217" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">what</text>
+<text x="642" y="217" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">happened</text>
+<text x="717.6" y="217" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">and</text>
+<text x="751.19995" y="217" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">what</text>
+<text x="793.19995" y="217" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">to</text>
+<text x="818.39996" y="217" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">do.</text>
+<text x="851.99994" y="217" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">It</text>
+<text x="877.19995" y="217" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">only</text>
+<line x1="948.6" y1="204" x2="948.6" y2="221" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="221" x2="16.2" y2="238" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="234" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">reads:</text>
+<text x="96" y="234" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">nothing</text>
+<text x="163.2" y="234" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">on</text>
+<text x="188.4" y="234" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">your</text>
+<text x="230.4" y="234" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">PC</text>
+<text x="255.59999" y="234" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">is</text>
+<text x="280.8" y="234" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">changed.</text>
+<line x1="948.6" y1="221" x2="948.6" y2="238" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="238" x2="16.2" y2="255" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="238" x2="948.6" y2="255" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="255" x2="16.2" y2="272" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="268" fill="#39c5cf" textLength="8.4" lengthAdjust="spacingAndGlyphs">▌</text>
+<text x="54" y="268" fill="#39c5cf" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">KEYS</text>
+<line x1="948.6" y1="255" x2="948.6" y2="272" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="272" x2="16.2" y2="289" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="272" width="109.2" height="17" fill="#39c5cf"/><text x="62.399998" y="285" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">↑</text>
+<text x="79.2" y="285" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">↓</text>
+<text x="180" y="285" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">Move</text>
+<text x="221.99998" y="285" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">up</text>
+<text x="247.19998" y="285" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">and</text>
+<text x="280.8" y="285" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">down</text>
+<text x="322.8" y="285" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">in</text>
+<text x="348" y="285" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">a</text>
+<text x="364.8" y="285" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">list</text>
+<line x1="948.6" y1="272" x2="948.6" y2="289" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="289" x2="16.2" y2="306" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="289" width="109.2" height="17" fill="#39c5cf"/><text x="62.399998" y="302" fill="#0b0f14" font-weight="700" textLength="42" lengthAdjust="spacingAndGlyphs">Enter</text>
+<text x="180" y="302" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">Open</text>
+<text x="221.99998" y="302" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">details,</text>
+<text x="297.59998" y="302" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">or</text>
+<text x="322.8" y="302" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="356.4" y="302" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">events</text>
+<text x="415.19998" y="302" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">behind</text>
+<text x="473.99997" y="302" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">a</text>
+<text x="490.8" y="302" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">finding</text>
+<line x1="948.6" y1="289" x2="948.6" y2="306" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="306" x2="16.2" y2="323" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="306" width="109.2" height="17" fill="#39c5cf"/><text x="62.399998" y="319" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">←</text>
+<text x="79.2" y="319" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">→</text>
+<text x="180" y="319" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Change</text>
+<text x="238.79999" y="319" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="272.4" y="319" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">event</text>
+<text x="322.8" y="319" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">filter</text>
+<line x1="948.6" y1="306" x2="948.6" y2="323" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="323" x2="16.2" y2="340" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="323" width="109.2" height="17" fill="#39c5cf"/><text x="62.399998" y="336" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">/</text>
+<text x="180" y="336" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Search</text>
+<text x="238.79999" y="336" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">events</text>
+<text x="297.59998" y="336" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">(app,</text>
+<text x="348" y="336" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">driver,</text>
+<text x="415.19998" y="336" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">code...)</text>
+<line x1="948.6" y1="323" x2="948.6" y2="340" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="340" x2="16.2" y2="357" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="340" width="109.2" height="17" fill="#39c5cf"/><text x="62.399998" y="353" fill="#0b0f14" font-weight="700" textLength="25.199999" lengthAdjust="spacingAndGlyphs">Tab</text>
+<text x="104.399994" y="353" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="121.2" y="353" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">2</text>
+<text x="138" y="353" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="180" y="353" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Switch</text>
+<text x="238.79999" y="353" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">screen</text>
+<line x1="948.6" y1="340" x2="948.6" y2="357" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="357" x2="16.2" y2="374" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="357" width="109.2" height="17" fill="#39c5cf"/><text x="62.399998" y="370" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">P</text>
+<text x="180" y="370" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Change</text>
+<text x="238.79999" y="370" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="272.4" y="370" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">period:</text>
+<text x="339.59998" y="370" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">7,</text>
+<text x="364.8" y="370" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">30,</text>
+<text x="398.4" y="370" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">90</text>
+<text x="423.59998" y="370" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">or</text>
+<text x="448.8" y="370" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">365</text>
+<text x="482.39996" y="370" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">days</text>
+<line x1="948.6" y1="357" x2="948.6" y2="374" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="374" x2="16.2" y2="391" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="374" width="109.2" height="17" fill="#39c5cf"/><text x="62.399998" y="387" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">L</text>
+<text x="180" y="387" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Change</text>
+<text x="238.79999" y="387" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="272.4" y="387" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">language</text>
+<line x1="948.6" y1="374" x2="948.6" y2="391" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="391" x2="16.2" y2="408" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="391" width="109.2" height="17" fill="#39c5cf"/><text x="62.399998" y="404" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">E</text>
+<text x="180" y="404" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">Save</text>
+<text x="221.99998" y="404" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="255.59999" y="404" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">report</text>
+<text x="314.4" y="404" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">as</text>
+<text x="339.59998" y="404" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">a</text>
+<text x="356.4" y="404" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">text</text>
+<text x="398.4" y="404" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">file</text>
+<text x="440.4" y="404" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">(on</text>
+<text x="473.99997" y="404" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="507.59998" y="404" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">Desktop)</text>
+<line x1="948.6" y1="391" x2="948.6" y2="408" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="408" x2="16.2" y2="425" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="408" width="109.2" height="17" fill="#39c5cf"/><text x="62.399998" y="421" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">C</text>
+<text x="180" y="421" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">Copy</text>
+<text x="221.99998" y="421" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="255.59999" y="421" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">report</text>
+<text x="314.4" y="421" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">to</text>
+<text x="339.59998" y="421" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="373.19998" y="421" fill="#c9d1d9" textLength="75.6" lengthAdjust="spacingAndGlyphs">clipboard</text>
+<line x1="948.6" y1="408" x2="948.6" y2="425" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="425" x2="16.2" y2="442" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="425" width="109.2" height="17" fill="#39c5cf"/><text x="62.399998" y="438" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">R</text>
+<text x="180" y="438" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">Read</text>
+<text x="221.99998" y="438" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="255.59999" y="438" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">logs</text>
+<text x="297.59998" y="438" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">again</text>
+<line x1="948.6" y1="425" x2="948.6" y2="442" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="442" x2="16.2" y2="459" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="442" width="109.2" height="17" fill="#39c5cf"/><text x="62.399998" y="455" fill="#0b0f14" font-weight="700" textLength="25.199999" lengthAdjust="spacingAndGlyphs">Esc</text>
+<text x="180" y="455" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Close,</text>
+<text x="238.79999" y="455" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">clear</text>
+<text x="289.19998" y="455" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">the</text>
+<text x="322.8" y="455" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">filter,</text>
+<text x="389.99997" y="455" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">or</text>
+<text x="415.19998" y="455" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">go</text>
+<text x="440.4" y="455" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">back</text>
+<line x1="948.6" y1="442" x2="948.6" y2="459" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="459" x2="16.2" y2="476" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="459" width="109.2" height="17" fill="#39c5cf"/><text x="62.399998" y="472" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">Q</text>
+<text x="180" y="472" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">Quit</text>
+<line x1="948.6" y1="459" x2="948.6" y2="476" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="476" x2="16.2" y2="493" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="476" x2="948.6" y2="493" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="493" x2="16.2" y2="510" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="506" fill="#39c5cf" textLength="8.4" lengthAdjust="spacingAndGlyphs">▌</text>
+<text x="54" y="506" fill="#39c5cf" font-weight="700" textLength="67.2" lengthAdjust="spacingAndGlyphs">SEVERITY</text>
+<line x1="948.6" y1="493" x2="948.6" y2="510" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="510" x2="16.2" y2="527" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="510" width="109.2" height="17" fill="#d64545"/><text x="62.399998" y="523" fill="#f0f6fc" font-weight="700" textLength="67.2" lengthAdjust="spacingAndGlyphs">CRITICAL</text>
+<text x="180" y="523" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">The</text>
+<text x="213.59999" y="523" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">PC</text>
+<text x="238.79999" y="523" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">crashed,</text>
+<text x="314.4" y="523" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">turned</text>
+<text x="373.19998" y="523" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">off,</text>
+<text x="415.19998" y="523" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">or</text>
+<text x="440.4" y="523" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">reported</text>
+<text x="516" y="523" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">a</text>
+<text x="532.8" y="523" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">serious</text>
+<text x="600" y="523" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">hardware</text>
+<text x="675.6" y="523" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">or</text>
+<text x="700.8" y="523" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">disk</text>
+<text x="742.8" y="523" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">problem.</text>
+<line x1="948.6" y1="510" x2="948.6" y2="527" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="527" x2="16.2" y2="544" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="527" width="109.2" height="17" fill="#e3b341"/><text x="62.399998" y="540" fill="#0b0f14" font-weight="700" textLength="58.799995" lengthAdjust="spacingAndGlyphs">WARNING</text>
+<text x="180" y="540" fill="#c9d1d9" textLength="75.6" lengthAdjust="spacingAndGlyphs">Something</text>
+<text x="264" y="540" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">failed</text>
+<text x="322.8" y="540" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">and</text>
+<text x="356.4" y="540" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">recovered,</text>
+<text x="448.8" y="540" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">or</text>
+<text x="473.99997" y="540" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">a</text>
+<text x="490.8" y="540" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">program</text>
+<text x="558" y="540" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">crashed.</text>
+<line x1="948.6" y1="527" x2="948.6" y2="544" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="544" x2="16.2" y2="561" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="544" width="109.2" height="17" fill="#2f6fd6"/><text x="62.399998" y="557" fill="#f0f6fc" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">INFO</text>
+<text x="180" y="557" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">Worth</text>
+<text x="230.4" y="557" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">knowing,</text>
+<text x="306" y="557" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">but</text>
+<text x="339.59998" y="557" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">not</text>
+<text x="373.19998" y="557" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">harmful</text>
+<text x="440.4" y="557" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">on</text>
+<text x="465.59998" y="557" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">its</text>
+<text x="499.19998" y="557" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">own.</text>
+<line x1="948.6" y1="544" x2="948.6" y2="561" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="561" x2="16.2" y2="578" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="561" x2="948.6" y2="578" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="16.2" y1="578" x2="16.2" y2="586.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="16.2" y1="586.5" x2="20.4" y2="586.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="20.4" y1="586.5" x2="944.401" y2="586.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="948.601" y1="578" x2="948.601" y2="586.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="944.401" y1="586.5" x2="948.601" y2="586.5" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="12" y="595" width="42" height="17" fill="#39c5cf"/><text x="20.4" y="608" fill="#0b0f14" font-weight="700" textLength="25.199999" lengthAdjust="spacingAndGlyphs">Tab</text>
+<text x="62.399998" y="608" fill="#6e7681" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Screen</text>
+<rect x="121.2" y="595" width="25.199999" height="17" fill="#39c5cf"/><text x="129.59999" y="608" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">L</text>
+<text x="154.79999" y="608" fill="#6e7681" textLength="67.2" lengthAdjust="spacingAndGlyphs">Language</text>
+<rect x="230.4" y="595" width="42" height="17" fill="#39c5cf"/><text x="238.79999" y="608" fill="#0b0f14" font-weight="700" textLength="25.199999" lengthAdjust="spacingAndGlyphs">Esc</text>
+<text x="280.8" y="608" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">Back</text>
+<rect x="322.8" y="595" width="25.199999" height="17" fill="#39c5cf"/><text x="331.19998" y="608" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">Q</text>
+<text x="356.4" y="608" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">Quit</text>
+</g>
+</svg>

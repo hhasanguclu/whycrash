@@ -1,0 +1,355 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="964.7999" height="626" viewBox="0 0 964.7999 626">
+<rect width="100%" height="100%" rx="10" fill="#0d1117"/>
+<circle cx="20" cy="16" r="5" fill="#ff5f56"/><circle cx="38" cy="16" r="5" fill="#ffbd2e"/><circle cx="56" cy="16" r="5" fill="#27c93f"/>
+<g font-family="Cascadia Mono, Consolas, DejaVu Sans Mono, Menlo, monospace" font-size="14" xml:space="preserve" style="white-space:pre">
+<rect x="12" y="34" width="84" height="17" fill="#39c5cf"/><text x="20.4" y="47" fill="#0b0f14" font-weight="700" textLength="67.2" lengthAdjust="spacingAndGlyphs">WhyCrash</text>
+<rect x="96" y="34" width="8.4" height="17" fill="#141e2d"/><rect x="104.399994" y="34" width="125.99999" height="17" fill="#141e2d"/><text x="112.799995" y="47" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="129.59999" y="47" fill="#6e7681" textLength="42" lengthAdjust="spacingAndGlyphs">Genel</text>
+<text x="180" y="47" fill="#6e7681" textLength="42" lengthAdjust="spacingAndGlyphs">bakış</text>
+<rect x="230.4" y="34" width="92.399994" height="17" fill="#141e2d"/><text x="238.79999" y="47" fill="#39c5cf" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">2</text>
+<text x="255.59999" y="47" fill="#39c5cf" font-weight="700" textLength="58.799995" lengthAdjust="spacingAndGlyphs">Olaylar</text>
+<rect x="322.8" y="34" width="84" height="17" fill="#141e2d"/><text x="331.19998" y="47" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="348" y="47" fill="#6e7681" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Yardım</text>
+<rect x="406.8" y="34" width="176.4" height="17" fill="#141e2d"/><rect x="583.19995" y="34" width="361.19998" height="17" fill="#141e2d"/><text x="583.19995" y="47" fill="#e3b341" textLength="42" lengthAdjust="spacingAndGlyphs">ÖRNEK</text>
+<text x="633.6" y="47" fill="#e3b341" textLength="33.6" lengthAdjust="spacingAndGlyphs">VERİ</text>
+<text x="675.6" y="47" fill="#e3b341" textLength="8.4" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="692.39996" y="47" fill="#e3b341" textLength="58.799995" lengthAdjust="spacingAndGlyphs">DEMO-PC</text>
+<text x="759.6" y="47" fill="#e3b341" textLength="8.4" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="776.39996" y="47" fill="#e3b341" textLength="25.199999" lengthAdjust="spacingAndGlyphs">Son</text>
+<text x="809.99994" y="47" fill="#e3b341" textLength="16.8" lengthAdjust="spacingAndGlyphs">30</text>
+<text x="835.19995" y="47" fill="#e3b341" textLength="25.199999" lengthAdjust="spacingAndGlyphs">gün</text>
+<text x="868.8" y="47" fill="#e3b341" textLength="8.4" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="885.6" y="47" fill="#e3b341" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Türkçe</text>
+<rect x="944.39996" y="34" width="8.4" height="17" fill="#141e2d"/><line x1="16.2" y1="59.5" x2="20.4" y2="59.5" stroke="#6e7681" stroke-width="1.2"/><line x1="16.2" y1="59.5" x2="16.2" y2="68" stroke="#6e7681" stroke-width="1.2"/>
+<text x="28.8" y="64" fill="#6e7681" font-weight="700" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Filtre</text>
+<line x1="87.6" y1="59.5" x2="944.401" y2="59.5" stroke="#6e7681" stroke-width="1.2"/><line x1="944.401" y1="59.5" x2="948.601" y2="59.5" stroke="#6e7681" stroke-width="1.2"/><line x1="948.601" y1="59.5" x2="948.601" y2="68" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="68" x2="16.2" y2="85" stroke="#6e7681" stroke-width="1.2"/>
+<rect x="20.4" y="68" width="25.199999" height="17" fill="#39c5cf"/><text x="28.8" y="81" fill="#0b0f14" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">Tü</text>
+<line x1="49.8" y1="76.5" x2="54" y2="76.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="49.8" y1="76.5" x2="49.8" y2="85" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="62.399998" y="81" fill="#39c5cf" font-weight="700" textLength="84" lengthAdjust="spacingAndGlyphs">Ayrıntılar</text>
+<text x="154.79999" y="81" fill="#39c5cf" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">2/26</text>
+<line x1="196.79999" y1="76.5" x2="910.8009" y2="76.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="910.8009" y1="76.5" x2="915.0009" y2="76.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="915.0009" y1="76.5" x2="915.0009" y2="85" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="68" x2="948.6" y2="85" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="85" x2="16.2" y2="93.5" stroke="#6e7681" stroke-width="1.2"/><line x1="16.2" y1="93.5" x2="20.4" y2="93.5" stroke="#6e7681" stroke-width="1.2"/><line x1="20.4" y1="93.5" x2="45.6" y2="93.5" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="49.8" y1="85" x2="49.8" y2="102" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="54" y="85" width="67.2" height="17" fill="#d64545"/><text x="62.399998" y="98" fill="#f0f6fc" font-weight="700" textLength="50.399998" lengthAdjust="spacingAndGlyphs">KRİTİK</text>
+<text x="138" y="98" fill="#6e7681" textLength="84" lengthAdjust="spacingAndGlyphs">2026-12-18</text>
+<text x="230.4" y="98" fill="#6e7681" textLength="67.2" lengthAdjust="spacingAndGlyphs">20:29:17</text>
+<line x1="915" y1="85" x2="915" y2="102" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="919.19995" y1="93.5" x2="944.4" y2="93.5" stroke="#6e7681" stroke-width="1.2"/><line x1="948.60004" y1="85" x2="948.60004" y2="93.5" stroke="#6e7681" stroke-width="1.2"/><line x1="944.4" y1="93.5" x2="948.60004" y2="93.5" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="110.5" x2="20.4" y2="110.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="16.2" y1="110.5" x2="16.2" y2="119" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="28.8" y="115" fill="#39c5cf" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">Ol</text>
+<line x1="49.8" y1="102" x2="49.8" y2="119" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="62.399998" y="115" fill="#ff6b6b" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">Mavi</text>
+<text x="104.399994" y="115" fill="#ff6b6b" font-weight="700" textLength="50.399998" lengthAdjust="spacingAndGlyphs">ekran:</text>
+<text x="163.2" y="115" fill="#ff6b6b" font-weight="700" textLength="142.79999" lengthAdjust="spacingAndGlyphs">VIDEO_TDR_FAILURE</text>
+<line x1="915" y1="102" x2="915" y2="119" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="919.19995" y1="110.5" x2="944.4" y2="110.5" stroke="#6e7681" stroke-width="1.2"/><line x1="944.4" y1="110.5" x2="948.60004" y2="110.5" stroke="#6e7681" stroke-width="1.2"/><line x1="948.60004" y1="110.5" x2="948.60004" y2="119" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="119" x2="16.2" y2="136" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="132" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="119" x2="49.8" y2="136" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="915" y1="119" x2="915" y2="136" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="119" x2="948.6" y2="136" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="136" x2="16.2" y2="153" stroke="#39c5cf" stroke-width="1.2"/>
+<rect x="20.4" y="136" width="16.8" height="17" fill="#283c50"/><text x="20.4" y="149" fill="#c9d1d9" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">►</text>
+<rect x="37.199997" y="136" width="8.4" height="17" fill="#283c50"/><text x="37.199997" y="149" fill="#6e7681" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="136" x2="49.8" y2="153" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="54" y="149" fill="#39c5cf" textLength="8.4" lengthAdjust="spacingAndGlyphs">▌</text>
+<text x="70.799995" y="149" fill="#39c5cf" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">NE</text>
+<text x="96" y="149" fill="#39c5cf" font-weight="700" textLength="33.6" lengthAdjust="spacingAndGlyphs">OLDU</text>
+<line x1="915" y1="136" x2="915" y2="153" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="136" x2="948.6" y2="153" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="153" x2="16.2" y2="170" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="166" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="153" x2="49.8" y2="170" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="166" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">Ekran</text>
+<text x="121.2" y="166" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">kartı</text>
+<text x="171.59999" y="166" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">sürücüsü</text>
+<text x="247.19998" y="166" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">yanıt</text>
+<text x="297.59998" y="166" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">vermeyi</text>
+<text x="364.8" y="166" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">durdurdu</text>
+<text x="440.4" y="166" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">ve</text>
+<text x="465.59998" y="166" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">Windows</text>
+<text x="532.8" y="166" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">onu</text>
+<text x="566.39996" y="166" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">yeniden</text>
+<text x="633.6" y="166" fill="#c9d1d9" textLength="100.799995" lengthAdjust="spacingAndGlyphs">başlatamadı.</text>
+<line x1="915" y1="153" x2="915" y2="170" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="153" x2="948.6" y2="170" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="170" x2="16.2" y2="187" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="183" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="170" x2="49.8" y2="187" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="915" y1="170" x2="915" y2="187" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="170" x2="948.6" y2="187" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="187" x2="16.2" y2="204" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="200" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="187" x2="49.8" y2="204" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="54" y="200" fill="#39c5cf" textLength="8.4" lengthAdjust="spacingAndGlyphs">▌</text>
+<text x="70.799995" y="200" fill="#39c5cf" font-weight="700" textLength="42" lengthAdjust="spacingAndGlyphs">OLASI</text>
+<text x="121.2" y="200" fill="#39c5cf" font-weight="700" textLength="42" lengthAdjust="spacingAndGlyphs">NEDEN</text>
+<line x1="915" y1="187" x2="915" y2="204" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="927.6" y="200" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">ve</text>
+<line x1="948.6" y1="187" x2="948.6" y2="204" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="204" x2="16.2" y2="221" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="217" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="204" x2="49.8" y2="221" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="217" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Grafik</text>
+<text x="129.59999" y="217" fill="#c9d1d9" textLength="92.399994" lengthAdjust="spacingAndGlyphs">sorunlarına</text>
+<text x="230.4" y="217" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">genellikle</text>
+<text x="322.8" y="217" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">ekran</text>
+<text x="373.19998" y="217" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">kartı</text>
+<text x="423.59998" y="217" fill="#c9d1d9" textLength="75.6" lengthAdjust="spacingAndGlyphs">sürücüsü,</text>
+<text x="507.59998" y="217" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">aşırı</text>
+<text x="558" y="217" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">ısınan</text>
+<text x="616.8" y="217" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">veya</text>
+<text x="658.8" y="217" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">hız</text>
+<text x="692.39996" y="217" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">aşırtılmış</text>
+<text x="784.8" y="217" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">bir</text>
+<text x="818.39996" y="217" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">kart</text>
+<text x="860.39996" y="217" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">ya</text>
+<text x="885.6" y="217" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">da</text>
+<line x1="915" y1="204" x2="915" y2="221" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="204" x2="948.6" y2="221" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="221" x2="16.2" y2="238" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="234" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="221" x2="49.8" y2="238" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="234" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">kart</text>
+<text x="112.799995" y="234" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">için</text>
+<text x="154.79999" y="234" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">yetersiz</text>
+<text x="230.4" y="234" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">güç</text>
+<text x="264" y="234" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">neden</text>
+<text x="314.4" y="234" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">olur.</text>
+<line x1="915" y1="221" x2="915" y2="238" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="221" x2="948.6" y2="238" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="238" x2="16.2" y2="255" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="251" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="238" x2="49.8" y2="255" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="915" y1="238" x2="915" y2="255" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="238" x2="948.6" y2="255" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="255" x2="16.2" y2="272" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="268" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="255" x2="49.8" y2="272" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="54" y="268" fill="#56d364" textLength="8.4" lengthAdjust="spacingAndGlyphs">▌</text>
+<text x="70.799995" y="268" fill="#56d364" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">NE</text>
+<text x="96" y="268" fill="#56d364" font-weight="700" textLength="58.799995" lengthAdjust="spacingAndGlyphs">YAPMALI</text>
+<line x1="915" y1="255" x2="915" y2="272" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="255" x2="948.6" y2="272" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="272" x2="16.2" y2="289" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="285" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="272" x2="49.8" y2="289" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="79.2" y="285" fill="#56d364" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="104.399994" y="285" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">NVIDIA,</text>
+<text x="171.59999" y="285" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">AMD</text>
+<text x="205.2" y="285" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">veya</text>
+<text x="247.19998" y="285" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">Intel</text>
+<text x="297.59998" y="285" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">web</text>
+<text x="331.19998" y="285" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">sitesinden</text>
+<text x="423.59998" y="285" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">en</text>
+<text x="448.8" y="285" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">son</text>
+<text x="482.39996" y="285" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">ekran</text>
+<text x="532.8" y="285" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">kartı</text>
+<text x="583.19995" y="285" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">sürücüsünü</text>
+<text x="675.6" y="285" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">kurun.</text>
+<text x="734.39996" y="285" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">Zaten</text>
+<text x="784.8" y="285" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">en</text>
+<text x="809.99994" y="285" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">sondaysa</text>
+<line x1="915" y1="272" x2="915" y2="289" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="919.19995" y="285" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">bir</text>
+<line x1="948.6" y1="272" x2="948.6" y2="289" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="289" x2="16.2" y2="306" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="302" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="289" x2="49.8" y2="306" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="104.399994" y="302" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">temiz</text>
+<text x="154.79999" y="302" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">kurulum</text>
+<text x="221.99998" y="302" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">yapın</text>
+<text x="272.4" y="302" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">(kurulum</text>
+<text x="348" y="302" fill="#c9d1d9" textLength="92.399994" lengthAdjust="spacingAndGlyphs">programında</text>
+<text x="448.8" y="302" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">'temiz</text>
+<text x="507.59998" y="302" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">kurulum'</text>
+<text x="583.19995" y="302" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">veya</text>
+<text x="625.19995" y="302" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">'fabrika</text>
+<text x="700.8" y="302" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">ayarlarına</text>
+<text x="793.19995" y="302" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">sıfırla'</text>
+<line x1="915" y1="289" x2="915" y2="306" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="919.19995" y="302" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">r.</text>
+<line x1="948.6" y1="289" x2="948.6" y2="306" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="306" x2="16.2" y2="323" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="319" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="306" x2="49.8" y2="323" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="104.399994" y="319" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">seçeneği</text>
+<text x="180" y="319" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">vardır).</text>
+<line x1="915" y1="306" x2="915" y2="323" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="306" x2="948.6" y2="323" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="323" x2="16.2" y2="340" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="336" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="323" x2="49.8" y2="340" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="79.2" y="336" fill="#56d364" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">2</text>
+<text x="104.399994" y="336" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">Sorunlar</text>
+<text x="180" y="336" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">bir</text>
+<text x="213.59999" y="336" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">sürücü</text>
+<text x="272.4" y="336" fill="#c9d1d9" textLength="134.4" lengthAdjust="spacingAndGlyphs">güncellemesinden</text>
+<text x="415.19998" y="336" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">sonra</text>
+<text x="465.59998" y="336" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">başladıysa</text>
+<text x="558" y="336" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">önceki</text>
+<text x="616.8" y="336" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">sürüme</text>
+<text x="675.6" y="336" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">geri</text>
+<text x="717.6" y="336" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">dönün.</text>
+<line x1="915" y1="323" x2="915" y2="340" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="323" x2="948.6" y2="340" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="340" x2="16.2" y2="357" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="353" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="340" x2="49.8" y2="357" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="79.2" y="353" fill="#56d364" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="104.399994" y="353" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">Ekran</text>
+<text x="154.79999" y="353" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">kartının</text>
+<text x="230.4" y="353" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">yük</text>
+<text x="264" y="353" fill="#c9d1d9" textLength="75.6" lengthAdjust="spacingAndGlyphs">altındaki</text>
+<text x="348" y="353" fill="#c9d1d9" textLength="92.399994" lengthAdjust="spacingAndGlyphs">sıcaklığını</text>
+<text x="448.8" y="353" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">kontrol</text>
+<text x="516" y="353" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">edin</text>
+<text x="558" y="353" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">(örneğin</text>
+<text x="633.6" y="353" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">Görev</text>
+<text x="684" y="353" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">Yöneticisi</text>
+<text x="776.39996" y="353" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">&gt;</text>
+<text x="793.19995" y="353" fill="#c9d1d9" textLength="100.799995" lengthAdjust="spacingAndGlyphs">Performans).</text>
+<line x1="915" y1="340" x2="915" y2="357" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="919.19995" y="353" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">n</text>
+<line x1="948.6" y1="340" x2="948.6" y2="357" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="357" x2="16.2" y2="374" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="370" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="357" x2="49.8" y2="374" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="104.399994" y="370" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">Fanlardaki</text>
+<text x="196.79999" y="370" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">tozu</text>
+<text x="238.79999" y="370" fill="#c9d1d9" textLength="92.399994" lengthAdjust="spacingAndGlyphs">temizleyin.</text>
+<line x1="915" y1="357" x2="915" y2="374" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="927.6" y="370" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">en</text>
+<line x1="948.6" y1="357" x2="948.6" y2="374" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="374" x2="16.2" y2="391" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="387" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="374" x2="49.8" y2="391" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="79.2" y="387" fill="#56d364" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">4</text>
+<text x="104.399994" y="387" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">Varsa</text>
+<text x="154.79999" y="387" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">hız</text>
+<text x="188.4" y="387" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">aşırtma</text>
+<text x="255.59999" y="387" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">veya</text>
+<text x="297.59998" y="387" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">voltaj</text>
+<text x="356.4" y="387" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">düşürme</text>
+<text x="423.59998" y="387" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">ayarlarını</text>
+<text x="516" y="387" fill="#c9d1d9" textLength="58.799995" lengthAdjust="spacingAndGlyphs">kapatın</text>
+<text x="583.19995" y="387" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">(MSI</text>
+<text x="625.19995" y="387" fill="#c9d1d9" textLength="100.799995" lengthAdjust="spacingAndGlyphs">Afterburner,</text>
+<text x="734.39996" y="387" fill="#c9d1d9" textLength="75.6" lengthAdjust="spacingAndGlyphs">Adrenalin</text>
+<text x="818.39996" y="387" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">vb.).</text>
+<line x1="915" y1="374" x2="915" y2="391" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="374" x2="948.6" y2="391" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="391" x2="16.2" y2="408" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="404" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="391" x2="49.8" y2="408" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="79.2" y="404" fill="#56d364" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">5</text>
+<text x="104.399994" y="404" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Kartın</text>
+<text x="163.2" y="404" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">güç</text>
+<text x="196.79999" y="404" fill="#c9d1d9" textLength="100.799995" lengthAdjust="spacingAndGlyphs">kablolarının</text>
+<text x="306" y="404" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">sıkıca</text>
+<text x="364.8" y="404" fill="#c9d1d9" textLength="50.399998" lengthAdjust="spacingAndGlyphs">takılı</text>
+<text x="423.59998" y="404" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">olduğundan</text>
+<text x="516" y="404" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">ve</text>
+<text x="541.19995" y="404" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">güç</text>
+<text x="574.8" y="404" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">kaynağının</text>
+<text x="667.19995" y="404" fill="#c9d1d9" textLength="75.6" lengthAdjust="spacingAndGlyphs">yeterince</text>
+<text x="751.19995" y="404" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">güçlü</text>
+<text x="801.6" y="404" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">olduğundan</text>
+<line x1="915" y1="391" x2="915" y2="408" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="919.19995" y="404" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">ka</text>
+<line x1="948.6" y1="391" x2="948.6" y2="408" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="408" x2="16.2" y2="425" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="421" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="408" x2="49.8" y2="425" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="104.399994" y="421" fill="#c9d1d9" textLength="33.6" lengthAdjust="spacingAndGlyphs">emin</text>
+<text x="146.4" y="421" fill="#c9d1d9" textLength="42" lengthAdjust="spacingAndGlyphs">olun.</text>
+<line x1="915" y1="408" x2="915" y2="425" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="408" x2="948.6" y2="425" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="425" x2="16.2" y2="442" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="438" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="425" x2="49.8" y2="442" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="915" y1="425" x2="915" y2="442" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="919.19995" y="438" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">nra</text>
+<line x1="948.6" y1="425" x2="948.6" y2="442" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="442" x2="16.2" y2="459" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="455" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="442" x2="49.8" y2="459" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="54" y="455" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">▌</text>
+<text x="70.799995" y="455" fill="#6e7681" font-weight="700" textLength="50.399998" lengthAdjust="spacingAndGlyphs">TEKNİK</text>
+<text x="129.59999" y="455" fill="#6e7681" font-weight="700" textLength="84" lengthAdjust="spacingAndGlyphs">AYRINTILAR</text>
+<line x1="915" y1="442" x2="915" y2="459" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="442" x2="948.6" y2="459" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="459" x2="16.2" y2="476" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="472" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="459" x2="49.8" y2="476" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="472" fill="#6e7681" textLength="42" lengthAdjust="spacingAndGlyphs">Zaman</text>
+<line x1="192.59999" y1="459" x2="192.59999" y2="476" stroke="#6e7681" stroke-width="1.2"/>
+<text x="205.2" y="472" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">2026-12-18</text>
+<text x="297.59998" y="472" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">20:29:17</text>
+<line x1="915" y1="459" x2="915" y2="476" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="919.19995" y="472" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">ı</text>
+<line x1="948.6" y1="459" x2="948.6" y2="476" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="476" x2="16.2" y2="493" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="489" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="476" x2="49.8" y2="493" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="489" fill="#6e7681" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Kaynak</text>
+<line x1="192.59999" y1="476" x2="192.59999" y2="493" stroke="#6e7681" stroke-width="1.2"/>
+<text x="205.2" y="489" fill="#c9d1d9" textLength="277.19998" lengthAdjust="spacingAndGlyphs">Microsoft-Windows-Kernel-Power/41</text>
+<line x1="915" y1="476" x2="915" y2="493" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="919.19995" y="489" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">&gt;</text>
+<line x1="948.6" y1="476" x2="948.6" y2="493" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="493" x2="16.2" y2="510" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="506" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="493" x2="49.8" y2="510" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="506" fill="#6e7681" textLength="67.2" lengthAdjust="spacingAndGlyphs">Durdurma</text>
+<text x="146.4" y="506" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">kodu</text>
+<line x1="192.59999" y1="493" x2="192.59999" y2="510" stroke="#6e7681" stroke-width="1.2"/>
+<text x="205.2" y="506" fill="#c9d1d9" textLength="84" lengthAdjust="spacingAndGlyphs">0x00000116</text>
+<line x1="915" y1="493" x2="915" y2="510" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="919.19995" y="506" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">.</text>
+<line x1="948.6" y1="493" x2="948.6" y2="510" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="510" x2="16.2" y2="527" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="523" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="510" x2="49.8" y2="527" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="523" fill="#6e7681" textLength="16.8" lengthAdjust="spacingAndGlyphs">Ad</text>
+<line x1="192.59999" y1="510" x2="192.59999" y2="527" stroke="#6e7681" stroke-width="1.2"/>
+<text x="205.2" y="523" fill="#c9d1d9" textLength="142.79999" lengthAdjust="spacingAndGlyphs">VIDEO_TDR_FAILURE</text>
+<line x1="915" y1="510" x2="915" y2="527" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="510" x2="948.6" y2="527" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="527" x2="16.2" y2="544" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="540" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="527" x2="49.8" y2="544" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="540" fill="#6e7681" textLength="100.799995" lengthAdjust="spacingAndGlyphs">Parametreler</text>
+<line x1="192.59999" y1="527" x2="192.59999" y2="544" stroke="#6e7681" stroke-width="1.2"/>
+<text x="205.2" y="540" fill="#c9d1d9" textLength="151.2" lengthAdjust="spacingAndGlyphs">0xFFFFA50B2C2E4010</text>
+<text x="373.19998" y="540" fill="#c9d1d9" textLength="151.2" lengthAdjust="spacingAndGlyphs">0xFFFFF8047A3A1234</text>
+<text x="541.19995" y="540" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">0x0</text>
+<text x="583.19995" y="540" fill="#c9d1d9" textLength="25.199999" lengthAdjust="spacingAndGlyphs">0xD</text>
+<line x1="915" y1="527" x2="915" y2="544" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="527" x2="948.6" y2="544" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="544" x2="16.2" y2="561" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="37.199997" y="557" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<line x1="49.8" y1="544" x2="49.8" y2="561" stroke="#39c5cf" stroke-width="1.2"/>
+<text x="70.799995" y="557" fill="#6e7681" textLength="42" lengthAdjust="spacingAndGlyphs">Döküm</text>
+<text x="121.2" y="557" fill="#6e7681" textLength="58.799995" lengthAdjust="spacingAndGlyphs">dosyası</text>
+<line x1="192.59999" y1="544" x2="192.59999" y2="561" stroke="#6e7681" stroke-width="1.2"/>
+<text x="205.2" y="557" fill="#c9d1d9" textLength="319.19998" lengthAdjust="spacingAndGlyphs">C:\Windows\Minidump\121824-9000-01.dmp</text>
+<line x1="915" y1="544" x2="915" y2="561" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="544" x2="948.6" y2="561" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="561" x2="16.2" y2="578" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="49.8" y1="561" x2="49.8" y2="569.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="49.8" y1="569.5" x2="54" y2="569.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="54" y1="569.5" x2="910.8009" y2="569.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="915.0009" y1="561" x2="915.0009" y2="569.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="910.8009" y1="569.5" x2="915.0009" y2="569.5" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="948.6" y1="561" x2="948.6" y2="578" stroke="#6e7681" stroke-width="1.2"/>
+<line x1="16.2" y1="578" x2="16.2" y2="586.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="16.2" y1="586.5" x2="20.4" y2="586.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="20.4" y1="586.5" x2="524.3998" y2="586.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="528.5998" y1="578" x2="528.5998" y2="586.5" stroke="#39c5cf" stroke-width="1.2"/><line x1="524.3998" y1="586.5" x2="528.5998" y2="586.5" stroke="#39c5cf" stroke-width="1.2"/>
+<line x1="537" y1="578" x2="537" y2="586.5" stroke="#6e7681" stroke-width="1.2"/><line x1="537" y1="586.5" x2="541.2" y2="586.5" stroke="#6e7681" stroke-width="1.2"/><line x1="541.2" y1="586.5" x2="944.4012" y2="586.5" stroke="#6e7681" stroke-width="1.2"/><line x1="948.6012" y1="578" x2="948.6012" y2="586.5" stroke="#6e7681" stroke-width="1.2"/><line x1="944.4012" y1="586.5" x2="948.6012" y2="586.5" stroke="#6e7681" stroke-width="1.2"/>
+<rect x="12" y="595" width="33.6" height="17" fill="#39c5cf"/><text x="20.4" y="608" fill="#0b0f14" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">↑↓</text>
+<text x="54" y="608" fill="#6e7681" textLength="50.399998" lengthAdjust="spacingAndGlyphs">Kaydır</text>
+<rect x="112.799995" y="595" width="33.6" height="17" fill="#39c5cf"/><text x="121.2" y="608" fill="#0b0f14" font-weight="700" textLength="16.8" lengthAdjust="spacingAndGlyphs">←→</text>
+<text x="154.79999" y="608" fill="#6e7681" textLength="117.59999" lengthAdjust="spacingAndGlyphs">Önceki/Sonraki</text>
+<rect x="280.8" y="595" width="25.199999" height="17" fill="#39c5cf"/><text x="289.19998" y="608" fill="#0b0f14" font-weight="700" textLength="8.4" lengthAdjust="spacingAndGlyphs">C</text>
+<text x="314.4" y="608" fill="#6e7681" textLength="58.799995" lengthAdjust="spacingAndGlyphs">Kopyala</text>
+<rect x="381.59998" y="595" width="42" height="17" fill="#39c5cf"/><text x="389.99997" y="608" fill="#0b0f14" font-weight="700" textLength="25.199999" lengthAdjust="spacingAndGlyphs">Esc</text>
+<text x="431.99997" y="608" fill="#6e7681" textLength="42" lengthAdjust="spacingAndGlyphs">Kapat</text>
+</g>
+</svg>

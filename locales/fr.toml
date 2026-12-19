@@ -1,0 +1,392 @@
+# WhyCrash - Français
+# Laissez les variables entre {accolades} telles quelles.
+
+[app]
+tagline = "Pourquoi mon PC a-t-il planté ? Des réponses claires tirées des journaux Windows."
+
+[app.cause]
+gpu = "Le plantage s'est produit dans le pilote graphique {vendor}. Le programme lui-même est probablement sain : le suspect habituel est le pilote graphique."
+core = "Le plantage a été signalé dans {module}, un composant central de Windows. Windows est rarement le vrai coupable : c'est généralement le programme, l'un de ses modules complémentaires ou une mémoire défectueuse."
+runtime = "Le plantage s'est produit dans {module}, le runtime Microsoft C/C++ utilisé par le programme. Un Visual C++ Redistributable endommagé ou obsolète, ou un bug du programme, est probable."
+dotnet = "Le programme est basé sur .NET et s'est arrêté sur une erreur qu'il n'a pas gérée. C'est généralement un bug du programme ou un fichier ou réglage manquant."
+graphics = "Le plantage s'est produit dans {module}, une partie des graphismes de Windows (DirectX). Le pilote graphique ou les réglages graphiques du programme sont la cause habituelle."
+driver = "Le plantage s'est produit dans un fichier de pilote {vendor} ({module}). Mettre à jour ou réinstaller ce pilote est la première chose à essayer."
+app = "Windows n'a pas enregistré quelle partie de {app} a échoué. Le programme lui-même est la cause la plus probable."
+module = "Le plantage s'est produit dans {module}. Si ce fichier appartient à {app}, c'est un bug du programme ; s'il appartient à un module complémentaire, un plugin, une superposition ou un antivirus, c'est probablement lui le responsable."
+
+[ui]
+too_small = "La fenêtre est trop petite. Agrandissez-la à au moins {w} x {h} caractères."
+period_days = "{n} derniers jours"
+demo = "DONNÉES DE DÉMO"
+demo_banner = "Ce rapport utilise des données d'exemple intégrées, pas les journaux de ce PC."
+computer = "Ordinateur"
+system = "Système"
+stability = "Stabilité"
+timeline = "Problèmes par jour"
+timeline_weeks = "Problèmes par semaine"
+findings = "Constats"
+findings_n = "Constats ({n})"
+related_n = "Événements liés : {n}"
+what_happened = "Ce qui s'est passé"
+likely_cause = "Cause probable"
+what_to_do = "Que faire"
+enter_related = "afficher les événements de ce constat"
+filter = "Filtre"
+all = "Tous"
+events = "Événements"
+events_count = "Événements ({n})"
+no_events = "Aucun problème n'a été enregistré sur cette période."
+no_match = "Aucun événement ne correspond à ce filtre."
+details = "Détails"
+technical = "Détails techniques"
+language = "Langue"
+loading = "Lecture des journaux d'événements Windows..."
+not_windows = "WhyCrash lit les journaux d'événements Windows. Ce n'est pas Windows, des données d'exemple sont donc affichées."
+read_error = "Impossible de lire les journaux d'événements Windows"
+try_demo = "Lancez 'whycrash --demo' pour voir WhyCrash fonctionner avec des données d'exemple."
+
+[tab]
+overview = "Vue d'ensemble"
+events = "Événements"
+help = "Aide"
+
+[key]
+scroll = "Défiler"
+prev_next = "Préc./Suiv."
+copy = "Copier"
+close = "Fermer"
+move = "Naviguer"
+choose = "Choisir"
+cancel = "Annuler"
+done = "OK"
+clear = "Effacer"
+show_events = "Événements"
+screen = "Écran"
+period = "Période"
+language = "Langue"
+export = "Enregistrer"
+quit = "Quitter"
+details = "Détails"
+filter = "Filtre"
+search = "Chercher"
+back = "Retour"
+
+[sev]
+critical = "CRITIQUE"
+warning = "ALERTE"
+info = "INFO"
+
+[score]
+stable = "Stable"
+fair = "Moyen"
+unstable = "Instable"
+critical = "Critique"
+
+[kind]
+bsod = "Écrans bleus"
+shutdown = "Arrêts brutaux"
+gpu_reset = "Réinitialisations du pilote graphique"
+hardware = "Erreurs matérielles"
+disk = "Erreurs de disque"
+app_crash = "Plantages d'applis"
+app_hang = "Applis figées"
+
+[kind_short]
+bsod = "BSOD"
+shutdown = "COUPURE"
+gpu_reset = "GPU"
+hardware = "MATÉR."
+disk = "DISQUE"
+app_crash = "PLANT."
+app_hang = "FIGÉ"
+
+[report]
+title = "Rapport de plantage"
+summary = "Résumé"
+footer = "Généré par WhyCrash. Partagez ce rapport quand vous demandez de l'aide : il ne contient aucun fichier personnel, seulement des faits issus des journaux d'événements."
+
+[toast]
+saved = "Rapport enregistré : {path}"
+error = "Erreur"
+copied = "Rapport copié dans le presse-papiers."
+reloaded = "Journaux d'événements relus."
+
+[note]
+dump_admin = "Les fichiers de vidage nécessitent les droits d'administrateur. Lancez WhyCrash en tant qu'administrateur pour plus de détails."
+
+[help]
+intro = "WhyCrash lit les journaux d'événements Windows et les fichiers de vidage de ce PC, repère les écrans bleus, les arrêts brutaux, les blocages et les plantages d'applications, puis explique simplement ce qui s'est passé et quoi faire. Il ne fait que lire : rien n'est modifié sur votre PC."
+keys = "Touches"
+levels = "Gravité"
+k_move = "Monter et descendre dans une liste"
+k_enter = "Ouvrir les détails, ou les événements d'un constat"
+k_filter = "Changer le filtre d'événements"
+k_search = "Chercher des événements (appli, pilote, code...)"
+k_tab = "Changer d'écran"
+k_period = "Changer la période : 7, 30, 90 ou 365 jours"
+k_lang = "Changer de langue"
+k_export = "Enregistrer le rapport en fichier texte (sur le Bureau)"
+k_copy = "Copier le rapport dans le presse-papiers"
+k_reload = "Relire les journaux"
+k_esc = "Fermer, effacer le filtre ou revenir"
+k_quit = "Quitter"
+critical = "Le PC a planté, s'est éteint ou a signalé un problème matériel ou de disque grave."
+warning = "Quelque chose a échoué puis s'est rétabli, ou un programme a planté."
+info = "Bon à savoir, mais pas nuisible en soi."
+privacy = "Confidentialité : WhyCrash fonctionne hors ligne. Il n'envoie rien nulle part et ne modifie jamais votre système."
+
+[fact]
+time = "Heure"
+source = "Source"
+stop_code = "Code d'arrêt"
+stop_name = "Nom"
+params = "Paramètres"
+dump = "Fichier de vidage"
+note = "Note"
+driver = "Pilote"
+device = "Périphérique"
+version = "Version"
+path = "Chemin"
+module = "Module fautif"
+exception = "Exception"
+dotnet = "Exception .NET"
+
+[title]
+bsod = "Écran bleu : {name}"
+forced = "Arrêt forcé avec le bouton d'alimentation"
+power_loss = "Coupure de courant soudaine"
+gpu_reset = "Pilote graphique redémarré ({vendor})"
+hw_fatal = "Erreur matérielle fatale : {component}"
+hw_corrected = "Erreur matérielle corrigée : {component}"
+disk = "Erreur de disque"
+app_crash = "{app} a planté"
+app_hang = "{app} ne répond plus"
+
+[shutdown.forced]
+what = "Le PC a été éteint en maintenant le bouton d'alimentation, sans arrêter Windows au préalable."
+cause = "Cela signifie presque toujours que le PC était figé : l'image ne bougeait plus, la souris non plus, et quelqu'un a dû forcer l'arrêt. Les blocages viennent surtout des pilotes graphiques, d'une surchauffe, d'un overclocking instable ou de problèmes de mémoire."
+
+[shutdown.power]
+what = "Le PC s'est éteint brutalement, sans écran bleu et sans arrêt normal."
+cause = "Le courant a été coupé ou le PC s'est éteint pour se protéger. Causes typiques : une alimentation faible ou défaillante, une surchauffe, un câble d'alimentation mal branché ou une panne de courant."
+
+[gpu_reset]
+what = "Le pilote graphique ({driver}) a cessé de répondre et Windows l'a redémarré. L'écran est probablement devenu noir ou a clignoté quelques secondes."
+cause = "La carte graphique n'a pas terminé son travail à temps. Causes fréquentes : un pilote graphique bogué ou endommagé, une carte qui surchauffe, un overclocking ou une alimentation qui ne suit pas sous charge."
+
+[hw.fatal]
+what = "Le processeur ou un autre composant a signalé une erreur qu'il n'a pas pu corriger, et Windows a dû s'arrêter."
+
+[hw.corrected]
+what = "Un composant a signalé une erreur et l'a corrigée lui-même. Le PC a continué de fonctionner, mais des erreurs répétées sont un signal d'alerte."
+
+[hw.cause]
+cpu = "L'erreur vient du processeur. Causes habituelles : surchauffe, overclocking ou undervolting, réglages BIOS instables ou processeur ou carte mère défaillant."
+memory = "L'erreur vient de la mémoire (RAM). Causes habituelles : une barrette défectueuse, un profil XMP/EXPO instable ou une surchauffe."
+pcie = "L'erreur vient du bus PCI Express, qui relie la carte graphique, les SSD NVMe et les autres cartes. Causes habituelles : une carte mal enfichée, un réglage d'économie d'énergie ou un BIOS ou pilote de chipset obsolète."
+unknown = "Windows n'a pas indiqué quel composant a signalé l'erreur. Vérifiez d'abord les températures, l'overclocking et l'alimentation."
+
+[comp]
+cpu = "Processeur"
+memory = "Mémoire (RAM)"
+pcie = "PCI Express"
+unknown = "Composant inconnu"
+
+[disk]
+e7 = "Le disque {device} a un bloc défectueux : une zone qui ne peut plus être lue de façon fiable."
+e51 = "Une erreur s'est produite pendant que Windows lisait ou écrivait le fichier d'échange sur le disque {device}."
+e153 = "Le disque {device} n'a pas répondu à temps et Windows a dû recommencer l'opération."
+e55 = "Windows a détecté des dommages dans le système de fichiers de {device}."
+
+[cause]
+gpu = "Les problèmes graphiques viennent généralement du pilote graphique, d'une carte qui surchauffe ou est overclockée, ou d'une alimentation insuffisante pour la carte."
+driver = "Un pilote (le logiciel qui dialogue avec un périphérique) a commis une erreur grave. Un pilote, antivirus, VPN ou utilitaire matériel récemment installé ou mis à jour est souvent en cause."
+memory = "Windows a trouvé des données endommagées en mémoire. Une RAM défectueuse, un overclocking mémoire instable (XMP/EXPO) ou un mauvais pilote peuvent en être la cause."
+disk = "Le disque système ou son câble a des problèmes. Les problèmes de disque peuvent entraîner une perte de données : sauvegardez d'abord vos fichiers importants."
+hardware = "Le matériel lui-même a signalé un problème. Causes habituelles : surchauffe, overclocking, alimentation instable ou composant défaillant."
+power = "Un périphérique ne s'est pas mis en veille ou ne s'est pas réveillé correctement. En général, un pilote (souvent Wi-Fi, USB ou graphique) gère mal les états d'économie d'énergie."
+system = "Un processus critique de Windows s'est arrêté. Causes habituelles : fichiers système endommagés, logiciel malveillant ou disque défaillant."
+app = "Le programme a commis une erreur dont il n'a pas pu se remettre. C'est généralement un bug du programme, une installation endommagée ou un module complémentaire."
+unknown = "Il n'y a pas assez d'informations pour désigner une seule cause. Commencez par les pilotes, les températures et la mémoire."
+
+[steps]
+gpu = [
+  "Installez le dernier pilote graphique depuis le site de NVIDIA, AMD ou Intel. S'il est déjà à jour, faites une installation propre (l'installateur propose une option 'installation propre' ou 'réinitialisation d'usine').",
+  "Si les problèmes ont commencé après une mise à jour du pilote, revenez à la version précédente.",
+  "Vérifiez la température de la carte graphique en charge (par exemple dans le Gestionnaire des tâches > Performances). Dépoussiérez les ventilateurs.",
+  "Désactivez tout overclocking ou undervolting (MSI Afterburner, Adrenalin, etc.).",
+  "Vérifiez que les câbles d'alimentation de la carte sont bien branchés et que l'alimentation est assez puissante.",
+]
+driver = [
+  "Installez Windows Update, y compris les mises à jour facultatives de pilotes.",
+  "Pensez à ce qui a changé juste avant les plantages : nouveau pilote, antivirus, VPN, outil RGB ou de contrôle des ventilateurs. Mettez-le à jour ou désinstallez-le.",
+  "Installez les derniers pilotes de chipset, réseau et stockage du fabricant de votre PC ou carte mère.",
+  "Si vous connaissez le pilote fautif, restaurez sa version précédente dans le Gestionnaire de périphériques (Propriétés > Pilote > Restaurer le pilote).",
+]
+memory = [
+  "Testez la mémoire : appuyez sur Win+R, tapez mdsched.exe et choisissez 'Redémarrer maintenant et rechercher les problèmes'.",
+  "Si XMP/EXPO est activé dans le BIOS, désactivez-le et voyez si les plantages cessent.",
+  "Si vous avez plusieurs barrettes, testez-les une par une pour trouver celle qui est défectueuse.",
+  "Lancez 'sfc /scannow' dans une invite de commandes administrateur pour réparer les fichiers système.",
+]
+disk = [
+  "Sauvegardez vos fichiers importants maintenant.",
+  "Vérifiez la santé du disque avec l'outil du fabricant ou CrystalDiskInfo. Un état 'Prudence' ou 'Mauvais' signifie qu'il faut le remplacer.",
+  "Lancez 'chkdsk C: /scan' dans une invite de commandes administrateur.",
+  "Mettez à jour le firmware du SSD et, sur un PC de bureau, vérifiez ou remplacez le câble SATA.",
+]
+hardware = [
+  "Vérifiez les températures du processeur et de la carte graphique. Dépoussiérez ventilateurs et radiateurs.",
+  "Désactivez l'overclocking et l'undervolting, et chargez les réglages par défaut dans le BIOS.",
+  "Mettez à jour le BIOS et les pilotes de chipset du fabricant de votre PC ou carte mère.",
+  "Si les erreurs persistent, l'alimentation, le processeur ou la carte mère peuvent être défaillants : faites-les vérifier.",
+]
+power = [
+  "Mettez à jour les pilotes de chipset, Wi-Fi, Bluetooth, USB et graphiques.",
+  "Désactivez le démarrage rapide : Panneau de configuration > Options d'alimentation > Choisir l'action des boutons d'alimentation.",
+  "Dans le Gestionnaire de périphériques, décochez 'Autoriser l'ordinateur à éteindre ce périphérique pour économiser l'énergie' pour les périphériques réseau et USB.",
+  "Mettez à jour le BIOS.",
+]
+system = [
+  "Lancez 'sfc /scannow' dans une invite de commandes administrateur.",
+  "Lancez ensuite 'DISM /Online /Cleanup-Image /RestoreHealth'.",
+  "Recherchez les logiciels malveillants avec Sécurité Windows (analyse complète).",
+  "Vérifiez la santé du disque et désinstallez les programmes ou mises à jour récents.",
+]
+app = [
+  "Mettez le programme à jour vers la dernière version.",
+  "Désactivez ses modules, plugins ou mods, et fermez les superpositions (overlays de jeu, enregistreurs d'écran).",
+  "Réparez ou réinstallez le programme.",
+  "Installez la dernière version du Microsoft Visual C++ Redistributable et du runtime .NET.",
+  "Si beaucoup de programmes différents plantent, testez la mémoire (mdsched.exe).",
+]
+unknown = [
+  "Installez toutes les mises à jour Windows et les derniers pilotes.",
+  "Vérifiez les températures et désactivez l'overclocking.",
+  "Testez la mémoire avec mdsched.exe.",
+  "Lancez 'sfc /scannow' dans une invite de commandes administrateur.",
+]
+power_loss = [
+  "Vérifiez que le câble d'alimentation et la prise ou la multiprise sont bien branchés.",
+  "Vérifiez les températures : un PC s'éteint pour se protéger s'il surchauffe. Dépoussiérez-le.",
+  "Si cela arrive en charge (jeux, rendu), l'alimentation est peut-être trop faible ou défaillante.",
+  "Sur un portable, vérifiez l'état de la batterie et le chargeur.",
+]
+freeze = [
+  "Au prochain blocage, attendez une minute : si l'image revient, c'était une réinitialisation du pilote graphique.",
+  "Mettez à jour le pilote graphique et le pilote de chipset.",
+  "Vérifiez les températures et désactivez l'overclocking.",
+  "Testez la mémoire avec mdsched.exe.",
+  "Vérifiez la santé du disque : un disque mourant peut figer tout le PC.",
+]
+app_hang = [
+  "Attendez un peu plus : les programmes occupés se rétablissent parfois.",
+  "Mettez le programme à jour et désactivez ses modules complémentaires.",
+  "Si l'Explorateur de fichiers se fige, retirez les extensions du shell comme d'anciens outils d'archivage ou de cloud.",
+  "Vérifiez la santé du disque : un disque lent ou défaillant fait figer les programmes.",
+]
+ok = [
+  "Gardez Windows et vos pilotes à jour.",
+  "Relancez WhyCrash si votre PC plante ou se fige.",
+]
+
+[bug]
+unknown = "Windows s'est arrêté avec le code {code}. WhyCrash n'a pas encore de description pour ce code : cherchez-le en ligne avec son nom."
+x0A = "Un pilote a tenté d'utiliser de la mémoire qu'il n'avait pas le droit d'utiliser à ce moment-là."
+x19 = "Un pilote a endommagé une zone de mémoire partagée (le pool)."
+x1A = "Windows a trouvé une erreur grave dans la gestion de la mémoire. C'est souvent une RAM défectueuse."
+x1E = "Un pilote a provoqué une erreur que Windows n'a pas pu gérer."
+x24 = "Une erreur s'est produite dans le pilote du système de fichiers NTFS, souvent à cause d'un disque ou d'un système de fichiers endommagé."
+x3B = "Une erreur s'est produite pendant l'exécution d'un pilote ou d'un service système."
+x4E = "La liste des pages mémoire de Windows est endommagée. Une RAM défectueuse ou un mauvais pilote en est la cause habituelle."
+x50 = "Windows a tenté de lire de la mémoire qui n'existe pas. Une RAM défectueuse, un mauvais pilote ou un antivirus peut en être la cause."
+x7A = "Windows n'a pas pu relire depuis le disque des données nécessaires. Un disque ou un câble défaillant est probable."
+x7B = "Windows a perdu l'accès au disque système pendant le démarrage."
+x7E = "Un thread système a provoqué une erreur que Windows n'a pas pu gérer. Le pilote nommé dans le vidage est généralement en cause."
+x7F = "Le processeur a rencontré une erreur qu'il n'a pas pu gérer. Le matériel, une surchauffe ou un overclocking est probable."
+x9C = "Le processeur a signalé une erreur matérielle fatale (machine check)."
+x9F = "Un pilote n'a pas répondu lors de la mise en veille, du réveil ou de l'arrêt du PC."
+xBE = "Un pilote a tenté d'écrire dans de la mémoire en lecture seule."
+xC2 = "Un pilote a fait une mauvaise requête à la gestion de la mémoire de Windows."
+xD1 = "Un pilote a tenté d'utiliser de la mémoire qu'il n'avait pas le droit d'utiliser à ce moment-là. Les pilotes réseau, graphiques et antivirus sont des causes fréquentes."
+xEA = "Un thread est resté bloqué dans un pilote de périphérique, presque toujours le pilote graphique qui attend la carte graphique."
+xEF = "Un processus indispensable à Windows s'est arrêté de façon inattendue."
+xF4 = "Un processus nécessaire à Windows s'est arrêté. C'est souvent dû à des problèmes de disque."
+xFC = "Un pilote a tenté d'exécuter du code depuis une mémoire qui ne doit pas en contenir."
+x101 = "Un cœur du processeur a cessé de répondre. Cela indique souvent un overclocking instable, un problème de BIOS ou un processeur défaillant."
+x109 = "Windows a détecté une modification du code ou des données du noyau. Une RAM défectueuse ou un mauvais pilote en est la cause habituelle."
+x113 = "Le noyau graphique de Windows a rencontré une erreur fatale."
+x116 = "Le pilote graphique a cessé de répondre et Windows n'a pas pu le redémarrer."
+x117 = "Le pilote graphique a cessé de répondre et a été redémarré (l'événement a été enregistré dans un vidage)."
+x119 = "Le planificateur graphique a trouvé une erreur grave. Le pilote graphique en est la cause habituelle."
+x124 = "Le matériel a signalé une erreur qu'il n'a pas pu corriger. Processeur, mémoire, surchauffe ou overclocking en sont les causes habituelles."
+x133 = "Un pilote a monopolisé le processeur trop longtemps. Les pilotes de stockage (SSD) et réseau ou un firmware ancien sont des causes fréquentes."
+x139 = "Windows a détecté qu'une structure de données importante était endommagée. Un pilote est généralement en cause."
+x13A = "Windows a détecté des dommages dans la mémoire du noyau, généralement causés par un pilote."
+x154 = "Le magasin de compression de la mémoire a rencontré une erreur. C'est souvent dû à des problèmes de disque."
+x1D3 = "Un pilote n'a pas fini de préparer un périphérique à temps."
+xC000021A = "Un processus critique de Windows a cessé de fonctionner."
+
+[exc]
+unknown = "Le programme s'est arrêté avec le code d'exception {code}."
+none = "Windows n'a enregistré aucun code d'erreur."
+xC0000005 = "Le programme a tenté de lire ou d'écrire de la mémoire qui ne lui appartient pas (violation d'accès)."
+xC0000409 = "Le programme a détecté que sa propre mémoire avait été écrasée et s'est arrêté par sécurité."
+xC0000374 = "La mémoire du programme (le tas) a été endommagée."
+xC00000FD = "Le programme a manqué d'espace de pile, généralement à cause d'une récursion infinie."
+xC000001D = "On a demandé au processeur d'exécuter une instruction qu'il ne prend pas en charge."
+xC0000135 = "Un fichier (DLL) nécessaire au programme est introuvable."
+xC0000142 = "Un fichier (DLL) nécessaire au programme n'a pas pu démarrer."
+xC0000006 = "Le programme n'a pas pu lire son propre fichier sur le disque."
+xE0434352 = "Un programme .NET s'est arrêté sur une erreur qu'il n'a pas gérée."
+xE06D7363 = "Un programme C++ s'est arrêté sur une erreur qu'il n'a pas gérée."
+x80000003 = "Le programme s'est arrêté sur un point d'arrêt de débogage."
+xC0000602 = "Le programme s'est arrêté immédiatement car il a détecté une erreur grave (fail fast)."
+xC000041D = "Une erreur s'est produite pendant que Windows exécutait du code dans le programme."
+xCFFFFFFF = "Le programme a cessé de répondre et a été fermé."
+
+[hang]
+what = "Le programme a cessé de répondre et a été fermé, par vous ou par Windows."
+cause = "Le programme attendait quelque chose qui ne s'est jamais terminé : un disque lent, un partage réseau, un module complémentaire ou un bug."
+
+[f.bsod_repeat]
+title = "{n} écrans bleus avec la même erreur : {name}"
+
+[f.bsod_mixed]
+title = "{n} erreurs d'écran bleu différentes"
+body = "Quand le code d'arrêt change à chaque fois, la cause n'est généralement pas un seul pilote mais quelque chose dont dépend tout le système : la mémoire (RAM), l'alimentation, une surchauffe ou un overclocking instable."
+
+[f.gpu]
+title_vendor = "Problème de pilote graphique ({vendor})"
+title = "Problème de pilote graphique"
+body = "Trouvé : {resets} réinitialisations du pilote graphique, {bsods} écrans bleus liés aux graphismes et {apps} plantages de programmes dans le pilote graphique."
+
+[f.hw]
+title = "Erreurs matérielles ({component}) : {n}"
+body = "Fatales : {fatal}, corrigées : {corrected}."
+
+[f.disk]
+title = "Erreurs de disque : {n}"
+body = "Windows a eu des difficultés à lire ou à écrire sur un disque."
+
+[f.power]
+title = "Coupures de courant soudaines : {n}"
+
+[f.freeze]
+title = "Blocages terminés par le bouton d'alimentation : {n}"
+
+[f.app]
+title = "{app} a planté {n} fois"
+
+[f.shared]
+title = "{n} programmes différents ont planté dans {module}"
+body = "Quand beaucoup de programmes sans rapport plantent dans le même fichier ({module}), ce composant partagé est en cause : mettez à jour ou réinstallez le logiciel auquel il appartient."
+body_core = "Quand beaucoup de programmes sans rapport plantent dans {module}, un fichier central de Windows, cela suggère un problème général comme une mémoire défectueuse ou des fichiers système endommagés."
+
+[f.hang]
+title = "{app} s'est figé {n} fois"
+
+[f.ok]
+title = "Aucun problème grave trouvé"
+body = "Il y a eu quelques petits événements, mais rien qui indique un vrai problème."
+body_empty = "Aucun plantage, écran bleu ou arrêt brutal n'a été enregistré sur cette période."

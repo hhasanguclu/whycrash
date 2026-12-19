@@ -1,0 +1,392 @@
+# WhyCrash - Español
+# Deja los marcadores entre {llaves} tal como están.
+
+[app]
+tagline = "¿Por qué se colgó mi PC? Respuestas claras a partir de los registros de Windows."
+
+[app.cause]
+gpu = "El fallo ocurrió dentro del controlador gráfico de {vendor}. El programa probablemente está bien: el sospechoso habitual es el controlador gráfico."
+core = "El fallo se registró dentro de {module}, una parte esencial de Windows. Windows rara vez es el verdadero culpable: suele serlo el programa, uno de sus complementos o una memoria defectuosa."
+runtime = "El fallo ocurrió en {module}, el entorno de ejecución de Microsoft C/C++ que usa el programa. Es probable que el Visual C++ Redistributable esté dañado o desactualizado, o que el programa tenga un error."
+dotnet = "El programa está hecho con .NET y se detuvo por un error que no gestionó. Suele ser un error del programa o un archivo o ajuste que le falta."
+graphics = "El fallo ocurrió en {module}, parte de los gráficos de Windows (DirectX). La causa habitual es el controlador gráfico o la configuración gráfica del programa."
+driver = "El fallo ocurrió dentro de un archivo de controlador de {vendor} ({module}). Lo primero que conviene probar es actualizar o reinstalar ese controlador."
+app = "Windows no registró qué parte de {app} falló. La causa más probable es el propio programa."
+module = "El fallo ocurrió en {module}. Si este archivo pertenece a {app}, es un error del programa; si pertenece a un complemento, plugin, superposición o antivirus, ese es el culpable probable."
+
+[ui]
+too_small = "La ventana es demasiado pequeña. Hazla de al menos {w} x {h} caracteres."
+period_days = "Últimos {n} días"
+demo = "DATOS DE EJEMPLO"
+demo_banner = "Este informe usa datos de ejemplo incorporados, no los registros de este PC."
+computer = "Equipo"
+system = "Sistema"
+stability = "Estabilidad"
+timeline = "Problemas por día"
+timeline_weeks = "Problemas por semana"
+findings = "Hallazgos"
+findings_n = "Hallazgos ({n})"
+related_n = "Eventos relacionados: {n}"
+what_happened = "Qué pasó"
+likely_cause = "Causa probable"
+what_to_do = "Qué hacer"
+enter_related = "ver los eventos de este hallazgo"
+filter = "Filtro"
+all = "Todos"
+events = "Eventos"
+events_count = "Eventos ({n})"
+no_events = "No se registraron problemas en este periodo."
+no_match = "Ningún evento coincide con este filtro."
+details = "Detalles"
+technical = "Detalles técnicos"
+language = "Idioma"
+loading = "Leyendo los registros de eventos de Windows..."
+not_windows = "WhyCrash lee los registros de eventos de Windows. Esto no es Windows, así que se muestran datos de ejemplo."
+read_error = "No se pudieron leer los registros de eventos de Windows"
+try_demo = "Ejecuta 'whycrash --demo' para ver cómo funciona WhyCrash con datos de ejemplo."
+
+[tab]
+overview = "Resumen"
+events = "Eventos"
+help = "Ayuda"
+
+[key]
+scroll = "Desplazar"
+prev_next = "Anterior/Siguiente"
+copy = "Copiar"
+close = "Cerrar"
+move = "Mover"
+choose = "Elegir"
+cancel = "Cancelar"
+done = "Listo"
+clear = "Borrar"
+show_events = "Eventos"
+screen = "Pantalla"
+period = "Periodo"
+language = "Idioma"
+export = "Guardar"
+quit = "Salir"
+details = "Detalles"
+filter = "Filtro"
+search = "Buscar"
+back = "Volver"
+
+[sev]
+critical = "CRÍTICO"
+warning = "AVISO"
+info = "INFO"
+
+[score]
+stable = "Estable"
+fair = "Regular"
+unstable = "Inestable"
+critical = "Crítico"
+
+[kind]
+bsod = "Pantallas azules"
+shutdown = "Apagados repentinos"
+gpu_reset = "Reinicios del controlador gráfico"
+hardware = "Errores de hardware"
+disk = "Errores de disco"
+app_crash = "Cierres de apps"
+app_hang = "Apps congeladas"
+
+[kind_short]
+bsod = "BSOD"
+shutdown = "ENERGÍA"
+gpu_reset = "GPU"
+hardware = "HW"
+disk = "DISCO"
+app_crash = "FALLO"
+app_hang = "CONG."
+
+[report]
+title = "Informe de fallos"
+summary = "Resumen"
+footer = "Generado por WhyCrash. Comparte este informe cuando pidas ayuda: no contiene archivos personales, solo datos de los registros de eventos."
+
+[toast]
+saved = "Informe guardado: {path}"
+error = "Error"
+copied = "Informe copiado al portapapeles."
+reloaded = "Registros de eventos leídos de nuevo."
+
+[note]
+dump_admin = "Los archivos de volcado necesitan permisos de administrador. Ejecuta WhyCrash como administrador para ver más detalles."
+
+[help]
+intro = "WhyCrash lee los registros de eventos de Windows y los archivos de volcado de este PC, encuentra pantallas azules, apagados repentinos, congelamientos y cierres de programas, y explica con palabras sencillas qué pasó y qué hacer. Solo lee: no cambia nada en tu PC."
+keys = "Teclas"
+levels = "Gravedad"
+k_move = "Subir y bajar en una lista"
+k_enter = "Abrir detalles, o los eventos de un hallazgo"
+k_filter = "Cambiar el filtro de eventos"
+k_search = "Buscar eventos (app, controlador, código...)"
+k_tab = "Cambiar de pantalla"
+k_period = "Cambiar el periodo: 7, 30, 90 o 365 días"
+k_lang = "Cambiar el idioma"
+k_export = "Guardar el informe como archivo de texto (en el Escritorio)"
+k_copy = "Copiar el informe al portapapeles"
+k_reload = "Volver a leer los registros"
+k_esc = "Cerrar, borrar el filtro o volver"
+k_quit = "Salir"
+critical = "El PC se colgó, se apagó o informó de un problema grave de hardware o de disco."
+warning = "Algo falló y se recuperó, o un programa se cerró inesperadamente."
+info = "Conviene saberlo, pero no es dañino por sí solo."
+privacy = "Privacidad: WhyCrash funciona sin conexión. No envía nada a ningún sitio y nunca cambia tu sistema."
+
+[fact]
+time = "Hora"
+source = "Origen"
+stop_code = "Código de detención"
+stop_name = "Nombre"
+params = "Parámetros"
+dump = "Archivo de volcado"
+note = "Nota"
+driver = "Controlador"
+device = "Dispositivo"
+version = "Versión"
+path = "Ruta"
+module = "Módulo con error"
+exception = "Excepción"
+dotnet = "Excepción .NET"
+
+[title]
+bsod = "Pantalla azul: {name}"
+forced = "Apagado forzado con el botón de encendido"
+power_loss = "Pérdida repentina de energía"
+gpu_reset = "Controlador gráfico reiniciado ({vendor})"
+hw_fatal = "Error de hardware grave: {component}"
+hw_corrected = "Error de hardware corregido: {component}"
+disk = "Error de disco"
+app_crash = "{app} se cerró inesperadamente"
+app_hang = "{app} dejó de responder"
+
+[shutdown.forced]
+what = "El PC se apagó manteniendo pulsado el botón de encendido, sin cerrar Windows antes."
+cause = "Esto casi siempre significa que el PC se había congelado: la imagen se quedó fija, el ratón no se movía y alguien tuvo que apagarlo a la fuerza. Los congelamientos suelen deberse a controladores gráficos, sobrecalentamiento, overclock inestable o problemas de memoria."
+
+[shutdown.power]
+what = "El PC se apagó de repente, sin pantalla azul y sin un apagado normal."
+cause = "Se cortó la energía o el PC se apagó para protegerse. Las causas típicas son una fuente de alimentación débil o defectuosa, sobrecalentamiento, un cable de corriente suelto o un corte de luz."
+
+[gpu_reset]
+what = "El controlador gráfico ({driver}) dejó de responder y Windows lo reinició. Probablemente la pantalla se puso negra o parpadeó unos segundos."
+cause = "La tarjeta gráfica no terminó su trabajo a tiempo. Las causas comunes son un controlador gráfico con errores o dañado, una tarjeta sobrecalentada, un overclock o una fuente que no da abasto bajo carga."
+
+[hw.fatal]
+what = "El procesador u otro componente informó de un error que no pudo corregir, y Windows tuvo que detenerse."
+
+[hw.corrected]
+what = "Un componente informó de un error y lo corrigió por sí mismo. El PC siguió funcionando, pero los errores repetidos son una alerta temprana."
+
+[hw.cause]
+cpu = "El error vino del procesador. Las causas habituales son sobrecalentamiento, overclock o undervolt, ajustes de BIOS inestables o una CPU o placa base defectuosa."
+memory = "El error vino de la memoria (RAM). Las causas habituales son un módulo defectuoso, un perfil XMP/EXPO inestable o sobrecalentamiento."
+pcie = "El error vino del bus PCI Express, que conecta la tarjeta gráfica, las unidades NVMe y otras tarjetas. Las causas habituales son una tarjeta mal asentada, un ajuste de ahorro de energía o una BIOS o controlador de chipset desactualizados."
+unknown = "Windows no indicó qué componente informó del error. Revisa primero las temperaturas, el overclock y la fuente de alimentación."
+
+[comp]
+cpu = "Procesador"
+memory = "Memoria (RAM)"
+pcie = "PCI Express"
+unknown = "Componente desconocido"
+
+[disk]
+e7 = "El disco {device} tiene un bloque defectuoso: una zona que ya no se puede leer de forma fiable."
+e51 = "Se produjo un error mientras Windows leía o escribía el archivo de paginación en el disco {device}."
+e153 = "El disco {device} no respondió a tiempo y Windows tuvo que reintentar la operación."
+e55 = "Windows encontró daños en el sistema de archivos de {device}."
+
+[cause]
+gpu = "Los problemas gráficos suelen deberse al controlador gráfico, a una tarjeta sobrecalentada o con overclock, o a falta de energía para la tarjeta."
+driver = "Un controlador (el software que habla con un dispositivo) cometió un error grave. A menudo la causa es un controlador, antivirus, VPN o utilidad de hardware instalado o actualizado recientemente."
+memory = "Windows encontró datos dañados en memoria. Una RAM defectuosa, un overclock de memoria inestable (XMP/EXPO) o un controlador defectuoso pueden causarlo."
+disk = "La unidad del sistema o su cable tienen problemas. Los problemas de disco pueden provocar pérdida de datos: haz primero una copia de seguridad de los archivos importantes."
+hardware = "El propio hardware informó de un problema. Las causas habituales son sobrecalentamiento, overclock, una fuente inestable o un componente que está fallando."
+power = "Un dispositivo no entró en suspensión o no despertó correctamente. Normalmente un controlador (a menudo Wi-Fi, USB o gráficos) no gestiona bien los estados de ahorro de energía."
+system = "Un proceso crítico de Windows se detuvo. Las causas habituales son archivos del sistema dañados, malware o un disco que está fallando."
+app = "El programa cometió un error del que no pudo recuperarse. Suele ser un error del programa, una instalación dañada o un complemento."
+unknown = "No hay suficiente información para señalar una sola causa. Empieza por los controladores, las temperaturas y la memoria."
+
+[steps]
+gpu = [
+  "Instala el controlador gráfico más reciente desde la web de NVIDIA, AMD o Intel. Si ya es el más reciente, haz una instalación limpia (el instalador tiene una opción de 'instalación limpia' o 'restablecer valores de fábrica').",
+  "Si los problemas empezaron tras actualizar el controlador, vuelve a la versión anterior.",
+  "Comprueba la temperatura de la tarjeta gráfica bajo carga (por ejemplo en Administrador de tareas > Rendimiento). Limpia el polvo de los ventiladores.",
+  "Desactiva cualquier overclock o undervolt (MSI Afterburner, Adrenalin, etc.).",
+  "Asegúrate de que los cables de alimentación de la tarjeta estén bien conectados y de que la fuente sea suficiente.",
+]
+driver = [
+  "Instala Windows Update, incluidas las actualizaciones opcionales de controladores.",
+  "Piensa qué cambió justo antes de que empezaran los fallos: un controlador nuevo, antivirus, VPN o herramienta RGB o de ventiladores. Actualízalo o desinstálalo.",
+  "Instala los controladores más recientes de chipset, red y almacenamiento del fabricante de tu PC o placa base.",
+  "Si sabes qué controlador falla, revierte su versión en el Administrador de dispositivos (Propiedades > Controlador > Revertir al controlador anterior).",
+]
+memory = [
+  "Prueba la memoria: pulsa Win+R, escribe mdsched.exe y elige 'Reiniciar ahora y comprobar si existen problemas'.",
+  "Si XMP/EXPO está activado en la BIOS, desactívalo y comprueba si los fallos se detienen.",
+  "Si tienes varios módulos de memoria, pruébalos uno a uno para encontrar el defectuoso.",
+  "Ejecuta 'sfc /scannow' en un Símbolo del sistema como administrador para reparar archivos del sistema.",
+]
+disk = [
+  "Haz ahora una copia de seguridad de tus archivos importantes.",
+  "Comprueba la salud del disco con la herramienta del fabricante o con CrystalDiskInfo. Un estado 'Precaución' o 'Malo' significa que conviene reemplazarlo.",
+  "Ejecuta 'chkdsk C: /scan' en un Símbolo del sistema como administrador.",
+  "Actualiza el firmware del SSD y, en PCs de escritorio, revisa o cambia el cable SATA.",
+]
+hardware = [
+  "Comprueba las temperaturas de la CPU y la tarjeta gráfica. Limpia el polvo de ventiladores y disipadores.",
+  "Desactiva overclock y undervolt, y carga los valores predeterminados en la BIOS.",
+  "Actualiza la BIOS y los controladores de chipset del fabricante de tu PC o placa base.",
+  "Si los errores continúan, la fuente, el procesador o la placa base podrían estar fallando: llévalo a revisar.",
+]
+power = [
+  "Actualiza los controladores de chipset, Wi-Fi, Bluetooth, USB y gráficos.",
+  "Desactiva el inicio rápido: Panel de control > Opciones de energía > Elegir el comportamiento de los botones de inicio/apagado.",
+  "En el Administrador de dispositivos, desactiva 'Permitir que el equipo apague este dispositivo para ahorrar energía' en los dispositivos de red y USB.",
+  "Actualiza la BIOS.",
+]
+system = [
+  "Ejecuta 'sfc /scannow' en un Símbolo del sistema como administrador.",
+  "Después ejecuta 'DISM /Online /Cleanup-Image /RestoreHealth'.",
+  "Busca malware con Seguridad de Windows (examen completo).",
+  "Comprueba la salud del disco y desinstala programas o actualizaciones instalados recientemente.",
+]
+app = [
+  "Actualiza el programa a la última versión.",
+  "Desactiva sus complementos, plugins o mods, y cierra las superposiciones (overlays de juegos, grabadores de pantalla).",
+  "Repara o reinstala el programa.",
+  "Instala el Microsoft Visual C++ Redistributable y el entorno .NET más recientes.",
+  "Si fallan muchos programas distintos, prueba la memoria (mdsched.exe).",
+]
+unknown = [
+  "Instala todas las actualizaciones de Windows y los controladores más recientes.",
+  "Comprueba las temperaturas y desactiva el overclock.",
+  "Prueba la memoria con mdsched.exe.",
+  "Ejecuta 'sfc /scannow' en un Símbolo del sistema como administrador.",
+]
+power_loss = [
+  "Comprueba que el cable de corriente y el enchufe o regleta estén bien conectados.",
+  "Comprueba las temperaturas: los PCs se apagan para protegerse si se sobrecalientan. Limpia el polvo.",
+  "Si ocurre bajo carga (juegos, renderizado), la fuente puede ser insuficiente o estar fallando.",
+  "En un portátil, revisa la salud de la batería y el cargador.",
+]
+freeze = [
+  "La próxima vez que se congele, espera un minuto: si la imagen vuelve, fue un reinicio del controlador gráfico.",
+  "Actualiza el controlador gráfico y el de chipset.",
+  "Comprueba las temperaturas y desactiva el overclock.",
+  "Prueba la memoria con mdsched.exe.",
+  "Comprueba la salud del disco: un disco que está muriendo puede congelar todo el PC.",
+]
+app_hang = [
+  "Espera un poco más: los programas ocupados a veces se recuperan.",
+  "Actualiza el programa y desactiva sus complementos.",
+  "Si se congela el Explorador de archivos, quita extensiones del shell como herramientas antiguas de compresión o de la nube.",
+  "Comprueba la salud del disco: un disco lento o defectuoso hace que los programas se congelen.",
+]
+ok = [
+  "Mantén Windows y tus controladores actualizados.",
+  "Vuelve a ejecutar WhyCrash si tu PC se cuelga o se congela.",
+]
+
+[bug]
+unknown = "Windows se detuvo con el código {code}. WhyCrash aún no tiene descripción para este código: búscalo en internet junto con su nombre."
+x0A = "Un controlador intentó usar memoria que no tenía permitido usar en ese momento."
+x19 = "Un controlador dañó una zona de memoria compartida (el pool)."
+x1A = "Windows encontró un error grave en la gestión de memoria. A menudo es una RAM defectuosa."
+x1E = "Un controlador provocó un error que Windows no pudo gestionar."
+x24 = "Se produjo un error en el controlador del sistema de archivos NTFS, a menudo por un disco o sistema de archivos dañado."
+x3B = "Se produjo un error mientras se ejecutaba un controlador o servicio del sistema."
+x4E = "La lista de páginas de memoria de Windows está dañada. La causa habitual es una RAM defectuosa o un mal controlador."
+x50 = "Windows intentó leer memoria que no existe. Una RAM defectuosa, un mal controlador o el antivirus pueden causarlo."
+x7A = "Windows no pudo volver a leer datos necesarios del disco a la memoria. Es probable que el disco o el cable estén fallando."
+x7B = "Windows perdió el acceso al disco del sistema durante el arranque."
+x7E = "Un hilo del sistema provocó un error que Windows no pudo gestionar. Normalmente la causa es el controlador indicado en el volcado."
+x7F = "El procesador encontró un error que no pudo gestionar. Es probable que sea el hardware, el sobrecalentamiento o un overclock."
+x9C = "El procesador informó de un error de hardware grave (machine check)."
+x9F = "Un controlador no respondió cuando el PC entraba en suspensión, despertaba o se apagaba."
+xBE = "Un controlador intentó escribir en memoria de solo lectura."
+xC2 = "Un controlador hizo una petición incorrecta a la gestión de memoria de Windows."
+xD1 = "Un controlador intentó usar memoria que no tenía permitido usar en ese momento. Los controladores de red, gráficos y antivirus son causas comunes."
+xEA = "Un hilo se quedó atascado en un controlador de dispositivo, casi siempre el gráfico, esperando a la tarjeta gráfica."
+xEF = "Un proceso sin el que Windows no puede funcionar se detuvo inesperadamente."
+xF4 = "Se detuvo un proceso que Windows necesita. A menudo se debe a problemas de disco."
+xFC = "Un controlador intentó ejecutar código desde memoria que no puede contener código."
+x101 = "Un núcleo del procesador dejó de responder. Suele indicar un overclock inestable, un problema de BIOS o una CPU que falla."
+x109 = "Windows detectó que se modificó código o datos esenciales del kernel. La causa habitual es una RAM defectuosa o un mal controlador."
+x113 = "El kernel gráfico de Windows encontró un error grave."
+x116 = "El controlador gráfico dejó de responder y Windows no pudo reiniciarlo."
+x117 = "El controlador gráfico dejó de responder y se reinició (el evento se guardó como volcado)."
+x119 = "El planificador gráfico encontró un error grave. La causa habitual es el controlador gráfico."
+x124 = "El hardware informó de un error que no pudo corregir. Las causas habituales son el procesador, la memoria, el sobrecalentamiento o el overclock."
+x133 = "Un controlador mantuvo ocupado el procesador demasiado tiempo. Los controladores de almacenamiento (SSD) y de red, o un firmware antiguo, son causas comunes."
+x139 = "Windows detectó que una estructura de datos importante estaba dañada. Normalmente la causa es un controlador."
+x13A = "Windows detectó daños en la memoria del kernel, normalmente causados por un controlador."
+x154 = "El almacén de compresión de memoria encontró un error. A menudo se debe a problemas de disco."
+x1D3 = "Un controlador no terminó de preparar un dispositivo a tiempo."
+xC000021A = "Un proceso crítico de Windows dejó de funcionar."
+
+[exc]
+unknown = "El programa se detuvo con el código de excepción {code}."
+none = "Windows no registró ningún código de error."
+xC0000005 = "El programa intentó leer o escribir memoria que no le pertenece (infracción de acceso)."
+xC0000409 = "El programa detectó que su propia memoria fue sobrescrita y se detuvo por seguridad."
+xC0000374 = "La memoria del programa (el heap) se dañó."
+xC00000FD = "El programa se quedó sin espacio de pila, normalmente por una recursión infinita."
+xC000001D = "Se pidió al procesador ejecutar una instrucción que no admite."
+xC0000135 = "No se encontró un archivo (DLL) que el programa necesita."
+xC0000142 = "No se pudo iniciar un archivo (DLL) que el programa necesita."
+xC0000006 = "El programa no pudo leer su propio archivo del disco."
+xE0434352 = "Un programa .NET se detuvo por un error que no gestionó."
+xE06D7363 = "Un programa C++ se detuvo por un error que no gestionó."
+x80000003 = "El programa se detuvo en un punto de interrupción de depuración."
+xC0000602 = "El programa se detuvo de inmediato porque encontró un error grave (fail fast)."
+xC000041D = "Se produjo un error mientras Windows ejecutaba código dentro del programa."
+xCFFFFFFF = "El programa dejó de responder y se cerró."
+
+[hang]
+what = "El programa dejó de responder y se cerró, ya sea por ti o por Windows."
+cause = "El programa esperaba algo que nunca terminó: un disco lento, un recurso compartido de red, un complemento o un error."
+
+[f.bsod_repeat]
+title = "{n} pantallas azules con el mismo error: {name}"
+
+[f.bsod_mixed]
+title = "{n} errores de pantalla azul distintos"
+body = "Cuando el código de detención cambia cada vez, la causa no suele ser un solo controlador sino algo de lo que depende todo el sistema: la memoria (RAM), la fuente de alimentación, el sobrecalentamiento o un overclock inestable."
+
+[f.gpu]
+title_vendor = "Problema del controlador gráfico ({vendor})"
+title = "Problema del controlador gráfico"
+body = "Se encontraron {resets} reinicios del controlador gráfico, {bsods} pantallas azules relacionadas con gráficos y {apps} cierres de programas dentro del controlador gráfico."
+
+[f.hw]
+title = "Errores de hardware ({component}): {n}"
+body = "Graves: {fatal}, corregidos: {corrected}."
+
+[f.disk]
+title = "Errores de disco: {n}"
+body = "Windows tuvo problemas al leer o escribir en un disco."
+
+[f.power]
+title = "Pérdidas repentinas de energía: {n}"
+
+[f.freeze]
+title = "Congelamientos terminados con el botón de encendido: {n}"
+
+[f.app]
+title = "{app} se cerró {n} veces"
+
+[f.shared]
+title = "{n} programas distintos fallaron en {module}"
+body = "Que muchos programas sin relación fallen en el mismo archivo ({module}) apunta a ese componente compartido: actualiza o reinstala el software al que pertenece."
+body_core = "Que muchos programas sin relación fallen en {module}, un archivo esencial de Windows, sugiere un problema general como memoria defectuosa o archivos del sistema dañados."
+
+[f.hang]
+title = "{app} se congeló {n} veces"
+
+[f.ok]
+title = "No se encontraron problemas graves"
+body = "Hubo algunos eventos menores, pero nada que indique un problema real."
+body_empty = "No se registraron fallos, pantallas azules ni apagados repentinos en este periodo."

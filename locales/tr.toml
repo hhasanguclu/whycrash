@@ -1,0 +1,392 @@
+# WhyCrash - Türkçe
+# {süslü parantez} içindeki yer tutucuları olduğu gibi bırakın.
+
+[app]
+tagline = "Bilgisayarım neden çöktü? Windows günlüklerinden sade cevaplar."
+
+[app.cause]
+gpu = "Çökme {vendor} ekran kartı sürücüsünün içinde oldu. Programın kendisi büyük ihtimalle sağlam: asıl şüpheli ekran kartı sürücüsü."
+core = "Çökme, Windows'un temel bir parçası olan {module} içinde bildirildi. Burada asıl suçlu nadiren Windows'tur: genellikle program, eklentilerinden biri ya da arızalı bellek sorumludur."
+runtime = "Çökme, programın kullandığı Microsoft C/C++ çalışma zamanı {module} içinde oldu. Bozuk veya eski bir Visual C++ Redistributable ya da programdaki bir hata olası nedendir."
+dotnet = "Program .NET ile yazılmış ve ele almadığı bir hatada durdu. Bu genellikle programdaki bir hatadan ya da ihtiyaç duyduğu eksik bir dosya veya ayardan kaynaklanır."
+graphics = "Çökme, Windows grafik sisteminin (DirectX) bir parçası olan {module} içinde oldu. Genellikle ekran kartı sürücüsü veya programın grafik ayarları sorumludur."
+driver = "Çökme bir {vendor} sürücü dosyasının ({module}) içinde oldu. İlk denenecek şey bu sürücüyü güncellemek veya yeniden kurmaktır."
+app = "Windows, {app} programının hangi parçasının çöktüğünü kaydetmedi. En olası neden programın kendisidir."
+module = "Çökme {module} içinde oldu. Bu dosya {app} programına aitse programda bir hata vardır; bir eklentiye, overlay'e veya antivirüse aitse sorumlu büyük ihtimalle odur."
+
+[ui]
+too_small = "Pencere çok küçük. Lütfen en az {w} x {h} karakter boyutuna getirin."
+period_days = "Son {n} gün"
+demo = "ÖRNEK VERİ"
+demo_banner = "Bu rapor bu bilgisayarın günlüklerini değil, yerleşik örnek verileri kullanıyor."
+computer = "Bilgisayar"
+system = "Sistem"
+stability = "Kararlılık"
+timeline = "Günlük sorun sayısı"
+timeline_weeks = "Haftalık sorun sayısı"
+findings = "Bulgular"
+findings_n = "Bulgular ({n})"
+related_n = "İlgili olay: {n}"
+what_happened = "Ne oldu"
+likely_cause = "Olası neden"
+what_to_do = "Ne yapmalı"
+enter_related = "bu bulgunun arkasındaki olayları göster"
+filter = "Filtre"
+all = "Tümü"
+events = "Olaylar"
+events_count = "Olaylar ({n})"
+no_events = "Bu dönemde hiçbir sorun kaydedilmedi."
+no_match = "Bu filtreye uyan olay yok."
+details = "Ayrıntılar"
+technical = "Teknik ayrıntılar"
+language = "Dil"
+loading = "Windows olay günlükleri okunuyor..."
+not_windows = "WhyCrash Windows olay günlüklerini okur. Bu sistem Windows değil, bu yüzden örnek veriler gösteriliyor."
+read_error = "Windows olay günlükleri okunamadı"
+try_demo = "WhyCrash'in örnek verilerle nasıl çalıştığını görmek için 'whycrash --demo' komutunu çalıştırın."
+
+[tab]
+overview = "Genel bakış"
+events = "Olaylar"
+help = "Yardım"
+
+[key]
+scroll = "Kaydır"
+prev_next = "Önceki/Sonraki"
+copy = "Kopyala"
+close = "Kapat"
+move = "Gezin"
+choose = "Seç"
+cancel = "Vazgeç"
+done = "Tamam"
+clear = "Temizle"
+show_events = "Olaylar"
+screen = "Ekran"
+period = "Dönem"
+language = "Dil"
+export = "Kaydet"
+quit = "Çıkış"
+details = "Ayrıntı"
+filter = "Filtre"
+search = "Ara"
+back = "Geri"
+
+[sev]
+critical = "KRİTİK"
+warning = "UYARI"
+info = "BİLGİ"
+
+[score]
+stable = "Kararlı"
+fair = "İdare eder"
+unstable = "Kararsız"
+critical = "Kritik"
+
+[kind]
+bsod = "Mavi ekranlar"
+shutdown = "Ani kapanmalar"
+gpu_reset = "Ekran sürücüsü sıfırlamaları"
+hardware = "Donanım hataları"
+disk = "Disk hataları"
+app_crash = "Uygulama çökmeleri"
+app_hang = "Donan uygulamalar"
+
+[kind_short]
+bsod = "BSOD"
+shutdown = "GÜÇ"
+gpu_reset = "GPU"
+hardware = "DONANIM"
+disk = "DİSK"
+app_crash = "ÇÖKME"
+app_hang = "DONMA"
+
+[report]
+title = "Çökme raporu"
+summary = "Özet"
+footer = "WhyCrash tarafından oluşturuldu. Yardım isterken bu raporu paylaşabilirsiniz: kişisel dosya içermez, yalnızca olay günlüğü bilgileri vardır."
+
+[toast]
+saved = "Rapor kaydedildi: {path}"
+error = "Hata"
+copied = "Rapor panoya kopyalandı."
+reloaded = "Olay günlükleri yeniden okundu."
+
+[note]
+dump_admin = "Döküm (dump) dosyaları yönetici izni gerektirir. Daha fazla ayrıntı için WhyCrash'i yönetici olarak çalıştırın."
+
+[help]
+intro = "WhyCrash bu bilgisayardaki Windows olay günlüklerini ve çökme döküm dosyalarını okur; mavi ekranları, ani kapanmaları, donmaları ve uygulama çökmelerini bulur ve ne olduğunu, ne yapılması gerektiğini sade bir dille anlatır. Sadece okur: bilgisayarınızda hiçbir şeyi değiştirmez."
+keys = "Tuşlar"
+levels = "Önem dereceleri"
+k_move = "Listede yukarı ve aşağı gezin"
+k_enter = "Ayrıntıları ya da bir bulgunun olaylarını aç"
+k_filter = "Olay filtresini değiştir"
+k_search = "Olaylarda ara (uygulama, sürücü, kod...)"
+k_tab = "Ekran değiştir"
+k_period = "Dönemi değiştir: 7, 30, 90 veya 365 gün"
+k_lang = "Dili değiştir"
+k_export = "Raporu metin dosyası olarak kaydet (Masaüstüne)"
+k_copy = "Raporu panoya kopyala"
+k_reload = "Günlükleri yeniden oku"
+k_esc = "Kapat, filtreyi temizle ya da geri dön"
+k_quit = "Çıkış"
+critical = "Bilgisayar çöktü, kapandı ya da ciddi bir donanım veya disk sorunu bildirdi."
+warning = "Bir şey hata verip toparlandı ya da bir program çöktü."
+info = "Bilmekte fayda var ama tek başına zararlı değil."
+privacy = "Gizlilik: WhyCrash çevrimdışı çalışır. Hiçbir yere veri göndermez ve sisteminizi asla değiştirmez."
+
+[fact]
+time = "Zaman"
+source = "Kaynak"
+stop_code = "Durdurma kodu"
+stop_name = "Ad"
+params = "Parametreler"
+dump = "Döküm dosyası"
+note = "Not"
+driver = "Sürücü"
+device = "Aygıt"
+version = "Sürüm"
+path = "Yol"
+module = "Hatalı modül"
+exception = "Özel durum"
+dotnet = ".NET özel durumu"
+
+[title]
+bsod = "Mavi ekran: {name}"
+forced = "Güç düğmesiyle zorla kapatma"
+power_loss = "Ani güç kesilmesi"
+gpu_reset = "Ekran sürücüsü yeniden başlatıldı ({vendor})"
+hw_fatal = "Ölümcül donanım hatası: {component}"
+hw_corrected = "Düzeltilen donanım hatası: {component}"
+disk = "Disk hatası"
+app_crash = "{app} çöktü"
+app_hang = "{app} yanıt vermeyi durdurdu"
+
+[shutdown.forced]
+what = "Bilgisayar, Windows kapatılmadan güç düğmesine basılı tutularak kapatıldı."
+cause = "Bu neredeyse her zaman bilgisayarın donduğu anlamına gelir: ekran takıldı, fare hareket etmedi ve birisi onu zorla kapatmak zorunda kaldı. Donmalara çoğunlukla ekran kartı sürücüleri, aşırı ısınma, kararsız hız aşırtma veya bellek sorunları neden olur."
+
+[shutdown.power]
+what = "Bilgisayar mavi ekran vermeden ve normal şekilde kapanmadan aniden kapandı."
+cause = "Elektrik kesildi ya da bilgisayar kendini korumak için kapandı. Tipik nedenler zayıf veya arızalı bir güç kaynağı (PSU), aşırı ısınma, gevşek bir güç kablosu veya elektrik kesintisidir."
+
+[gpu_reset]
+what = "Ekran sürücüsü ({driver}) yanıt vermeyi durdurdu ve Windows onu yeniden başlattı. Ekran büyük ihtimalle birkaç saniye karardı veya titredi."
+cause = "Ekran kartı işini zamanında bitiremedi. Yaygın nedenler hatalı veya bozuk bir ekran kartı sürücüsü, aşırı ısınan bir kart, hız aşırtma ya da yük altında yetersiz kalan bir güç kaynağıdır."
+
+[hw.fatal]
+what = "İşlemci veya başka bir bileşen düzeltemediği bir hata bildirdi ve Windows durmak zorunda kaldı."
+
+[hw.corrected]
+what = "Bir bileşen hata bildirdi ve kendisi düzeltti. Bilgisayar çalışmaya devam etti ama tekrarlanan hatalar erken bir uyarıdır."
+
+[hw.cause]
+cpu = "Hata işlemciden geldi. Genellikle aşırı ısınma, hız aşırtma veya voltaj düşürme, kararsız BIOS ayarları ya da arızalı bir işlemci veya anakart sorumludur."
+memory = "Hata bellekten (RAM) geldi. Genellikle arızalı bir bellek modülü, kararsız bir XMP/EXPO bellek profili veya aşırı ısınma sorumludur."
+pcie = "Hata, ekran kartını, NVMe diskleri ve diğer kartları bağlayan PCI Express veri yolundan geldi. Genellikle yerine tam oturmamış bir kart, bir güç tasarrufu ayarı ya da eski bir BIOS veya yonga seti sürücüsü sorumludur."
+unknown = "Windows hatayı hangi bileşenin bildirdiğini belirtmedi. İlk kontrol edilecekler sıcaklıklar, hız aşırtma ve güç kaynağıdır."
+
+[comp]
+cpu = "İşlemci"
+memory = "Bellek (RAM)"
+pcie = "PCI Express"
+unknown = "Bilinmeyen bileşen"
+
+[disk]
+e7 = "{device} diskinde bozuk bir blok var: artık güvenilir şekilde okunamayan bir alan."
+e51 = "Windows, {device} diskindeki sayfa dosyasını okurken veya yazarken bir hata oluştu."
+e153 = "{device} diski zamanında yanıt vermedi ve Windows işlemi tekrar denemek zorunda kaldı."
+e55 = "Windows, {device} üzerindeki dosya sisteminde hasar buldu."
+
+[cause]
+gpu = "Grafik sorunlarına genellikle ekran kartı sürücüsü, aşırı ısınan veya hız aşırtılmış bir kart ya da kart için yetersiz güç neden olur."
+driver = "Bir sürücü (bir aygıtla konuşan yazılım) ciddi bir hata yaptı. Çoğu zaman yeni kurulan veya güncellenen bir sürücü, antivirüs, VPN ya da donanım yardımcı programı sorumludur."
+memory = "Windows bellekte bozulmuş veri buldu. Arızalı RAM, kararsız bir bellek hız aşırtması (XMP/EXPO) veya kötü bir sürücü buna neden olabilir."
+disk = "Sistem diski veya ona giden kablo sorun yaşıyor. Disk sorunları veri kaybına yol açabilir: önce önemli dosyalarınızı yedekleyin."
+hardware = "Donanımın kendisi bir sorun bildirdi. Genellikle aşırı ısınma, hız aşırtma, kararsız bir güç kaynağı veya arızalanan bir bileşen sorumludur."
+power = "Bir aygıt uykuya geçerken veya uyanırken doğru davranmadı. Genellikle bir sürücü (çoğunlukla Wi-Fi, USB veya ekran kartı) güç tasarrufu durumlarını düzgün yönetmiyor."
+system = "Windows'un kritik bir işlemi durdu. Genellikle bozuk sistem dosyaları, kötü amaçlı yazılım veya arızalanan bir disk sorumludur."
+app = "Program kurtaramadığı bir hata yaptı. Genellikle bu programdaki bir hata, bozuk bir kurulum ya da bir eklentiden kaynaklanır."
+unknown = "Tek bir neden göstermek için yeterli bilgi yok. Sürücüler, sıcaklıklar ve bellekten başlayın."
+
+[steps]
+gpu = [
+  "NVIDIA, AMD veya Intel web sitesinden en son ekran kartı sürücüsünü kurun. Zaten en sondaysa temiz kurulum yapın (kurulum programında 'temiz kurulum' veya 'fabrika ayarlarına sıfırla' seçeneği vardır).",
+  "Sorunlar bir sürücü güncellemesinden sonra başladıysa önceki sürüme geri dönün.",
+  "Ekran kartının yük altındaki sıcaklığını kontrol edin (örneğin Görev Yöneticisi > Performans). Fanlardaki tozu temizleyin.",
+  "Varsa hız aşırtma veya voltaj düşürme ayarlarını kapatın (MSI Afterburner, Adrenalin vb.).",
+  "Kartın güç kablolarının sıkıca takılı olduğundan ve güç kaynağının yeterince güçlü olduğundan emin olun.",
+]
+driver = [
+  "İsteğe bağlı sürücü güncellemeleri dahil Windows Update'i kurun.",
+  "Çökmeler başlamadan hemen önce neyin değiştiğini düşünün: yeni bir sürücü, antivirüs, VPN, RGB veya fan kontrol aracı. Onu güncelleyin veya kaldırın.",
+  "Bilgisayarınızın veya anakartınızın üreticisinden en son yonga seti, ağ ve depolama sürücülerini kurun.",
+  "Hatalı sürücüyü biliyorsanız Aygıt Yöneticisi'nden geri alın (Özellikler > Sürücü > Sürücüyü Geri Al).",
+]
+memory = [
+  "Belleği test edin: Win+R tuşlarına basın, mdsched.exe yazın ve 'Şimdi yeniden başlat ve sorunları denetle' seçeneğini seçin.",
+  "BIOS'ta XMP/EXPO açıksa kapatın ve çökmelerin durup durmadığına bakın.",
+  "Birden fazla bellek modülünüz varsa arızalı olanı bulmak için onları tek tek deneyin.",
+  "Sistem dosyalarını onarmak için yönetici olarak açılmış Komut İstemi'nde 'sfc /scannow' çalıştırın.",
+]
+disk = [
+  "Önemli dosyalarınızı hemen yedekleyin.",
+  "Disk sağlığını üreticinin aracıyla veya CrystalDiskInfo ile kontrol edin. 'Dikkat' veya 'Kötü' durumu diskin değiştirilmesi gerektiği anlamına gelir.",
+  "Yönetici olarak açılmış Komut İstemi'nde 'chkdsk C: /scan' çalıştırın.",
+  "SSD yazılımını (firmware) güncelleyin; masaüstü bilgisayarlarda SATA kablosunu kontrol edin veya değiştirin.",
+]
+hardware = [
+  "İşlemci ve ekran kartı sıcaklıklarını kontrol edin. Fanlardaki ve soğutuculardaki tozu temizleyin.",
+  "Hız aşırtma ve voltaj düşürme ayarlarını kapatın ve BIOS'ta varsayılan ayarları yükleyin.",
+  "Bilgisayarınızın veya anakartınızın üreticisinden BIOS'u ve yonga seti sürücülerini güncelleyin.",
+  "Hatalar devam ederse güç kaynağı, işlemci veya anakart arızalanıyor olabilir: kontrol ettirin.",
+]
+power = [
+  "Yonga seti, Wi-Fi, Bluetooth, USB ve ekran kartı sürücülerini güncelleyin.",
+  "Hızlı Başlatma'yı kapatın: Denetim Masası > Güç Seçenekleri > Güç düğmelerinin yapacaklarını seçin.",
+  "Aygıt Yöneticisi'nde ağ ve USB aygıtları için 'Güç tasarrufu için bilgisayarın bu aygıtı kapatmasına izin ver' seçeneğini kapatın.",
+  "BIOS'u güncelleyin.",
+]
+system = [
+  "Yönetici olarak açılmış Komut İstemi'nde 'sfc /scannow' çalıştırın.",
+  "Ardından 'DISM /Online /Cleanup-Image /RestoreHealth' çalıştırın.",
+  "Windows Güvenliği ile kötü amaçlı yazılım taraması yapın (tam tarama).",
+  "Disk sağlığını kontrol edin ve yeni kurulan programları veya güncellemeleri kaldırın.",
+]
+app = [
+  "Programı en son sürüme güncelleyin.",
+  "Eklentilerini, modlarını kapatın ve overlay'leri (oyun overlay'leri, ekran kaydediciler) kapatın.",
+  "Programı onarın veya yeniden kurun.",
+  "En son Microsoft Visual C++ Redistributable ve .NET çalışma zamanını kurun.",
+  "Birçok farklı program çöküyorsa belleği test edin (mdsched.exe).",
+]
+unknown = [
+  "Tüm Windows güncellemelerini ve en son sürücüleri kurun.",
+  "Sıcaklıkları kontrol edin ve hız aşırtmayı kapatın.",
+  "Belleği mdsched.exe ile test edin.",
+  "Yönetici olarak açılmış Komut İstemi'nde 'sfc /scannow' çalıştırın.",
+]
+power_loss = [
+  "Güç kablosunun, prizin veya uzatma kablosunun sağlam takılı olduğunu kontrol edin.",
+  "Sıcaklıkları kontrol edin: bilgisayarlar aşırı ısındığında kendini korumak için kapanır. Tozu temizleyin.",
+  "Yük altında oluyorsa (oyun, render) güç kaynağı yetersiz veya arızalı olabilir.",
+  "Dizüstü bilgisayarda pil sağlığını ve şarj aletini kontrol edin.",
+]
+freeze = [
+  "Bir dahaki donmada bir dakika bekleyin: ekran geri gelirse bu bir ekran sürücüsü sıfırlamasıydı.",
+  "Ekran kartı sürücüsünü ve yonga seti sürücüsünü güncelleyin.",
+  "Sıcaklıkları kontrol edin ve hız aşırtmayı kapatın.",
+  "Belleği mdsched.exe ile test edin.",
+  "Disk sağlığını kontrol edin: ölmekte olan bir disk tüm bilgisayarı dondurabilir.",
+]
+app_hang = [
+  "Biraz daha bekleyin: meşgul programlar bazen toparlanır.",
+  "Programı güncelleyin ve eklentilerini kapatın.",
+  "Dosya Gezgini donuyorsa eski arşiv veya bulut araçları gibi kabuk uzantılarını kaldırın.",
+  "Disk sağlığını kontrol edin: yavaş veya arızalı bir disk programların donmasına yol açar.",
+]
+ok = [
+  "Windows'u ve sürücülerinizi güncel tutun.",
+  "Bilgisayarınız çöker veya donarsa WhyCrash'i yeniden çalıştırın.",
+]
+
+[bug]
+unknown = "Windows {code} durdurma koduyla durdu. WhyCrash'te bu kod için henüz bir açıklama yok: kodu ve adını internette aratın."
+x0A = "Bir sürücü o anda kullanmasına izin verilmeyen belleğe erişmeye çalıştı."
+x19 = "Bir sürücü ortak bir bellek alanını (havuz) bozdu."
+x1A = "Windows bellek yönetiminde ciddi bir hata buldu. Bu çoğu zaman arızalı RAM'dir."
+x1E = "Bir sürücü, Windows'un ele alamadığı bir hataya neden oldu."
+x24 = "NTFS dosya sistemi sürücüsünde bir hata oluştu; çoğunlukla bozuk bir disk veya dosya sistemi yüzünden."
+x3B = "Bir sürücü veya sistem hizmeti çalışırken bir hata oluştu."
+x4E = "Windows'un bellek sayfaları listesi bozuldu. Genellikle arızalı RAM veya kötü bir sürücü sorumludur."
+x50 = "Windows var olmayan bir belleği okumaya çalıştı. Arızalı RAM, kötü bir sürücü veya antivirüs buna neden olabilir."
+x7A = "Windows gereken verileri diskten belleğe geri okuyamadı. Arızalanan bir disk veya kablo olası nedendir."
+x7B = "Windows başlarken sistem diskine erişimi kaybetti."
+x7E = "Bir sistem iş parçacığı Windows'un ele alamadığı bir hataya neden oldu. Genellikle dökümde adı geçen sürücü sorumludur."
+x7F = "İşlemci ele alamadığı bir hatayla karşılaştı. Donanım, aşırı ısınma veya hız aşırtma olası nedendir."
+x9C = "İşlemci ölümcül bir donanım hatası bildirdi (makine denetimi)."
+x9F = "Bilgisayar uykuya geçerken, uyanırken veya kapanırken bir sürücü yanıt vermedi."
+xBE = "Bir sürücü salt okunur olan belleğe yazmaya çalıştı."
+xC2 = "Bir sürücü Windows bellek yönetimine hatalı bir istekte bulundu."
+xD1 = "Bir sürücü o anda kullanmasına izin verilmeyen belleğe erişmeye çalıştı. Ağ, ekran kartı ve antivirüs sürücüleri yaygın nedenlerdir."
+xEA = "Bir iş parçacığı bir aygıt sürücüsünde takılı kaldı; neredeyse her zaman ekran kartını bekleyen ekran kartı sürücüsü."
+xEF = "Windows'un onsuz çalışamayacağı bir işlem beklenmedik şekilde durdu."
+xF4 = "Windows'un ihtiyaç duyduğu bir işlem durdu. Bu çoğu zaman disk sorunlarından kaynaklanır."
+xFC = "Bir sürücü, kod içermesine izin verilmeyen bir bellekten kod çalıştırmaya çalıştı."
+x101 = "Bir işlemci çekirdeği yanıt vermeyi durdurdu. Bu çoğu zaman kararsız bir hız aşırtmaya, bir BIOS sorununa veya arızalanan bir işlemciye işaret eder."
+x109 = "Windows çekirdek kodunun veya verilerinin değiştirildiğini tespit etti. Genellikle arızalı RAM veya kötü bir sürücü sorumludur."
+x113 = "Windows grafik çekirdeği ölümcül bir hatayla karşılaştı."
+x116 = "Ekran kartı sürücüsü yanıt vermeyi durdurdu ve Windows onu yeniden başlatamadı."
+x117 = "Ekran kartı sürücüsü yanıt vermeyi durdurdu ve yeniden başlatıldı (olay döküm olarak kaydedildi)."
+x119 = "Grafik zamanlayıcısı ciddi bir hata buldu. Genellikle ekran kartı sürücüsü sorumludur."
+x124 = "Donanım düzeltemediği bir hata bildirdi. Genellikle işlemci, bellek, aşırı ısınma veya hız aşırtma sorumludur."
+x133 = "Bir sürücü işlemciyi çok uzun süre meşgul etti. Depolama (SSD) ve ağ sürücüleri veya eski yazılımlar (firmware) yaygın nedenlerdir."
+x139 = "Windows önemli bir veri yapısının bozulduğunu tespit etti. Genellikle bir sürücü sorumludur."
+x13A = "Windows çekirdek belleğinde hasar tespit etti; genellikle bir sürücü yüzünden."
+x154 = "Bellek sıkıştırma deposu bir hatayla karşılaştı. Bu çoğu zaman disk sorunlarından kaynaklanır."
+x1D3 = "Bir sürücü bir aygıtı zamanında hazırlayamadı."
+xC000021A = "Kritik bir Windows işlemi çalışmayı durdurdu."
+
+[exc]
+unknown = "Program {code} özel durum koduyla durdu."
+none = "Windows bir hata kodu kaydetmedi."
+xC0000005 = "Program kendisine ait olmayan bir belleği okumaya veya yazmaya çalıştı (erişim ihlali)."
+xC0000409 = "Program kendi belleğinin üzerine yazıldığını fark etti ve güvenlik için kendini durdurdu."
+xC0000374 = "Programın belleği (heap) bozuldu."
+xC00000FD = "Programın yığın (stack) alanı tükendi; genellikle sonsuz özyineleme yüzünden."
+xC000001D = "İşlemciden desteklemediği bir komutu çalıştırması istendi."
+xC0000135 = "Programın ihtiyaç duyduğu bir dosya (DLL) bulunamadı."
+xC0000142 = "Programın ihtiyaç duyduğu bir dosya (DLL) başlatılamadı."
+xC0000006 = "Program kendi dosyasını diskten okuyamadı."
+xE0434352 = "Bir .NET programı ele almadığı bir hatada durdu."
+xE06D7363 = "Bir C++ programı ele almadığı bir hatada durdu."
+x80000003 = "Program bir hata ayıklama kesme noktasında durdu."
+xC0000602 = "Program ciddi bir hata bulduğu için kendini hemen durdurdu (fail fast)."
+xC000041D = "Windows program içinde kod çalıştırırken bir hata oluştu."
+xCFFFFFFF = "Program yanıt vermeyi durdurdu ve kapatıldı."
+
+[hang]
+what = "Program yanıt vermeyi durdurdu ve sizin ya da Windows tarafından kapatıldı."
+cause = "Program hiç bitmeyen bir şeyi bekliyordu: yavaş bir disk, bir ağ paylaşımı, bir eklenti ya da bir hata."
+
+[f.bsod_repeat]
+title = "Aynı hatayla {n} mavi ekran: {name}"
+
+[f.bsod_mixed]
+title = "{n} farklı mavi ekran hatası"
+body = "Durdurma kodu her seferinde farklıysa neden genellikle tek bir sürücü değil, tüm sistemin bağlı olduğu bir şeydir: bellek (RAM), güç kaynağı, aşırı ısınma veya kararsız bir hız aşırtma."
+
+[f.gpu]
+title_vendor = "Ekran kartı sürücüsü sorunu ({vendor})"
+title = "Ekran kartı sürücüsü sorunu"
+body = "{resets} ekran sürücüsü sıfırlaması, grafikle ilgili {bsods} mavi ekran ve ekran kartı sürücüsü içinde {apps} program çökmesi bulundu."
+
+[f.hw]
+title = "Donanım hataları ({component}): {n}"
+body = "Ölümcül: {fatal}, düzeltilen: {corrected}."
+
+[f.disk]
+title = "Disk hataları: {n}"
+body = "Windows bir diskten okurken veya diske yazarken sorun yaşadı."
+
+[f.power]
+title = "Ani güç kesilmeleri: {n}"
+
+[f.freeze]
+title = "Güç düğmesiyle sonlanan donmalar: {n}"
+
+[f.app]
+title = "{app} {n} kez çöktü"
+
+[f.shared]
+title = "{n} farklı program {module} içinde çöktü"
+body = "Birbiriyle ilgisiz birçok programın aynı dosyada ({module}) çökmesi o ortak bileşene işaret ediyor: ait olduğu yazılımı güncelleyin veya yeniden kurun."
+body_core = "Birbiriyle ilgisiz birçok programın Windows'un temel dosyası {module} içinde çökmesi, arızalı bellek veya bozuk sistem dosyaları gibi sistem genelinde bir soruna işaret ediyor."
+
+[f.hang]
+title = "{app} {n} kez dondu"
+
+[f.ok]
+title = "Ciddi bir sorun bulunamadı"
+body = "Birkaç küçük olay var ama gerçek bir soruna işaret eden bir şey yok."
+body_empty = "Bu dönemde hiçbir çökme, mavi ekran veya ani kapanma kaydedilmedi."

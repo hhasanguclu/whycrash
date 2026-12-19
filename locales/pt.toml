@@ -1,0 +1,392 @@
+# WhyCrash - Português (Brasil)
+# Mantenha os marcadores entre {chaves} exatamente como estão.
+
+[app]
+tagline = "Por que meu PC travou? Respostas claras a partir dos logs do Windows."
+
+[app.cause]
+gpu = "A falha aconteceu dentro do driver de vídeo da {vendor}. O programa em si provavelmente está bem: o suspeito de sempre é o driver de vídeo."
+core = "A falha foi registrada dentro de {module}, uma parte central do Windows. Raramente o Windows é o verdadeiro culpado: normalmente é o programa, um de seus complementos ou uma memória com defeito."
+runtime = "A falha aconteceu em {module}, o runtime Microsoft C/C++ usado pelo programa. É provável que o Visual C++ Redistributable esteja danificado ou desatualizado, ou que haja um bug no programa."
+dotnet = "O programa é feito em .NET e parou em um erro que não tratou. Normalmente é um bug do programa ou um arquivo ou configuração que está faltando."
+graphics = "A falha aconteceu em {module}, parte dos gráficos do Windows (DirectX). A causa comum é o driver de vídeo ou as configurações gráficas do programa."
+driver = "A falha aconteceu dentro de um arquivo de driver da {vendor} ({module}). A primeira coisa a tentar é atualizar ou reinstalar esse driver."
+app = "O Windows não registrou qual parte de {app} falhou. A causa mais provável é o próprio programa."
+module = "A falha aconteceu em {module}. Se esse arquivo pertence a {app}, é um bug do programa; se pertence a um complemento, plugin, overlay ou antivírus, ele é o provável culpado."
+
+[ui]
+too_small = "A janela é pequena demais. Aumente para pelo menos {w} x {h} caracteres."
+period_days = "Últimos {n} dias"
+demo = "DADOS DE EXEMPLO"
+demo_banner = "Este relatório usa dados de exemplo embutidos, não os logs deste PC."
+computer = "Computador"
+system = "Sistema"
+stability = "Estabilidade"
+timeline = "Problemas por dia"
+timeline_weeks = "Problemas por semana"
+findings = "Descobertas"
+findings_n = "Descobertas ({n})"
+related_n = "Eventos relacionados: {n}"
+what_happened = "O que aconteceu"
+likely_cause = "Causa provável"
+what_to_do = "O que fazer"
+enter_related = "mostrar os eventos desta descoberta"
+filter = "Filtro"
+all = "Todos"
+events = "Eventos"
+events_count = "Eventos ({n})"
+no_events = "Nenhum problema foi registrado neste período."
+no_match = "Nenhum evento corresponde a este filtro."
+details = "Detalhes"
+technical = "Detalhes técnicos"
+language = "Idioma"
+loading = "Lendo os logs de eventos do Windows..."
+not_windows = "O WhyCrash lê os logs de eventos do Windows. Este sistema não é Windows, então dados de exemplo são exibidos."
+read_error = "Não foi possível ler os logs de eventos do Windows"
+try_demo = "Execute 'whycrash --demo' para ver como o WhyCrash funciona com dados de exemplo."
+
+[tab]
+overview = "Visão geral"
+events = "Eventos"
+help = "Ajuda"
+
+[key]
+scroll = "Rolar"
+prev_next = "Anterior/Próximo"
+copy = "Copiar"
+close = "Fechar"
+move = "Mover"
+choose = "Escolher"
+cancel = "Cancelar"
+done = "Pronto"
+clear = "Limpar"
+show_events = "Eventos"
+screen = "Tela"
+period = "Período"
+language = "Idioma"
+export = "Salvar"
+quit = "Sair"
+details = "Detalhes"
+filter = "Filtro"
+search = "Buscar"
+back = "Voltar"
+
+[sev]
+critical = "CRÍTICO"
+warning = "ALERTA"
+info = "INFO"
+
+[score]
+stable = "Estável"
+fair = "Razoável"
+unstable = "Instável"
+critical = "Crítico"
+
+[kind]
+bsod = "Telas azuis"
+shutdown = "Desligamentos repentinos"
+gpu_reset = "Reinícios do driver de vídeo"
+hardware = "Erros de hardware"
+disk = "Erros de disco"
+app_crash = "Falhas de apps"
+app_hang = "Apps travados"
+
+[kind_short]
+bsod = "BSOD"
+shutdown = "ENERGIA"
+gpu_reset = "GPU"
+hardware = "HW"
+disk = "DISCO"
+app_crash = "FALHA"
+app_hang = "TRAVOU"
+
+[report]
+title = "Relatório de falhas"
+summary = "Resumo"
+footer = "Gerado pelo WhyCrash. Compartilhe este relatório ao pedir ajuda: ele não contém arquivos pessoais, apenas fatos dos logs de eventos."
+
+[toast]
+saved = "Relatório salvo: {path}"
+error = "Erro"
+copied = "Relatório copiado para a área de transferência."
+reloaded = "Logs de eventos lidos novamente."
+
+[note]
+dump_admin = "Os arquivos de despejo (dump) exigem permissão de administrador. Execute o WhyCrash como administrador para ver mais detalhes."
+
+[help]
+intro = "O WhyCrash lê os logs de eventos do Windows e os arquivos de despejo deste PC, encontra telas azuis, desligamentos repentinos, travamentos e falhas de programas, e explica em linguagem simples o que aconteceu e o que fazer. Ele só lê: nada é alterado no seu PC."
+keys = "Teclas"
+levels = "Gravidade"
+k_move = "Subir e descer em uma lista"
+k_enter = "Abrir detalhes, ou os eventos de uma descoberta"
+k_filter = "Mudar o filtro de eventos"
+k_search = "Buscar eventos (app, driver, código...)"
+k_tab = "Trocar de tela"
+k_period = "Mudar o período: 7, 30, 90 ou 365 dias"
+k_lang = "Mudar o idioma"
+k_export = "Salvar o relatório como arquivo de texto (na Área de Trabalho)"
+k_copy = "Copiar o relatório para a área de transferência"
+k_reload = "Ler os logs novamente"
+k_esc = "Fechar, limpar o filtro ou voltar"
+k_quit = "Sair"
+critical = "O PC travou, desligou ou informou um problema grave de hardware ou de disco."
+warning = "Algo falhou e se recuperou, ou um programa fechou com erro."
+info = "Vale a pena saber, mas não é prejudicial por si só."
+privacy = "Privacidade: o WhyCrash funciona offline. Ele não envia nada para lugar nenhum e nunca altera o seu sistema."
+
+[fact]
+time = "Hora"
+source = "Origem"
+stop_code = "Código de parada"
+stop_name = "Nome"
+params = "Parâmetros"
+dump = "Arquivo de despejo"
+note = "Observação"
+driver = "Driver"
+device = "Dispositivo"
+version = "Versão"
+path = "Caminho"
+module = "Módulo com falha"
+exception = "Exceção"
+dotnet = "Exceção .NET"
+
+[title]
+bsod = "Tela azul: {name}"
+forced = "Desligamento forçado pelo botão de energia"
+power_loss = "Perda repentina de energia"
+gpu_reset = "Driver de vídeo reiniciado ({vendor})"
+hw_fatal = "Erro de hardware fatal: {component}"
+hw_corrected = "Erro de hardware corrigido: {component}"
+disk = "Erro de disco"
+app_crash = "{app} falhou"
+app_hang = "{app} parou de responder"
+
+[shutdown.forced]
+what = "O PC foi desligado segurando o botão de energia, sem desligar o Windows antes."
+cause = "Isso quase sempre significa que o PC estava travado: a imagem parou, o mouse não se mexia e alguém teve que forçar o desligamento. Travamentos geralmente são causados por drivers de vídeo, superaquecimento, overclock instável ou problemas de memória."
+
+[shutdown.power]
+what = "O PC desligou de repente, sem tela azul e sem um desligamento normal."
+cause = "A energia foi cortada ou o PC desligou para se proteger. Causas típicas são uma fonte fraca ou com defeito, superaquecimento, um cabo de energia solto ou queda de energia."
+
+[gpu_reset]
+what = "O driver de vídeo ({driver}) parou de responder e o Windows o reiniciou. A tela provavelmente ficou preta ou piscou por alguns segundos."
+cause = "A placa de vídeo não terminou seu trabalho a tempo. Causas comuns são um driver de vídeo com bug ou danificado, uma placa superaquecida, overclock ou uma fonte que não aguenta a carga."
+
+[hw.fatal]
+what = "O processador ou outro componente informou um erro que não conseguiu corrigir, e o Windows teve que parar."
+
+[hw.corrected]
+what = "Um componente informou um erro e o corrigiu sozinho. O PC continuou funcionando, mas erros repetidos são um alerta antecipado."
+
+[hw.cause]
+cpu = "O erro veio do processador. As causas comuns são superaquecimento, overclock ou undervolt, configurações de BIOS instáveis ou CPU ou placa-mãe com defeito."
+memory = "O erro veio da memória (RAM). As causas comuns são um pente de memória com defeito, um perfil XMP/EXPO instável ou superaquecimento."
+pcie = "O erro veio do barramento PCI Express, que conecta a placa de vídeo, os SSDs NVMe e outras placas. As causas comuns são uma placa mal encaixada, uma configuração de economia de energia ou BIOS ou driver de chipset desatualizados."
+unknown = "O Windows não informou qual componente relatou o erro. Verifique primeiro as temperaturas, o overclock e a fonte."
+
+[comp]
+cpu = "Processador"
+memory = "Memória (RAM)"
+pcie = "PCI Express"
+unknown = "Componente desconhecido"
+
+[disk]
+e7 = "O disco {device} tem um bloco defeituoso: uma área que não pode mais ser lida com segurança."
+e51 = "Ocorreu um erro enquanto o Windows lia ou gravava o arquivo de paginação no disco {device}."
+e153 = "O disco {device} não respondeu a tempo e o Windows teve que repetir a operação."
+e55 = "O Windows encontrou danos no sistema de arquivos de {device}."
+
+[cause]
+gpu = "Problemas gráficos geralmente são causados pelo driver de vídeo, por uma placa superaquecida ou com overclock, ou por falta de energia para a placa."
+driver = "Um driver (o software que conversa com um dispositivo) cometeu um erro grave. Muitas vezes a causa é um driver, antivírus, VPN ou utilitário de hardware instalado ou atualizado recentemente."
+memory = "O Windows encontrou dados danificados na memória. RAM com defeito, overclock de memória instável (XMP/EXPO) ou um driver ruim podem causar isso."
+disk = "O disco do sistema ou o cabo dele está com problemas. Problemas de disco podem causar perda de dados: faça backup dos arquivos importantes primeiro."
+hardware = "O próprio hardware informou um problema. As causas comuns são superaquecimento, overclock, fonte instável ou um componente falhando."
+power = "Um dispositivo não entrou em suspensão ou não acordou corretamente. Normalmente um driver (muitas vezes Wi-Fi, USB ou vídeo) não lida bem com os estados de economia de energia."
+system = "Um processo crítico do Windows parou. As causas comuns são arquivos de sistema danificados, malware ou um disco falhando."
+app = "O programa cometeu um erro do qual não conseguiu se recuperar. Normalmente é um bug do programa, uma instalação danificada ou um complemento."
+unknown = "Não há informação suficiente para apontar uma única causa. Comece pelos drivers, pelas temperaturas e pela memória."
+
+[steps]
+gpu = [
+  "Instale o driver de vídeo mais recente do site da NVIDIA, AMD ou Intel. Se já for o mais recente, faça uma instalação limpa (o instalador tem a opção 'instalação limpa' ou 'redefinição de fábrica').",
+  "Se os problemas começaram após uma atualização do driver, volte para a versão anterior.",
+  "Verifique a temperatura da placa de vídeo sob carga (por exemplo no Gerenciador de Tarefas > Desempenho). Limpe a poeira das ventoinhas.",
+  "Desative qualquer overclock ou undervolt (MSI Afterburner, Adrenalin etc.).",
+  "Confira se os cabos de energia da placa estão bem conectados e se a fonte é forte o suficiente.",
+]
+driver = [
+  "Instale o Windows Update, incluindo as atualizações opcionais de driver.",
+  "Pense no que mudou logo antes das falhas começarem: um driver novo, antivírus, VPN, ferramenta de RGB ou de controle de ventoinhas. Atualize ou remova.",
+  "Instale os drivers mais recentes de chipset, rede e armazenamento do fabricante do seu PC ou placa-mãe.",
+  "Se você sabe qual driver está com problema, reverta-o no Gerenciador de Dispositivos (Propriedades > Driver > Reverter Driver).",
+]
+memory = [
+  "Teste a memória: pressione Win+R, digite mdsched.exe e escolha 'Reiniciar agora e verificar se há problemas'.",
+  "Se o XMP/EXPO estiver ativado na BIOS, desative e veja se as falhas param.",
+  "Se você tem mais de um pente de memória, teste um de cada vez para achar o defeituoso.",
+  "Execute 'sfc /scannow' em um Prompt de Comando como administrador para reparar os arquivos do sistema.",
+]
+disk = [
+  "Faça backup dos seus arquivos importantes agora.",
+  "Verifique a saúde do disco com a ferramenta do fabricante ou o CrystalDiskInfo. Um status 'Cuidado' ou 'Ruim' significa que o disco deve ser trocado.",
+  "Execute 'chkdsk C: /scan' em um Prompt de Comando como administrador.",
+  "Atualize o firmware do SSD e, em PCs de mesa, verifique ou troque o cabo SATA.",
+]
+hardware = [
+  "Verifique as temperaturas da CPU e da placa de vídeo. Limpe a poeira das ventoinhas e dissipadores.",
+  "Desative overclock e undervolt, e carregue as configurações padrão na BIOS.",
+  "Atualize a BIOS e os drivers de chipset do fabricante do seu PC ou placa-mãe.",
+  "Se os erros continuarem, a fonte, o processador ou a placa-mãe podem estar falhando: leve para avaliar.",
+]
+power = [
+  "Atualize os drivers de chipset, Wi-Fi, Bluetooth, USB e vídeo.",
+  "Desative a Inicialização rápida: Painel de Controle > Opções de Energia > Escolher a função dos botões de energia.",
+  "No Gerenciador de Dispositivos, desmarque 'O computador pode desligar o dispositivo para economizar energia' nos dispositivos de rede e USB.",
+  "Atualize a BIOS.",
+]
+system = [
+  "Execute 'sfc /scannow' em um Prompt de Comando como administrador.",
+  "Depois execute 'DISM /Online /Cleanup-Image /RestoreHealth'.",
+  "Procure malware com a Segurança do Windows (verificação completa).",
+  "Verifique a saúde do disco e desinstale programas ou atualizações instalados recentemente.",
+]
+app = [
+  "Atualize o programa para a versão mais recente.",
+  "Desative os complementos, plugins ou mods dele, e feche overlays (overlays de jogos, gravadores de tela).",
+  "Repare ou reinstale o programa.",
+  "Instale o Microsoft Visual C++ Redistributable e o runtime .NET mais recentes.",
+  "Se muitos programas diferentes falham, teste a memória (mdsched.exe).",
+]
+unknown = [
+  "Instale todas as atualizações do Windows e os drivers mais recentes.",
+  "Verifique as temperaturas e desative o overclock.",
+  "Teste a memória com o mdsched.exe.",
+  "Execute 'sfc /scannow' em um Prompt de Comando como administrador.",
+]
+power_loss = [
+  "Verifique se o cabo de energia e a tomada ou filtro de linha estão bem conectados.",
+  "Verifique as temperaturas: o PC desliga para se proteger quando superaquece. Limpe a poeira.",
+  "Se acontece sob carga (jogos, renderização), a fonte pode ser fraca demais ou estar com defeito.",
+  "Em um notebook, verifique a saúde da bateria e o carregador.",
+]
+freeze = [
+  "Na próxima vez que travar, espere um minuto: se a imagem voltar, foi um reinício do driver de vídeo.",
+  "Atualize o driver de vídeo e o driver de chipset.",
+  "Verifique as temperaturas e desative o overclock.",
+  "Teste a memória com o mdsched.exe.",
+  "Verifique a saúde do disco: um disco morrendo pode travar o PC inteiro.",
+]
+app_hang = [
+  "Espere um pouco mais: programas ocupados às vezes se recuperam.",
+  "Atualize o programa e desative os complementos dele.",
+  "Se o Explorador de Arquivos trava, remova extensões do shell, como ferramentas antigas de compactação ou de nuvem.",
+  "Verifique a saúde do disco: um disco lento ou com defeito faz os programas travarem.",
+]
+ok = [
+  "Mantenha o Windows e seus drivers atualizados.",
+  "Execute o WhyCrash de novo se o seu PC travar ou congelar.",
+]
+
+[bug]
+unknown = "O Windows parou com o código {code}. O WhyCrash ainda não tem descrição para este código: pesquise-o na internet junto com o nome."
+x0A = "Um driver tentou usar memória que não tinha permissão para usar naquele momento."
+x19 = "Um driver danificou uma área de memória compartilhada (o pool)."
+x1A = "O Windows encontrou um erro grave no gerenciamento de memória. Muitas vezes é RAM com defeito."
+x1E = "Um driver causou um erro que o Windows não conseguiu tratar."
+x24 = "Ocorreu um erro no driver do sistema de arquivos NTFS, muitas vezes por causa de um disco ou sistema de arquivos danificado."
+x3B = "Ocorreu um erro enquanto um driver ou serviço do sistema estava em execução."
+x4E = "A lista de páginas de memória do Windows está danificada. A causa comum é RAM com defeito ou um driver ruim."
+x50 = "O Windows tentou ler memória que não existe. RAM com defeito, um driver ruim ou o antivírus podem causar isso."
+x7A = "O Windows não conseguiu ler de volta do disco dados necessários. É provável que o disco ou o cabo estejam falhando."
+x7B = "O Windows perdeu o acesso ao disco do sistema durante a inicialização."
+x7E = "Uma thread do sistema causou um erro que o Windows não conseguiu tratar. Normalmente a causa é o driver citado no despejo."
+x7F = "O processador encontrou um erro que não conseguiu tratar. É provável que seja hardware, superaquecimento ou overclock."
+x9C = "O processador informou um erro de hardware fatal (machine check)."
+x9F = "Um driver não respondeu quando o PC entrava em suspensão, acordava ou desligava."
+xBE = "Um driver tentou gravar em uma memória somente leitura."
+xC2 = "Um driver fez uma solicitação errada ao gerenciamento de memória do Windows."
+xD1 = "Um driver tentou usar memória que não tinha permissão para usar naquele momento. Drivers de rede, de vídeo e de antivírus são causas comuns."
+xEA = "Uma thread ficou presa em um driver de dispositivo, quase sempre o driver de vídeo esperando a placa de vídeo."
+xEF = "Um processo sem o qual o Windows não funciona parou inesperadamente."
+xF4 = "Um processo de que o Windows precisa parou. Isso muitas vezes é causado por problemas de disco."
+xFC = "Um driver tentou executar código a partir de uma memória que não pode conter código."
+x101 = "Um núcleo do processador parou de responder. Isso costuma indicar overclock instável, problema de BIOS ou CPU com defeito."
+x109 = "O Windows detectou que código ou dados centrais do kernel foram alterados. A causa comum é RAM com defeito ou um driver ruim."
+x113 = "O kernel gráfico do Windows encontrou um erro fatal."
+x116 = "O driver de vídeo parou de responder e o Windows não conseguiu reiniciá-lo."
+x117 = "O driver de vídeo parou de responder e foi reiniciado (o evento foi salvo como despejo)."
+x119 = "O agendador gráfico encontrou um erro grave. A causa comum é o driver de vídeo."
+x124 = "O hardware informou um erro que não conseguiu corrigir. As causas comuns são processador, memória, superaquecimento ou overclock."
+x133 = "Um driver manteve o processador ocupado por tempo demais. Drivers de armazenamento (SSD) e de rede, ou firmware antigo, são causas comuns."
+x139 = "O Windows detectou que uma estrutura de dados importante foi danificada. Normalmente a causa é um driver."
+x13A = "O Windows detectou danos na memória do kernel, normalmente causados por um driver."
+x154 = "O armazenamento de compressão de memória encontrou um erro. Isso muitas vezes é causado por problemas de disco."
+x1D3 = "Um driver não terminou de preparar um dispositivo a tempo."
+xC000021A = "Um processo crítico do Windows parou de funcionar."
+
+[exc]
+unknown = "O programa parou com o código de exceção {code}."
+none = "O Windows não registrou nenhum código de erro."
+xC0000005 = "O programa tentou ler ou gravar memória que não lhe pertence (violação de acesso)."
+xC0000409 = "O programa detectou que a própria memória foi sobrescrita e parou por segurança."
+xC0000374 = "A memória do programa (o heap) foi danificada."
+xC00000FD = "O programa ficou sem espaço de pilha, normalmente por causa de recursão infinita."
+xC000001D = "O processador recebeu uma instrução que não suporta."
+xC0000135 = "Um arquivo (DLL) de que o programa precisa não foi encontrado."
+xC0000142 = "Um arquivo (DLL) de que o programa precisa não conseguiu iniciar."
+xC0000006 = "O programa não conseguiu ler o próprio arquivo do disco."
+xE0434352 = "Um programa .NET parou em um erro que não tratou."
+xE06D7363 = "Um programa C++ parou em um erro que não tratou."
+x80000003 = "O programa parou em um ponto de interrupção de depuração."
+xC0000602 = "O programa parou imediatamente porque encontrou um erro grave (fail fast)."
+xC000041D = "Ocorreu um erro enquanto o Windows executava código dentro do programa."
+xCFFFFFFF = "O programa parou de responder e foi fechado."
+
+[hang]
+what = "O programa parou de responder e foi fechado, por você ou pelo Windows."
+cause = "O programa estava esperando algo que nunca terminou: um disco lento, um compartilhamento de rede, um complemento ou um bug."
+
+[f.bsod_repeat]
+title = "{n} telas azuis com o mesmo erro: {name}"
+
+[f.bsod_mixed]
+title = "{n} erros de tela azul diferentes"
+body = "Quando o código de parada muda a cada vez, a causa geralmente não é um único driver, mas algo de que o sistema todo depende: a memória (RAM), a fonte, superaquecimento ou um overclock instável."
+
+[f.gpu]
+title_vendor = "Problema no driver de vídeo ({vendor})"
+title = "Problema no driver de vídeo"
+body = "Foram encontrados {resets} reinícios do driver de vídeo, {bsods} telas azuis ligadas a gráficos e {apps} falhas de programas dentro do driver de vídeo."
+
+[f.hw]
+title = "Erros de hardware ({component}): {n}"
+body = "Fatais: {fatal}, corrigidos: {corrected}."
+
+[f.disk]
+title = "Erros de disco: {n}"
+body = "O Windows teve problemas para ler ou gravar em um disco."
+
+[f.power]
+title = "Perdas repentinas de energia: {n}"
+
+[f.freeze]
+title = "Travamentos encerrados pelo botão de energia: {n}"
+
+[f.app]
+title = "{app} falhou {n} vezes"
+
+[f.shared]
+title = "{n} programas diferentes falharam em {module}"
+body = "Muitos programas sem relação falhando no mesmo arquivo ({module}) apontam para esse componente compartilhado: atualize ou reinstale o software a que ele pertence."
+body_core = "Muitos programas sem relação falhando em {module}, um arquivo central do Windows, sugerem um problema geral, como memória com defeito ou arquivos de sistema danificados."
+
+[f.hang]
+title = "{app} travou {n} vezes"
+
+[f.ok]
+title = "Nenhum problema grave encontrado"
+body = "Houve alguns eventos pequenos, mas nada que indique um problema real."
+body_empty = "Nenhuma falha, tela azul ou desligamento repentino foi registrado neste período."

@@ -1,0 +1,392 @@
+# WhyCrash - Deutsch
+# Platzhalter in {geschweiften Klammern} bitte unverändert lassen.
+
+[app]
+tagline = "Warum ist mein PC abgestürzt? Klare Antworten aus den Windows-Protokollen."
+
+[app.cause]
+gpu = "Der Absturz geschah im {vendor}-Grafiktreiber. Das Programm selbst ist wahrscheinlich in Ordnung: Der Grafiktreiber ist der übliche Verdächtige."
+core = "Der Absturz wurde in {module} gemeldet, einem Kernbestandteil von Windows. Windows ist hier selten der eigentliche Schuldige: meist sind es das Programm, ein Add-on oder fehlerhafter Arbeitsspeicher."
+runtime = "Der Absturz geschah in {module}, der Microsoft-C/C++-Laufzeit, die das Programm nutzt. Wahrscheinlich ist ein beschädigtes oder veraltetes Visual C++ Redistributable oder ein Fehler im Programm."
+dotnet = "Das Programm basiert auf .NET und wurde durch einen nicht behandelten Fehler beendet. Meist ist das ein Programmfehler oder eine fehlende Datei bzw. Einstellung."
+graphics = "Der Absturz geschah in {module}, einem Teil der Windows-Grafik (DirectX). Meist sind der Grafiktreiber oder die Grafikeinstellungen des Programms die Ursache."
+driver = "Der Absturz geschah in einer {vendor}-Treiberdatei ({module}). Als Erstes sollten Sie diesen Treiber aktualisieren oder neu installieren."
+app = "Windows hat nicht aufgezeichnet, welcher Teil von {app} versagt hat. Am wahrscheinlichsten ist das Programm selbst die Ursache."
+module = "Der Absturz geschah in {module}. Gehört diese Datei zu {app}, ist es ein Programmfehler; gehört sie zu einem Add-on, Plug-in, Overlay oder Virenschutz, ist dieses wahrscheinlich die Ursache."
+
+[ui]
+too_small = "Das Fenster ist zu klein. Bitte mindestens {w} x {h} Zeichen groß machen."
+period_days = "Letzte {n} Tage"
+demo = "DEMODATEN"
+demo_banner = "Dieser Bericht verwendet eingebaute Beispieldaten, nicht die Protokolle dieses PCs."
+computer = "Computer"
+system = "System"
+stability = "Stabilität"
+timeline = "Probleme pro Tag"
+timeline_weeks = "Probleme pro Woche"
+findings = "Befunde"
+findings_n = "Befunde ({n})"
+related_n = "Zugehörige Ereignisse: {n}"
+what_happened = "Was ist passiert"
+likely_cause = "Wahrscheinliche Ursache"
+what_to_do = "Was tun"
+enter_related = "Ereignisse zu diesem Befund anzeigen"
+filter = "Filter"
+all = "Alle"
+events = "Ereignisse"
+events_count = "Ereignisse ({n})"
+no_events = "In diesem Zeitraum wurden keine Probleme aufgezeichnet."
+no_match = "Keine Ereignisse passen zu diesem Filter."
+details = "Details"
+technical = "Technische Details"
+language = "Sprache"
+loading = "Windows-Ereignisprotokolle werden gelesen..."
+not_windows = "WhyCrash liest Windows-Ereignisprotokolle. Dies ist kein Windows, daher werden Beispieldaten angezeigt."
+read_error = "Die Windows-Ereignisprotokolle konnten nicht gelesen werden"
+try_demo = "Führen Sie 'whycrash --demo' aus, um WhyCrash mit Beispieldaten auszuprobieren."
+
+[tab]
+overview = "Übersicht"
+events = "Ereignisse"
+help = "Hilfe"
+
+[key]
+scroll = "Blättern"
+prev_next = "Zurück/Weiter"
+copy = "Kopieren"
+close = "Schließen"
+move = "Bewegen"
+choose = "Wählen"
+cancel = "Abbrechen"
+done = "Fertig"
+clear = "Löschen"
+show_events = "Ereignisse"
+screen = "Ansicht"
+period = "Zeitraum"
+language = "Sprache"
+export = "Speichern"
+quit = "Beenden"
+details = "Details"
+filter = "Filter"
+search = "Suchen"
+back = "Zurück"
+
+[sev]
+critical = "KRITISCH"
+warning = "WARNUNG"
+info = "INFO"
+
+[score]
+stable = "Stabil"
+fair = "Mittel"
+unstable = "Instabil"
+critical = "Kritisch"
+
+[kind]
+bsod = "Bluescreens"
+shutdown = "Plötzliches Ausschalten"
+gpu_reset = "Grafiktreiber-Resets"
+hardware = "Hardwarefehler"
+disk = "Datenträgerfehler"
+app_crash = "App-Abstürze"
+app_hang = "Eingefrorene Apps"
+
+[kind_short]
+bsod = "BSOD"
+shutdown = "STROM"
+gpu_reset = "GPU"
+hardware = "HW"
+disk = "DISK"
+app_crash = "CRASH"
+app_hang = "HÄNGT"
+
+[report]
+title = "Absturzbericht"
+summary = "Zusammenfassung"
+footer = "Erstellt mit WhyCrash. Teilen Sie diesen Bericht, wenn Sie um Hilfe bitten: Er enthält keine persönlichen Dateien, nur Fakten aus den Ereignisprotokollen."
+
+[toast]
+saved = "Bericht gespeichert: {path}"
+error = "Fehler"
+copied = "Bericht in die Zwischenablage kopiert."
+reloaded = "Ereignisprotokolle neu gelesen."
+
+[note]
+dump_admin = "Absturzabbilder (Dumps) erfordern Administratorrechte. Starten Sie WhyCrash als Administrator für mehr Details."
+
+[help]
+intro = "WhyCrash liest die Windows-Ereignisprotokolle und Absturzabbilder dieses PCs, findet Bluescreens, plötzliches Ausschalten, Einfrieren und App-Abstürze und erklärt in klarer Sprache, was passiert ist und was zu tun ist. Es liest nur: An Ihrem PC wird nichts verändert."
+keys = "Tasten"
+levels = "Schweregrade"
+k_move = "In einer Liste nach oben und unten"
+k_enter = "Details öffnen oder Ereignisse zu einem Befund"
+k_filter = "Ereignisfilter ändern"
+k_search = "Ereignisse durchsuchen (App, Treiber, Code...)"
+k_tab = "Ansicht wechseln"
+k_period = "Zeitraum ändern: 7, 30, 90 oder 365 Tage"
+k_lang = "Sprache ändern"
+k_export = "Bericht als Textdatei speichern (auf dem Desktop)"
+k_copy = "Bericht in die Zwischenablage kopieren"
+k_reload = "Protokolle neu lesen"
+k_esc = "Schließen, Filter löschen oder zurück"
+k_quit = "Beenden"
+critical = "Der PC ist abgestürzt, hat sich ausgeschaltet oder ein ernstes Hardware- oder Datenträgerproblem gemeldet."
+warning = "Etwas ist ausgefallen und hat sich erholt, oder ein Programm ist abgestürzt."
+info = "Gut zu wissen, aber allein nicht schädlich."
+privacy = "Datenschutz: WhyCrash arbeitet offline. Es sendet nichts und verändert Ihr System nie."
+
+[fact]
+time = "Zeit"
+source = "Quelle"
+stop_code = "Stoppcode"
+stop_name = "Name"
+params = "Parameter"
+dump = "Abbilddatei"
+note = "Hinweis"
+driver = "Treiber"
+device = "Gerät"
+version = "Version"
+path = "Pfad"
+module = "Fehlerhaftes Modul"
+exception = "Ausnahme"
+dotnet = ".NET-Ausnahme"
+
+[title]
+bsod = "Bluescreen: {name}"
+forced = "Mit dem Netzschalter erzwungenes Ausschalten"
+power_loss = "Plötzlicher Stromverlust"
+gpu_reset = "Grafiktreiber neu gestartet ({vendor})"
+hw_fatal = "Schwerer Hardwarefehler: {component}"
+hw_corrected = "Korrigierter Hardwarefehler: {component}"
+disk = "Datenträgerfehler"
+app_crash = "{app} ist abgestürzt"
+app_hang = "{app} reagiert nicht mehr"
+
+[shutdown.forced]
+what = "Der PC wurde durch Gedrückthalten des Netzschalters ausgeschaltet, ohne Windows vorher herunterzufahren."
+cause = "Das bedeutet fast immer, dass der PC eingefroren war: Das Bild stand, die Maus bewegte sich nicht, und jemand musste ihn hart ausschalten. Einfrieren wird meist durch Grafiktreiber, Überhitzung, instabile Übertaktung oder Speicherprobleme verursacht."
+
+[shutdown.power]
+what = "Der PC ging plötzlich aus, ohne Bluescreen und ohne normales Herunterfahren."
+cause = "Der Strom wurde unterbrochen oder der PC hat sich zum Selbstschutz abgeschaltet. Typische Ursachen sind ein schwaches oder defektes Netzteil, Überhitzung, ein lockeres Stromkabel oder ein Stromausfall."
+
+[gpu_reset]
+what = "Der Grafiktreiber ({driver}) reagierte nicht mehr und Windows hat ihn neu gestartet. Der Bildschirm war vermutlich einige Sekunden schwarz oder flackerte."
+cause = "Die Grafikkarte hat ihre Arbeit nicht rechtzeitig beendet. Häufige Ursachen sind ein fehlerhafter oder beschädigter Grafiktreiber, eine überhitzte Karte, Übertaktung oder ein Netzteil, das unter Last nicht mithält."
+
+[hw.fatal]
+what = "Der Prozessor oder eine andere Komponente meldete einen Fehler, den sie nicht korrigieren konnte, und Windows musste anhalten."
+
+[hw.corrected]
+what = "Eine Komponente meldete einen Fehler und korrigierte ihn selbst. Der PC lief weiter, aber wiederholte Fehler sind eine Frühwarnung."
+
+[hw.cause]
+cpu = "Der Fehler kam vom Prozessor. Übliche Ursachen sind Überhitzung, Übertaktung oder Undervolting, instabile BIOS-Einstellungen oder eine defekte CPU bzw. ein defektes Mainboard."
+memory = "Der Fehler kam vom Arbeitsspeicher (RAM). Übliche Ursachen sind ein defektes Speichermodul, ein instabiles XMP/EXPO-Profil oder Überhitzung."
+pcie = "Der Fehler kam vom PCI-Express-Bus, der Grafikkarte, NVMe-Laufwerke und andere Karten verbindet. Übliche Ursachen sind eine lockere Karte, eine Energiesparoption oder ein veraltetes BIOS bzw. ein veralteter Chipsatztreiber."
+unknown = "Windows hat nicht angegeben, welche Komponente den Fehler meldete. Prüfen Sie zuerst Temperaturen, Übertaktung und Netzteil."
+
+[comp]
+cpu = "Prozessor"
+memory = "Arbeitsspeicher (RAM)"
+pcie = "PCI Express"
+unknown = "Unbekannte Komponente"
+
+[disk]
+e7 = "Der Datenträger {device} hat einen fehlerhaften Block: einen Bereich, der nicht mehr zuverlässig gelesen werden kann."
+e51 = "Beim Lesen oder Schreiben der Auslagerungsdatei auf {device} ist ein Fehler aufgetreten."
+e153 = "Der Datenträger {device} hat nicht rechtzeitig geantwortet, und Windows musste den Vorgang wiederholen."
+e55 = "Windows hat Schäden im Dateisystem auf {device} gefunden."
+
+[cause]
+gpu = "Grafikprobleme werden meist durch den Grafiktreiber, eine überhitzte oder übertaktete Karte oder zu wenig Strom für die Karte verursacht."
+driver = "Ein Treiber (die Software, die mit einem Gerät spricht) hat einen schweren Fehler gemacht. Oft ist ein kürzlich installierter oder aktualisierter Treiber, Virenschutz, VPN oder ein Hardware-Tool die Ursache."
+memory = "Windows hat beschädigte Daten im Arbeitsspeicher gefunden. Defekter RAM, eine instabile Speicherübertaktung (XMP/EXPO) oder ein fehlerhafter Treiber können das verursachen."
+disk = "Das Systemlaufwerk oder sein Kabel hat Probleme. Datenträgerprobleme können zu Datenverlust führen: Sichern Sie zuerst wichtige Dateien."
+hardware = "Die Hardware selbst hat ein Problem gemeldet. Übliche Ursachen sind Überhitzung, Übertaktung, ein instabiles Netzteil oder eine ausfallende Komponente."
+power = "Ein Gerät ist nicht korrekt in den Ruhezustand gegangen oder aufgewacht. Meist geht ein Treiber (oft WLAN, USB oder Grafik) nicht richtig mit Energiesparzuständen um."
+system = "Ein kritischer Windows-Prozess wurde beendet. Übliche Ursachen sind beschädigte Systemdateien, Schadsoftware oder ein ausfallender Datenträger."
+app = "Das Programm hat einen Fehler gemacht, von dem es sich nicht erholen konnte. Meist ist es ein Programmfehler, eine beschädigte Installation oder ein Add-on."
+unknown = "Es gibt nicht genug Informationen, um eine Ursache zu nennen. Beginnen Sie mit Treibern, Temperaturen und Arbeitsspeicher."
+
+[steps]
+gpu = [
+  "Installieren Sie den neuesten Grafiktreiber von der NVIDIA-, AMD- oder Intel-Website. Ist er bereits aktuell, führen Sie eine Neuinstallation durch (der Installer hat eine Option 'Neuinstallation' bzw. 'Werkseinstellungen').",
+  "Wenn die Probleme nach einem Treiberupdate begannen, kehren Sie zur vorherigen Version zurück.",
+  "Prüfen Sie die Temperatur der Grafikkarte unter Last (z. B. im Task-Manager > Leistung). Entfernen Sie Staub von den Lüftern.",
+  "Schalten Sie Übertaktung oder Undervolting aus (MSI Afterburner, Adrenalin usw.).",
+  "Stellen Sie sicher, dass die Stromkabel der Karte fest sitzen und das Netzteil stark genug ist.",
+]
+driver = [
+  "Installieren Sie Windows Update, einschließlich der optionalen Treiberupdates.",
+  "Überlegen Sie, was sich kurz vor den Abstürzen geändert hat: ein neuer Treiber, Virenschutz, VPN, RGB- oder Lüftersteuerungs-Tool. Aktualisieren oder entfernen Sie es.",
+  "Installieren Sie die neuesten Chipsatz-, Netzwerk- und Speichertreiber vom PC- oder Mainboard-Hersteller.",
+  "Wenn Sie den fehlerhaften Treiber kennen, setzen Sie ihn im Geräte-Manager zurück (Eigenschaften > Treiber > Vorheriger Treiber).",
+]
+memory = [
+  "Testen Sie den Arbeitsspeicher: Win+R drücken, mdsched.exe eingeben und 'Jetzt neu starten und nach Problemen suchen' wählen.",
+  "Wenn XMP/EXPO im BIOS aktiviert ist, schalten Sie es aus und beobachten Sie, ob die Abstürze aufhören.",
+  "Wenn Sie mehrere Speichermodule haben, testen Sie sie einzeln, um ein defektes zu finden.",
+  "Führen Sie 'sfc /scannow' in einer Eingabeaufforderung als Administrator aus, um Systemdateien zu reparieren.",
+]
+disk = [
+  "Sichern Sie jetzt Ihre wichtigen Dateien.",
+  "Prüfen Sie den Zustand des Datenträgers mit dem Tool des Herstellers oder mit CrystalDiskInfo. 'Vorsicht' oder 'Schlecht' bedeutet, dass er ersetzt werden sollte.",
+  "Führen Sie 'chkdsk C: /scan' in einer Eingabeaufforderung als Administrator aus.",
+  "Aktualisieren Sie die SSD-Firmware und prüfen oder tauschen Sie bei Desktop-PCs das SATA-Kabel.",
+]
+hardware = [
+  "Prüfen Sie die Temperaturen von CPU und Grafikkarte. Entfernen Sie Staub von Lüftern und Kühlkörpern.",
+  "Schalten Sie Übertaktung und Undervolting aus und laden Sie die Standardeinstellungen im BIOS.",
+  "Aktualisieren Sie BIOS und Chipsatztreiber vom PC- oder Mainboard-Hersteller.",
+  "Wenn die Fehler bleiben, könnten Netzteil, Prozessor oder Mainboard defekt sein: Lassen Sie es prüfen.",
+]
+power = [
+  "Aktualisieren Sie Chipsatz-, WLAN-, Bluetooth-, USB- und Grafiktreiber.",
+  "Schalten Sie den Schnellstart aus: Systemsteuerung > Energieoptionen > Auswählen, was beim Drücken von Netzschaltern geschehen soll.",
+  "Deaktivieren Sie im Geräte-Manager für Netzwerk- und USB-Geräte 'Computer kann das Gerät ausschalten, um Energie zu sparen'.",
+  "Aktualisieren Sie das BIOS.",
+]
+system = [
+  "Führen Sie 'sfc /scannow' in einer Eingabeaufforderung als Administrator aus.",
+  "Führen Sie danach 'DISM /Online /Cleanup-Image /RestoreHealth' aus.",
+  "Suchen Sie mit Windows-Sicherheit nach Schadsoftware (vollständige Überprüfung).",
+  "Prüfen Sie den Datenträgerzustand und deinstallieren Sie kürzlich installierte Programme oder Updates.",
+]
+app = [
+  "Aktualisieren Sie das Programm auf die neueste Version.",
+  "Schalten Sie seine Add-ons, Plug-ins oder Mods aus und schließen Sie Overlays (Spiele-Overlays, Bildschirmrekorder).",
+  "Reparieren oder installieren Sie das Programm neu.",
+  "Installieren Sie das neueste Microsoft Visual C++ Redistributable und die .NET-Laufzeit.",
+  "Wenn viele verschiedene Programme abstürzen, testen Sie den Arbeitsspeicher (mdsched.exe).",
+]
+unknown = [
+  "Installieren Sie alle Windows-Updates und die neuesten Treiber.",
+  "Prüfen Sie die Temperaturen und schalten Sie Übertaktung aus.",
+  "Testen Sie den Arbeitsspeicher mit mdsched.exe.",
+  "Führen Sie 'sfc /scannow' in einer Eingabeaufforderung als Administrator aus.",
+]
+power_loss = [
+  "Prüfen Sie, ob Stromkabel, Steckdose oder Steckdosenleiste fest sitzen.",
+  "Prüfen Sie die Temperaturen: PCs schalten sich bei Überhitzung zum Schutz ab. Entfernen Sie Staub.",
+  "Passiert es unter Last (Spiele, Rendering), ist das Netzteil vielleicht zu schwach oder defekt.",
+  "Prüfen Sie beim Laptop den Akkuzustand und das Ladegerät.",
+]
+freeze = [
+  "Warten Sie beim nächsten Einfrieren eine Minute: Kommt das Bild zurück, war es ein Grafiktreiber-Reset.",
+  "Aktualisieren Sie Grafik- und Chipsatztreiber.",
+  "Prüfen Sie die Temperaturen und schalten Sie Übertaktung aus.",
+  "Testen Sie den Arbeitsspeicher mit mdsched.exe.",
+  "Prüfen Sie den Datenträgerzustand: Ein sterbender Datenträger kann den ganzen PC einfrieren.",
+]
+app_hang = [
+  "Warten Sie etwas länger: Ausgelastete Programme erholen sich manchmal.",
+  "Aktualisieren Sie das Programm und schalten Sie seine Add-ons aus.",
+  "Friert der Datei-Explorer ein, entfernen Sie Shell-Erweiterungen wie alte Archiv- oder Cloud-Tools.",
+  "Prüfen Sie den Datenträgerzustand: Ein langsamer oder defekter Datenträger lässt Programme einfrieren.",
+]
+ok = [
+  "Halten Sie Windows und Ihre Treiber aktuell.",
+  "Starten Sie WhyCrash erneut, wenn Ihr PC abstürzt oder einfriert.",
+]
+
+[bug]
+unknown = "Windows wurde mit dem Stoppcode {code} angehalten. WhyCrash hat noch keine Beschreibung für diesen Code: Suchen Sie online nach dem Code und seinem Namen."
+x0A = "Ein Treiber versuchte, auf Speicher zuzugreifen, den er in diesem Moment nicht nutzen durfte."
+x19 = "Ein Treiber hat einen gemeinsam genutzten Speicherbereich (Pool) beschädigt."
+x1A = "Windows hat einen schweren Fehler in der Speicherverwaltung gefunden. Oft ist das defekter RAM."
+x1E = "Ein Treiber hat einen Fehler verursacht, den Windows nicht behandeln konnte."
+x24 = "Im NTFS-Dateisystemtreiber ist ein Fehler aufgetreten, oft wegen eines beschädigten Datenträgers oder Dateisystems."
+x3B = "Während ein Treiber oder Systemdienst lief, ist ein Fehler aufgetreten."
+x4E = "Die Liste der Speicherseiten von Windows ist beschädigt. Übliche Ursachen sind defekter RAM oder ein fehlerhafter Treiber."
+x50 = "Windows versuchte, nicht vorhandenen Speicher zu lesen. Defekter RAM, ein fehlerhafter Treiber oder Virenschutz können das verursachen."
+x7A = "Windows konnte benötigte Daten nicht vom Datenträger in den Speicher zurücklesen. Wahrscheinlich ist ein defekter Datenträger oder ein defektes Kabel."
+x7B = "Windows hat beim Start den Zugriff auf das Systemlaufwerk verloren."
+x7E = "Ein Systemthread hat einen Fehler verursacht, den Windows nicht behandeln konnte. Meist ist der im Abbild genannte Treiber die Ursache."
+x7F = "Der Prozessor stieß auf einen Fehler, den er nicht behandeln konnte. Wahrscheinlich sind Hardware, Überhitzung oder Übertaktung."
+x9C = "Der Prozessor meldete einen schweren Hardwarefehler (Machine Check)."
+x9F = "Ein Treiber reagierte nicht, als der PC in den Ruhezustand ging, aufwachte oder ausgeschaltet wurde."
+xBE = "Ein Treiber versuchte, in schreibgeschützten Speicher zu schreiben."
+xC2 = "Ein Treiber hat eine falsche Anfrage an die Windows-Speicherverwaltung gestellt."
+xD1 = "Ein Treiber versuchte, auf Speicher zuzugreifen, den er in diesem Moment nicht nutzen durfte. Netzwerk-, Grafik- und Virenschutztreiber sind häufige Ursachen."
+xEA = "Ein Thread blieb in einem Gerätetreiber hängen, fast immer im Grafiktreiber, der auf die Grafikkarte wartet."
+xEF = "Ein Prozess, ohne den Windows nicht laufen kann, wurde unerwartet beendet."
+xF4 = "Ein Prozess, den Windows benötigt, wurde beendet. Das wird oft durch Datenträgerprobleme verursacht."
+xFC = "Ein Treiber versuchte, Code aus Speicher auszuführen, der keinen Code enthalten darf."
+x101 = "Ein Prozessorkern reagierte nicht mehr. Das deutet oft auf instabile Übertaktung, ein BIOS-Problem oder eine defekte CPU hin."
+x109 = "Windows hat festgestellt, dass Kernel-Code oder -Daten verändert wurden. Übliche Ursachen sind defekter RAM oder ein fehlerhafter Treiber."
+x113 = "Der Windows-Grafikkernel ist auf einen schweren Fehler gestoßen."
+x116 = "Der Grafiktreiber reagierte nicht mehr und Windows konnte ihn nicht neu starten."
+x117 = "Der Grafiktreiber reagierte nicht mehr und wurde neu gestartet (das Ereignis wurde als Abbild gespeichert)."
+x119 = "Der Grafik-Scheduler hat einen schweren Fehler gefunden. Meist ist der Grafiktreiber die Ursache."
+x124 = "Die Hardware meldete einen Fehler, den sie nicht korrigieren konnte. Übliche Ursachen sind Prozessor, Arbeitsspeicher, Überhitzung oder Übertaktung."
+x133 = "Ein Treiber hat den Prozessor zu lange beschäftigt. Speicher- (SSD) und Netzwerktreiber oder alte Firmware sind häufige Ursachen."
+x139 = "Windows hat festgestellt, dass eine wichtige Datenstruktur beschädigt wurde. Meist ist ein Treiber die Ursache."
+x13A = "Windows hat Schäden im Kernel-Speicher festgestellt, meist durch einen Treiber verursacht."
+x154 = "Der Speicherkomprimierungsspeicher ist auf einen Fehler gestoßen. Das wird oft durch Datenträgerprobleme verursacht."
+x1D3 = "Ein Treiber hat ein Gerät nicht rechtzeitig eingerichtet."
+xC000021A = "Ein kritischer Windows-Prozess funktioniert nicht mehr."
+
+[exc]
+unknown = "Das Programm wurde mit dem Ausnahmecode {code} beendet."
+none = "Windows hat keinen Fehlercode aufgezeichnet."
+xC0000005 = "Das Programm versuchte, Speicher zu lesen oder zu schreiben, der ihm nicht gehört (Zugriffsverletzung)."
+xC0000409 = "Das Programm hat bemerkt, dass sein eigener Speicher überschrieben wurde, und sich aus Sicherheitsgründen beendet."
+xC0000374 = "Der Speicher (Heap) des Programms wurde beschädigt."
+xC00000FD = "Dem Programm ging der Stapelspeicher aus, meist wegen endloser Rekursion."
+xC000001D = "Der Prozessor sollte einen Befehl ausführen, den er nicht unterstützt."
+xC0000135 = "Eine Datei (DLL), die das Programm braucht, wurde nicht gefunden."
+xC0000142 = "Eine Datei (DLL), die das Programm braucht, konnte nicht starten."
+xC0000006 = "Das Programm konnte seine eigene Datei nicht vom Datenträger lesen."
+xE0434352 = "Ein .NET-Programm wurde durch einen nicht behandelten Fehler beendet."
+xE06D7363 = "Ein C++-Programm wurde durch einen nicht behandelten Fehler beendet."
+x80000003 = "Das Programm hielt an einem Debug-Haltepunkt an."
+xC0000602 = "Das Programm hat sich sofort beendet, weil es einen schweren Fehler fand (Fail Fast)."
+xC000041D = "Beim Ausführen von Code im Programm durch Windows ist ein Fehler aufgetreten."
+xCFFFFFFF = "Das Programm reagierte nicht mehr und wurde geschlossen."
+
+[hang]
+what = "Das Programm reagierte nicht mehr und wurde von Ihnen oder von Windows geschlossen."
+cause = "Das Programm wartete auf etwas, das nie fertig wurde: einen langsamen Datenträger, eine Netzwerkfreigabe, ein Add-on oder einen Fehler."
+
+[f.bsod_repeat]
+title = "{n} Bluescreens mit demselben Fehler: {name}"
+
+[f.bsod_mixed]
+title = "{n} verschiedene Bluescreen-Fehler"
+body = "Wenn der Stoppcode jedes Mal anders ist, liegt die Ursache meist nicht an einem Treiber, sondern an etwas, von dem das ganze System abhängt: Arbeitsspeicher (RAM), Netzteil, Überhitzung oder instabile Übertaktung."
+
+[f.gpu]
+title_vendor = "Grafiktreiber-Problem ({vendor})"
+title = "Grafiktreiber-Problem"
+body = "Gefunden: {resets} Grafiktreiber-Resets, {bsods} grafikbezogene Bluescreens und {apps} Programmabstürze im Grafiktreiber."
+
+[f.hw]
+title = "Hardwarefehler ({component}): {n}"
+body = "Schwer: {fatal}, korrigiert: {corrected}."
+
+[f.disk]
+title = "Datenträgerfehler: {n}"
+body = "Windows hatte Probleme beim Lesen von oder Schreiben auf einen Datenträger."
+
+[f.power]
+title = "Plötzliche Stromverluste: {n}"
+
+[f.freeze]
+title = "Mit dem Netzschalter beendete Einfrierer: {n}"
+
+[f.app]
+title = "{app} ist {n}-mal abgestürzt"
+
+[f.shared]
+title = "{n} verschiedene Programme sind in {module} abgestürzt"
+body = "Viele voneinander unabhängige Programme, die in derselben Datei ({module}) abstürzen, deuten auf diese gemeinsame Komponente hin: Aktualisieren oder installieren Sie die zugehörige Software neu."
+body_core = "Viele unabhängige Programme, die in {module} abstürzen, einer zentralen Windows-Datei, deuten auf ein systemweites Problem wie defekten Arbeitsspeicher oder beschädigte Systemdateien hin."
+
+[f.hang]
+title = "{app} ist {n}-mal eingefroren"
+
+[f.ok]
+title = "Keine ernsten Probleme gefunden"
+body = "Es gab ein paar kleine Ereignisse, aber nichts, was auf ein echtes Problem hindeutet."
+body_empty = "In diesem Zeitraum wurden keine Abstürze, Bluescreens oder plötzlichen Abschaltungen aufgezeichnet."

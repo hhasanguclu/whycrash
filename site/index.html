@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhyCrash: why did my Windows PC crash?</title>
+<meta name="description" content="WhyCrash reads the Windows event logs and explains blue screens, sudden shutdowns, freezes and app crashes in plain language. Free, open source, offline.">
+<meta property="og:title" content="WhyCrash: why did my Windows PC crash?">
+<meta property="og:description" content="Blue screens, sudden shutdowns, freezes and app crashes explained in plain language, in your terminal.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0d1117">
+<meta name="whycrash-repo" content="hhasanguclu/whycrash">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d1117'/%3E%3Ctext x='5' y='23' font-family='monospace' font-size='18' font-weight='700' fill='%2339c5cf'%3E%3F!%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="bar">
+  <a class="brand" href="#top" aria-label="WhyCrash"><span class="key">WhyCrash</span></a>
+  <nav aria-label="Main">
+    <a href="#features" data-i18n="nav_features">Features</a>
+    <a href="#how" data-i18n="nav_how">How it works</a>
+    <a href="#download" data-i18n="nav_download">Download</a>
+    <a href="#faq" data-i18n="nav_faq">FAQ</a>
+  </nav>
+  <div class="bar-right">
+    <label class="sr" for="lang" data-i18n="language">Language</label>
+    <select id="lang" aria-label="Language"></select>
+    <a class="gh" id="gh-link" href="#" rel="noopener">GitHub</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <pre class="logo" aria-hidden="true">
+__        ___            ____               _
+\ \      / / |__  _   _ / ___|_ __ __ _ ___| |__
+ \ \ /\ / /| '_ \| | | | |   | '__/ _` / __| '_ \
+  \ V  V / | | | | |_| | |___| | | (_| \__ \ | | |
+   \_/\_/  |_| |_|\__, |\____|_|  \__,_|___/_| |_|
+                  |___/</pre>
+  <h1 class="sr">WhyCrash</h1>
+  <p class="tagline" data-i18n="tagline">Why did my PC crash?</p>
+  <p class="lead" data-i18n="lead">WhyCrash reads your Windows event logs and crash dumps, then explains blue screens, sudden shutdowns, freezes and app crashes in plain language, with clear steps to fix them.</p>
+  <div class="cta">
+    <a class="btn primary" id="dl-btn" href="#download"><span aria-hidden="true">&#9660;</span> <span data-i18n="download_btn">Download for Windows</span></a>
+    <a class="btn" id="gh-btn" href="#" rel="noopener"><span data-i18n="source_btn">Source code</span></a>
+  </div>
+  <p class="meta" data-i18n="meta">Windows 10 and 11 · Free and open source · Works offline · One small .exe, no installer</p>
+</section>
+
+<section class="demo" aria-labelledby="demo-title">
+  <h2 id="demo-title" class="sr" data-i18n="demo_title">See it in action</h2>
+  <div class="window">
+    <div class="window-bar">
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <div class="tabs" role="tablist" aria-label="Screens">
+        <button role="tab" data-screen="overview" aria-selected="true"><span class="k">1</span> <span data-i18n="tab_overview">Overview</span></button>
+        <button role="tab" data-screen="events" aria-selected="false"><span class="k">2</span> <span data-i18n="tab_events">Events</span></button>
+        <button role="tab" data-screen="detail" aria-selected="false"><span class="k">&#9166;</span> <span data-i18n="tab_detail">Details</span></button>
+        <button role="tab" data-screen="help" aria-selected="false"><span class="k">?</span> <span data-i18n="tab_help">Help</span></button>
+      </div>
+      <span class="window-title">whycrash.exe</span>
+    </div>
+    <div class="screen-wrap">
+      <pre id="screen" class="screen" role="tabpanel" aria-live="polite"></pre>
+    </div>
+  </div>
+  <p class="caption" data-i18n="demo_caption">Real screens rendered by WhyCrash from its built-in sample data (whycrash --demo). Switch the page language and the app follows.</p>
+</section>
+
+<section id="features" aria-labelledby="features-title">
+  <h2 id="features-title"><span class="h-mark" aria-hidden="true">&#9612;</span><span data-i18n="features_title">What it finds</span></h2>
+  <div class="grid">
+    <article class="panel"><h3 data-i18n="f1_t">Blue screens, decoded</h3><p data-i18n="f1_d">Every stop code (like VIDEO_TDR_FAILURE or IRQL_NOT_LESS_OR_EQUAL) is explained in plain words, with the likely cause and what to do.</p></article>
+    <article class="panel"><h3 data-i18n="f2_t">Sudden shutdowns and freezes</h3><p data-i18n="f2_d">Tells a power cut apart from a frozen PC that was switched off with the power button, and points to the usual suspects.</p></article>
+    <article class="panel"><h3 data-i18n="f3_t">Graphics driver problems</h3><p data-i18n="f3_d">Connects display driver resets, graphics blue screens and game crashes into one finding, and names the vendor: NVIDIA, AMD or Intel.</p></article>
+    <article class="panel"><h3 data-i18n="f4_t">App crashes that repeat</h3><p data-i18n="f4_d">Groups crashes by program and by faulting module, and spots when many programs fail in the same place, a sign of a system-wide problem.</p></article>
+    <article class="panel"><h3 data-i18n="f5_t">Early hardware warnings</h3><p data-i18n="f5_d">Shows corrected hardware (WHEA) errors and disk errors before they turn into crashes or lost files.</p></article>
+    <article class="panel"><h3 data-i18n="f6_t">A report you can share</h3><p data-i18n="f6_d">Save or copy a clean text report to send to a friend, a forum or a repair shop. JSON output is there for scripts.</p></article>
+  </div>
+</section>
+
+<section id="how" aria-labelledby="how-title">
+  <h2 id="how-title"><span class="h-mark" aria-hidden="true">&#9612;</span><span data-i18n="how_title">How it works</span></h2>
+  <ol class="steps">
+    <li><span class="num">01</span><div><h3 data-i18n="s1_t">Download and run</h3><p data-i18n="s1_d">Download whycrash.exe and double-click it, or run it from Windows Terminal. Nothing to install.</p></div></li>
+    <li><span class="num">02</span><div><h3 data-i18n="s2_t">It reads, it never changes</h3><p data-i18n="s2_d">WhyCrash reads the System and Application event logs and the headers of crash dump files. It changes nothing and sends nothing.</p></div></li>
+    <li><span class="num">03</span><div><h3 data-i18n="s3_t">Read the findings</h3><p data-i18n="s3_d">The most serious patterns come first. Open one to see what happened, the likely cause, and numbered steps to fix it.</p></div></li>
+  </ol>
+</section>
+
+<section id="download" aria-labelledby="download-title">
+  <h2 id="download-title"><span class="h-mark" aria-hidden="true">&#9612;</span><span data-i18n="download_title">Download</span></h2>
+  <div class="panel download">
+    <p data-i18n="download_d">Get the latest whycrash.exe for 64-bit Windows 10 or 11.</p>
+    <p><a class="btn primary" id="dl-btn2" href="#"><span aria-hidden="true">&#9660;</span> whycrash.exe</a> <a class="btn" id="rel-btn" href="#" rel="noopener" data-i18n="all_releases">All releases</a></p>
+    <p class="hint" data-i18n="smartscreen">Windows SmartScreen may warn about a new, unsigned program. Click "More info" and then "Run anyway". The source code is public, and every release is built by GitHub Actions.</p>
+    <h3 data-i18n="usage_title">Usage</h3>
+<pre class="code"><span class="c"># <span data-i18n="u1">open the interactive view</span></span>
+whycrash
+<span class="c"># <span data-i18n="u2">try it with sample data</span></span>
+whycrash --demo
+<span class="c"># <span data-i18n="u3">print a report for the last 90 days, in Turkish</span></span>
+whycrash report --days 90 --lang tr
+<span class="c"># <span data-i18n="u4">JSON for scripts, plain ASCII for old consoles</span></span>
+whycrash report --json --out report.json
+whycrash --ascii
+<span class="c"># <span data-i18n="u5">build from source (Rust)</span></span>
+cargo install --git <span id="git-url">https://github.com/hhasanguclu/whycrash</span></pre>
+    <h3 data-i18n="keys_title">Keys</h3>
+    <table class="keys">
+      <tbody>
+        <tr><td><kbd>&#8593;</kbd> <kbd>&#8595;</kbd></td><td data-i18n="k_move">Move in a list</td><td><kbd>P</kbd></td><td data-i18n="k_period">Period: 7, 30, 90, 365 days</td></tr>
+        <tr><td><kbd>Enter</kbd></td><td data-i18n="k_enter">Open details</td><td><kbd>L</kbd></td><td data-i18n="k_lang">Language</td></tr>
+        <tr><td><kbd>&#8592;</kbd> <kbd>&#8594;</kbd></td><td data-i18n="k_filter">Filter events</td><td><kbd>E</kbd> <kbd>C</kbd></td><td data-i18n="k_export">Save or copy the report</td></tr>
+        <tr><td><kbd>/</kbd></td><td data-i18n="k_search">Search</td><td><kbd>Tab</kbd></td><td data-i18n="k_tab">Switch screen</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title"><span class="h-mark" aria-hidden="true">&#9612;</span><span data-i18n="faq_title">Questions</span></h2>
+  <details class="panel"><summary data-i18n="q1">Is it safe to run?</summary><p data-i18n="a1">Yes. WhyCrash only reads logs. It does not install drivers, change settings, clean the registry or connect to the internet.</p></details>
+  <details class="panel"><summary data-i18n="q2">Do I need administrator rights?</summary><p data-i18n="a2">No. Without them WhyCrash still reads the event logs. With them it can also read crash dump files for extra detail.</p></details>
+  <details class="panel"><summary data-i18n="q3">Will it fix my PC?</summary><p data-i18n="a3">It tells you what went wrong and what to do, step by step. You stay in control of every change.</p></details>
+  <details class="panel"><summary data-i18n="q4">Which languages are supported?</summary><p data-i18n="a4">English, Türkçe, Deutsch, Español, Français, Português, Русский and 简体中文. WhyCrash follows your Windows language; press L to switch.</p></details>
+  <details class="panel"><summary data-i18n="q5">The window looks broken. What can I do?</summary><p data-i18n="a5">Use Windows Terminal for the best result. On old consoles or fonts, start it with --ascii.</p></details>
+</section>
+</main>
+
+<footer class="foot">
+  <pre aria-hidden="true">--------------------------------------------------------------</pre>
+  <p><span data-i18n="footer">WhyCrash is free software under the MIT license.</span> <a id="gh-foot" href="#" rel="noopener">GitHub</a></p>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

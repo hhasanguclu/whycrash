@@ -1,0 +1,68 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo test --locked
+      - run: cargo clippy --locked --all-targets -- -D warnings
+        if: runner.os == 'Linux'
+
+  windows-real-logs:
+    name: Read real Windows logs
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo build --release --locked
+      - name: Text report from this runner's event logs
+        shell: pwsh
+        run: |
+          $exe = ".\target\release\whycrash.exe"
+          & $exe report --days 365 --lang en --out report-en.txt
+          if ($LASTEXITCODE -ne 0) { throw "report failed" }
+          & $exe report --days 365 --lang tr --out report-tr.txt
+          if ($LASTEXITCODE -ne 0) { throw "report failed" }
+          Get-Content report-en.txt -Encoding utf8
+      - name: JSON report is valid and came from real logs
+        shell: pwsh
+        run: |
+          .\target\release\whycrash.exe report --json --days 365 --out report.json
+          if ($LASTEXITCODE -ne 0) { throw "json report failed" }
+          $r = Get-Content report.json -Raw -Encoding utf8 | ConvertFrom-Json
+          if ($r.system.demo) { throw "expected real data, got demo data" }
+          if (-not $r.system.computer) { throw "computer name missing" }
+          "OS: $($r.system.os)  score: $($r.stability.score)  incidents: $($r.incidents.Count)  findings: $($r.findings.Count)"
+      - name: Demo report works in every language
+        shell: pwsh
+        run: |
+          foreach ($l in "en","tr","de","es","fr","pt","ru","zh") {
+            .\target\release\whycrash.exe report --demo --lang $l --out "demo-$l.txt"
+            if ($LASTEXITCODE -ne 0) { throw "demo $l failed" }
+          }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-reports
+          path: |
+            report*.txt
+            report.json
+            demo-*.txt
+            target/release/whycrash.exe
